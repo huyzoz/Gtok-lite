@@ -1,3 +1,18 @@
+# gtok-lite v1.0.3 (TikTok 47.6.0)
+
+## v1.0.3 — fix sideloaded login ("You are visiting our service too frequently")
+
+- **Restored `GTokInstallAppIdentityHooks` + `GTokInstallAppIdentityHooksAtLaunch` (moved from CUT → KEEP):**
+  When sideloading via PC/free Apple ID (iLoader / Sideloadly / AltStore / SideStore), Apple
+  rewrites `CFBundleIdentifier` away from `com.zhiliaoapp.musically`. With `AppIdentityHooks`
+  disabled in v1.0.0–v1.0.2, TikTok's login server rejected the mismatched bundle ID / sideload
+  metadata with *"You are visiting our service too frequently"* (*"Bạn truy cập dịch vụ của chúng
+  tôi quá thường xuyên"*). Restoring these 2 hooks fixes sideloaded login while keeping all 36
+  heavy CUT installers, Go runtime kill, ABActivator cut, chained-fixup fix, and tail-call fix intact.
+- Also uploads standalone signed `GTok-lite.dylib` alongside `GTok-lite-2.6.1.ipa` on the Release.
+
+---
+
 # gtok-lite v1.0.2 (TikTok 47.6.0)
 
 ## v1.0.2 — critical launch-crash fixes, full Go runtime kill & TrollStore CI verification

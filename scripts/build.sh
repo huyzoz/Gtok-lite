@@ -22,7 +22,7 @@
 #    dylib inside the finished IPA + main-binary hash) before release.
 set -euo pipefail
 
-LITE_VERSION="v1.0.2"
+LITE_VERSION="v1.0.3"
 
 BASE_URL="https://drive.usercontent.google.com/download?id=1Vu1lUuyCegA3uJc5Bx8IRhEdiFn1-Xuu&export=download&confirm=t"
 BASE_SHA="ffc093540364efed367e99875794013d8273308bf585e122fb6f63c3c426e3cb"
@@ -102,6 +102,7 @@ if ! otool -l "work/$APP/Frameworks/GTok.dylib" | grep -q "LC_CODE_SIGNATURE"; t
   echo "::error::Dylib missing LC_CODE_SIGNATURE after Procursus ldid -S -- refusing to ship."
   exit 1
 fi
+cp "work/$APP/Frameworks/GTok.dylib" GTok-lite.dylib
 echo "GTok.dylib cleanly signed with Procursus ldid -S."
 
 echo "== Simulate TrollStore bundle signing (ldid -s) on temp copy =="
@@ -140,11 +141,11 @@ echo "Final IPA verified: v1.0.2 patches + chained fixups intact, main binary un
 
 echo "== Publish release (this repo) =="
 if gh release view "$LITE_VERSION" >/dev/null 2>&1; then
-  gh release upload "$LITE_VERSION" --clobber "$IPA_NAME" "$IPA_NAME.sha256"
+  gh release upload "$LITE_VERSION" --clobber "$IPA_NAME" "$IPA_NAME.sha256" GTok-lite.dylib
 else
   gh release create "$LITE_VERSION" \
     --title "gtok-lite $LITE_VERSION (TikTok 47.6.0)" \
     --notes-file RELEASE-NOTES.md \
-    "$IPA_NAME" "$IPA_NAME.sha256"
+    "$IPA_NAME" "$IPA_NAME.sha256" GTok-lite.dylib
 fi
 gh release view "$LITE_VERSION" --json tagName,url,assets --jq '{url, assets: [.assets[] | .name]}'

@@ -1,4 +1,4 @@
-# gtok-lite v1.0.2
+# gtok-lite v1.0.3
 
 A light, crash-fixed build of **gtok 2.6.1** (TikTok 47.6.0 mod) for low-RAM devices
 (iPhone 7 Plus, A10 + 3 GB RAM, iOS 15.8.8).
@@ -26,11 +26,11 @@ instant-crash bugs** introduced by the original `patch.py` and fixed in **v1.0.2
 
 Full reverse-engineering report: [`RE-FINDINGS-GTOK-2.6.1.md`](RE-FINDINGS-GTOK-2.6.1.md).
 
-## What is cut (38 installers + Go runtime)
+## What is cut (36 installers + Go runtime)
 
 - **Embedded Go runtime (`ggxray`) + VLESS proxy** — completely disabled at load (`0` Go threads).
 - **ABActivator** (`AWEABTestManager` / `IESLiveSettingsImpl` Liquid Glass & HideFilms hook).
-- **AppIdentity**, **MediaFeatureHooks** (playback speed / background audio / subtitles / gestures).
+- **MediaFeatureHooks** (playback speed / background audio / subtitles / gestures).
 - **Region**, **NickBadge / AppBadge**, **AnonStory**.
 - All decoration: VisualDecoration, TabBarGlass, MotionCues, SquareAvatar,
   FrontFlash, AccentColor, InterfaceCustomization, TabBarOrganizer,
@@ -42,6 +42,8 @@ Full reverse-engineering report: [`RE-FINDINGS-GTOK-2.6.1.md`](RE-FINDINGS-GTOK-
 
 ## What is kept (core tweaks intact)
 
+**AppIdentity** (restored in v1.0.3 so sideloaded installs via iLoader/Sideloadly/AltStore/SideStore
+can log into TikTok without *"You are visiting our service too frequently"*),
 Downloads (feed / story / download button / audio-comment), OfflineVideo, anti-recall
 (deleted messages), ChatLock, AppLock, GhostMode, InboxReadAll, Settings,
 Confirmation, CrashGuard, StoryAutoAdvance, AdBlocker, AdSkipper, ProfileAdHooks,
@@ -77,15 +79,11 @@ a copy of `TikTok.app`, repacks, re-verifies, and publishes release `v1.0.2`.
 
 Run it from the Actions tab (`workflow_dispatch`). No binary is vendored in this repo.
 
-## Install via TrollStore (avoiding Error 175)
+## TrollStore Error 175 note on 3 GB RAM devices
 
-Because TikTok's `MusicallyCore` binary is **896 MB** uncompressed, TrollStore's
-`ldid -s` requires **~2.45 GB of peak temporary disk space** in `/var/tmp` (505 MB IPA +
-978 MB extracted app + 930 MB `.ldid.*` temp copies). If your iPhone runs out of space
-mid-copy, `ldid` aborts with **Error 175** (`ldid.cpp(2817): _assert(): target.sputn(data, writ) == writ`).
-
-Before installing:
-1. Uninstall the existing TikTok app first.
-2. Ensure **at least 3.5–4.0 GB** of real free space in *Settings → General → iPhone Storage*
-   (empty *Photos → Recently Deleted* and clean old IPAs in TrollStore/Files).
-3. Install `GTok-lite-2.6.1.ipa` (`v1.0.2`) directly in TrollStore.
+Because TikTok 47.6.0's `MusicallyCore` binary is **896 MB** (> 512 MB), TrollStore's
+bundled `opa334/ldid` copies the entire binary into an in-memory `std::stringbuf`
+(`ldid.cpp:3020`), peaking at **1.5–1.88 GB RAM** during `ldid -s` and hitting
+`ldid.cpp(2817): _assert(): target.sputn(data, writ) == writ` on 3 GB RAM iPhones.
+On 3 GB RAM devices, install `GTok-lite-2.6.1.ipa` via PC sideloading (iLoader / Sideloadly /
+SideStore) or inject the standalone `GTok-lite.dylib` (18.8 MB) release asset into App Store TikTok.

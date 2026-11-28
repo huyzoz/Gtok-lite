@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gtok-lite v1.0.2 patcher: safely disable CUT installers, Go/VLESS runtime,
+"""gtok-lite v1.0.3 patcher: safely disable CUT installers, Go/VLESS runtime,
 and the Region+VPN settings tab in GTok.dylib (gtok 2.6.1 / TikTok 47.6.0).
 
 Why v1.0.2 replaced v1.0.0/v1.0.1's patching method (REA findings):
@@ -60,10 +60,13 @@ CUT = [
     'GTokInstallCommentMediaBanHooks', 'GTokInstallStreakVisualHooks',
     'GTokInstallDecorProfileCountersHooks', 'GTokInstallDecorProfileTextHooks',
     'GTokInstallDecorProfileAvatarHooks', 'GTokInstallDecorLeakGuards',
-    'GTokInstallAppIdentityHooks', 'GTokInstallAppIdentityHooksAtLaunch',
     'GTokInstallProfileBackgroundHooks',
     'GTokInstallABActivatorHooks',
 ]
+# NOTE (v1.0.3): GTokInstallAppIdentityHooks + GTokInstallAppIdentityHooksAtLaunch
+# are KEPT so sideloaded installs (iLoader/Sideloadly/AltStore/SideStore, where
+# free Apple IDs rewrite CFBundleIdentifier) can log into TikTok without hitting
+# "You are visiting our service too frequently".
 
 # Go/cgo bridge entrypoints (only called by VLESS). Stubbed to `mov x0, #0; ret`
 # so disabling the Go runtime constructor (__init_offsets[0]) can never hang

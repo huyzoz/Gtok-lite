@@ -1,4 +1,4 @@
-# Build gtok-lite v1.0.2: patch the original gtok 2.6.1 dylib at build time
+# Build gtok-lite v1.0.3: patch the original gtok 2.6.1 dylib at build time
 # and inject it into the original base IPA. The repo holds NO binary and
 # NO pre-patched dylib. All logic lives in scripts/build.sh (kept out of
 # this YAML on purpose: the GitHub web editor mangles multi-line YAML
