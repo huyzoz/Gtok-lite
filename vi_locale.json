@@ -1,0 +1,5056 @@
+{
+  "version": "1.0.4",
+  "language": "vi",
+  "language_name": "Tiếng Việt",
+  "skip_offsets": [
+    "0xf1e680",
+    "0xf1e6a0"
+  ],
+  "count": 1261,
+  "entries": {
+    "0xefa280": {
+      "src": "Закрыть",
+      "vi": "Đóng"
+    },
+    "0xefa2a0": {
+      "src": "Настройки GTok",
+      "vi": "Cài đặt GTok"
+    },
+    "0xefa2c0": {
+      "src": "Поиск по настройкам",
+      "vi": "Tìm trong cài đặt"
+    },
+    "0xefa3e0": {
+      "src": "Ничего не найдено",
+      "vi": "Không tìm thấy kết quả"
+    },
+    "0xefa400": {
+      "src": "Попробуй другое слово — ищем по названиям, описаниям и разделам.",
+      "vi": "Thử từ khoá khác — tìm theo tên mục, mô tả và danh mục."
+    },
+    "0xefa500": {
+      "src": "Значок у ника",
+      "vi": "Huy hiệu cạnh tên"
+    },
+    "0xefa6e0": {
+      "src": "Язык",
+      "vi": "Ngôn ngữ"
+    },
+    "0xefa700": {
+      "src": "Все надписи GTok переводятся автоматически через Google Translate и сохраняются на устройстве.",
+      "vi": "Bản GTok Lite này đã được Việt hoá 100% nguyên bản (không dùng Google Dịch)."
+    },
+    "0xefa740": {
+      "src": "Добавить свой перевод",
+      "vi": "Thêm bản dịch riêng"
+    },
+    "0xefa760": {
+      "src": "Удалить",
+      "vi": "Xoá"
+    },
+    "0xefa7a0": {
+      "src": "Скачать видео",
+      "vi": "Tải video"
+    },
+    "0xefa7e0": {
+      "src": "Только звук (M4A)",
+      "vi": "Chỉ âm thanh (M4A)"
+    },
+    "0xefa820": {
+      "src": "Музыка поста",
+      "vi": "Nhạc bài đăng"
+    },
+    "0xefa860": {
+      "src": "Обложка в «Фото»",
+      "vi": "Ảnh bìa vào Ảnh"
+    },
+    "0xefa8a0": {
+      "src": "Скачать %@",
+      "vi": "Tải %@"
+    },
+    "0xefa8e0": {
+      "src": "Другое",
+      "vi": "Khác"
+    },
+    "0xefa920": {
+      "src": "Лучшее",
+      "vi": "Tốt nhất"
+    },
+    "0xefa960": {
+      "src": "Стандартное качество",
+      "vi": "Chất lượng tiêu chuẩn"
+    },
+    "0xefa9a0": {
+      "src": "%.1f Мбит/с",
+      "vi": "%.1f Mb/giây"
+    },
+    "0xefa9e0": {
+      "src": "%.0f кбит/с",
+      "vi": "%.0f kb/giây"
+    },
+    "0xefaa20": {
+      "src": "%.1f МБ",
+      "vi": "%.1f MB"
+    },
+    "0xefaa60": {
+      "src": "MP4 без водяного знака",
+      "vi": "MP4 không logo"
+    },
+    "0xefaaa0": {
+      "src": "Отменить скачивание",
+      "vi": "Huỷ tải xuống"
+    },
+    "0xefaae0": {
+      "src": "Повторить",
+      "vi": "Thử lại"
+    },
+    "0xefab20": {
+      "src": "Видео готово",
+      "vi": "Video đã sẵn sàng"
+    },
+    "0xefab60": {
+      "src": "Удалено",
+      "vi": "Đã thu hồi"
+    },
+    "0xefaba0": {
+      "src": "Сообщение, которое удалил собеседник, остаётся в чате как было, с текстом, фото или голосовым, и получает пометку «Удалено». Работает для того, что успело дойти до телефона. Уже сохранённые остаются и после выключения, пока их не очистить.",
+      "vi": "Tin nhắn đối phương thu hồi vẫn được giữ nguyên trong đoạn chat (gồm chữ, ảnh hoặc ghi âm) kèm nhãn «Đã thu hồi». Áp dụng cho tin nhắn đã gửi tới máy. Tin đã lưu vẫn còn kể cả khi tắt tính năng này cho đến khi bạn xoá."
+    },
+    "0xefabe0": {
+      "src": "Сохранение в «Фото»…",
+      "vi": "Đang lưu vào Ảnh…"
+    },
+    "0xefac20": {
+      "src": "Видео сохранено в «Фото»",
+      "vi": "Đã lưu video vào Ảnh"
+    },
+    "0xefac60": {
+      "src": "«Фото» не приняло файл",
+      "vi": "Thư viện Ảnh từ chối tệp này"
+    },
+    "0xefaca0": {
+      "src": "В Файлы",
+      "vi": "Lưu vào Tệp"
+    },
+    "0xeface0": {
+      "src": "Извлечение звука…",
+      "vi": "Đang tách âm thanh…"
+    },
+    "0xefad20": {
+      "src": "В этом видео нет звуковой дорожки",
+      "vi": "Video này không có âm thanh"
+    },
+    "0xefad60": {
+      "src": "Звук готов",
+      "vi": "Âm thanh đã sẵn sàng"
+    },
+    "0xefada0": {
+      "src": "Скачивание звука…",
+      "vi": "Đang tải âm thanh…"
+    },
+    "0xefade0": {
+      "src": "Скачивание видео…",
+      "vi": "Đang tải video…"
+    },
+    "0xefae20": {
+      "src": "Не удалось скачать",
+      "vi": "Tải xuống thất bại"
+    },
+    "0xefae60": {
+      "src": "Скачивание обложки…",
+      "vi": "Đang tải ảnh bìa…"
+    },
+    "0xefaea0": {
+      "src": "Не удалось скачать обложку",
+      "vi": "Không tải được ảnh bìa"
+    },
+    "0xefaee0": {
+      "src": "Обложка сохранена в «Фото»",
+      "vi": "Đã lưu ảnh bìa vào Ảnh"
+    },
+    "0xefaf20": {
+      "src": "Не удалось получить оригинальные изображения без водяного знака.",
+      "vi": "Không lấy được ảnh gốc không logo."
+    },
+    "0xefaf80": {
+      "src": "%@: регион не выбран",
+      "vi": "%@: chưa chọn khu vực"
+    },
+    "0xefafc0": {
+      "src": "0% — видно полностью, 100% — почти скрыто.",
+      "vi": "0% — hiển thị rõ hoàn toàn, 100% — gần như ẩn hẳn."
+    },
+    "0xefb000": {
+      "src": "100% — стандартный размер. Полностью применяется после перезапуска TikTok.",
+      "vi": "100% — kích thước mặc định. Áp dụng đầy đủ sau khi khởi động lại TikTok."
+    },
+    "0xefb040": {
+      "src": "GTok нашёл %ld диалогов и запросил по ним данные огоньков.\n\n",
+      "vi": "GTok đã tìm thấy %ld đoạn chat và yêu cầu dữ liệu chuỗi lửa.\n\n"
+    },
+    "0xefb080": {
+      "src": "GTok не смог прочитать выбранный файл шрифта. Поддерживаются .ttf, .otf и .ttc.",
+      "vi": "GTok không thể đọc tệp phông chữ đã chọn. Hỗ trợ .ttf, .otf và .ttc."
+    },
+    "0xefb0c0": {
+      "src": "TikTok ещё не отдал GTok список диалогов.\n\n",
+      "vi": "TikTok chưa trả về danh sách đoạn chat cho GTok.\n\n"
+    },
+    "0xefb100": {
+      "src": "\n\nУ всех огоньков пока нет времени дедлайна. GTok продолжит обновлять данные из inbox-событий TikTok.",
+      "vi": "\n\nTất cả chuỗi lửa hiện chưa có thời hạn. GTok sẽ tiếp tục cập nhật từ sự kiện Hộp thư của TikTok."
+    },
+    "0xefb140": {
+      "src": "Автоматически пишет по серым огонькам, чтобы они не гасли",
+      "vi": "Tự động nhắn vào các chuỗi sắp tắt để giữ lửa"
+    },
+    "0xefb180": {
+      "src": "Проверяет огоньки при каждом запуске и поддерживает серые",
+      "vi": "Kiểm tra chuỗi lửa mỗi khi mở app và tự giữ chuỗi sắp tắt"
+    },
+    "0xefb1c0": {
+      "src": "Автоматически раскрывать комментарии",
+      "vi": "Tự động mở rộng bình luận"
+    },
+    "0xefb200": {
+      "src": "Быстрая прокрутка ленты",
+      "vi": "Lướt bảng tin nhanh hơn"
+    },
+    "0xefb240": {
+      "src": "Всегда показывать «Сохранить»",
+      "vi": "Luôn hiện nút «Lưu»"
+    },
+    "0xefb280": {
+      "src": "Всегда показывать прогресс-бар",
+      "vi": "Luôn hiện thanh tua video"
+    },
+    "0xefb2c0": {
+      "src": "Подтверждать скачивание",
+      "vi": "Xác nhận trước khi tải"
+    },
+    "0xefb300": {
+      "src": "Показывать регион видео",
+      "vi": "Hiện quốc gia của video"
+    },
+    "0xefb340": {
+      "src": "Убрать маску «деликатный контент»",
+      "vi": "Bỏ lớp che «nội dung nhạy cảm»"
+    },
+    "0xefb380": {
+      "src": "Видео сразу играет без заслонки «деликатный контент»",
+      "vi": "Phát video ngay không cần màn hình cảnh báo «nội dung nhạy cảm»"
+    },
+    "0xefb3c0": {
+      "src": "Убрать предупреждающие плашки",
+      "vi": "Ẩn nhãn cảnh báo trên video"
+    },
+    "0xefb400": {
+      "src": "Убирает плашки-предупреждения поверх видео",
+      "vi": "Xoá các thanh cảnh báo hiển thị đè lên video"
+    },
+    "0xefb440": {
+      "src": "«Действия выполнены профессионалами, не повторяйте» и другие предупреждения на видео",
+      "vi": "Ẩn «Hành động được thực hiện bởi chuyên gia, không bắt chước» và các cảnh báo khác"
+    },
+    "0xefb480": {
+      "src": "Скрыть «Спонсировано брендом»",
+      "vi": "Ẩn nhãn «Được tài trợ»"
+    },
+    "0xefb4c0": {
+      "src": "Убирает метку платного партнёрства под описанием видео, в историях и в комментариях",
+      "vi": "Xoá nhãn hợp tác trả phí dưới mô tả video, trong Story và bình luận"
+    },
+    "0xefb500": {
+      "src": "Плашки и предупреждения",
+      "vi": "Nhãn và cảnh báo"
+    },
+    "0xefb540": {
+      "src": "Скрыть панель эмодзи",
+      "vi": "Ẩn thanh biểu tượng cảm xúc"
+    },
+    "0xefb580": {
+      "src": "Голосовые комментарии",
+      "vi": "Bình luận thoại"
+    },
+    "0xefb5c0": {
+      "src": "Длинные комментарии целиком",
+      "vi": "Hiện trọn vẹn bình luận dài"
+    },
+    "0xefb600": {
+      "src": "Убирает обрезку текста и ссылку «Ещё» в комментариях",
+      "vi": "Bỏ cắt gọn văn bản và nút «Xem thêm» trong bình luận"
+    },
+    "0xefb640": {
+      "src": "Фильтр по популярности",
+      "vi": "Lọc theo độ phổ biến"
+    },
+    "0xefb680": {
+      "src": "Скрывать с лайками меньше",
+      "vi": "Ẩn video ít tim hơn"
+    },
+    "0xefb6c0": {
+      "src": "Скрывать с просмотрами меньше",
+      "vi": "Ẩn video ít lượt xem hơn"
+    },
+    "0xefb700": {
+      "src": "Минимум лайков",
+      "vi": "Số tim tối thiểu"
+    },
+    "0xefb740": {
+      "src": "Минимум просмотров",
+      "vi": "Lượt xem tối thiểu"
+    },
+    "0xefb780": {
+      "src": "Видео с меньшим значением скрывается",
+      "vi": "Video có số liệu thấp hơn sẽ bị ẩn"
+    },
+    "0xefb7c0": {
+      "src": "Видео скрывается, если счётчик меньше порога. Если TikTok не отдал счётчик, видео остаётся.",
+      "vi": "Video bị ẩn nếu số liệu thấp hơn ngưỡng. Nếu TikTok không gửi số liệu, video vẫn hiển thị."
+    },
+    "0xefb800": {
+      "src": "лайков от %lld",
+      "vi": "từ %lld tim"
+    },
+    "0xefb840": {
+      "src": "просмотров от %lld",
+      "vi": "từ %lld lượt xem"
+    },
+    "0xefb880": {
+      "src": "не задано",
+      "vi": "chưa đặt"
+    },
+    "0xefb8c0": {
+      "src": "Фильтр по стране",
+      "vi": "Lọc theo quốc gia"
+    },
+    "0xefb900": {
+      "src": "Мастер-переключатель фильтра по стране",
+      "vi": "Bật bộ lọc theo quốc gia"
+    },
+    "0xefb940": {
+      "src": "Режим",
+      "vi": "Chế độ"
+    },
+    "0xefb980": {
+      "src": "Скрывать выбранные страны",
+      "vi": "Ẩn quốc gia đã chọn"
+    },
+    "0xefb9c0": {
+      "src": "Показывать только выбранные",
+      "vi": "Chỉ hiện quốc gia đã chọn"
+    },
+    "0xefba00": {
+      "src": "Видео из этих стран не попадут в ленту",
+      "vi": "Video từ các quốc gia này sẽ không xuất hiện trên bảng tin"
+    },
+    "0xefba40": {
+      "src": "Остальные страны скрываются — в ленте, поиске и профилях",
+      "vi": "Các quốc gia còn lại bị ẩn ở bảng tin, tìm kiếm và hồ sơ"
+    },
+    "0xefba80": {
+      "src": "Страны",
+      "vi": "Quốc gia"
+    },
+    "0xefbac0": {
+      "src": "Добавить страну",
+      "vi": "Thêm quốc gia"
+    },
+    "0xefbb00": {
+      "src": "Страна — регион, который TikTok указывает у видео. Видео без региона не скрываются.",
+      "vi": "Quốc gia là mã khu vực TikTok gắn cho video. Video không có mã khu vực sẽ không bị ẩn."
+    },
+    "0xefbb40": {
+      "src": "За этот запуск скрыто видео: %lu",
+      "vi": "Video đã ẩn trong phiên này: %lu"
+    },
+    "0xefbb80": {
+      "src": "Смахни строку влево, чтобы удалить.",
+      "vi": "Vuốt sang trái để xoá."
+    },
+    "0xefbbc0": {
+      "src": "Пока список пуст, фильтр ничего не скрывает.",
+      "vi": "Khi danh sách trống, bộ lọc sẽ không ẩn video nào."
+    },
+    "0xefbc00": {
+      "src": "Скрывать: %@",
+      "vi": "Ẩn: %@"
+    },
+    "0xefbc40": {
+      "src": "Только: %@",
+      "vi": "Chỉ hiện: %@"
+    },
+    "0xefbc80": {
+      "src": "Выбрать страны",
+      "vi": "Chọn quốc gia"
+    },
+    "0xefbcc0": {
+      "src": "Поиск страны",
+      "vi": "Tìm quốc gia"
+    },
+    "0xefbd00": {
+      "src": "Встречались за этот запуск",
+      "vi": "Đã gặp trong phiên này"
+    },
+    "0xefbd40": {
+      "src": "Все страны",
+      "vi": "Tất cả quốc gia"
+    },
+    "0xefbd80": {
+      "src": "Сверху — страны, чьи видео уже приходили с момента запуска TikTok, с числом видео.",
+      "vi": "Phía trên là các quốc gia có video xuất hiện từ lúc mở TikTok kèm số lượng."
+    },
+    "0xefbdc0": {
+      "src": "%@ · видео: %@",
+      "vi": "%@ · video: %@"
+    },
+    "0xefbe00": {
+      "src": "Ничего не нашлось",
+      "vi": "Không tìm thấy"
+    },
+    "0xefbe40": {
+      "src": "Скрывать фильмы",
+      "vi": "Ẩn phim ngắn"
+    },
+    "0xefbe80": {
+      "src": "Мини-сериалы и фильмы TikTok: карточки в ленте и их реклама. Вкладка над лентой уйдёт после перезапуска",
+      "vi": "Ẩn thẻ phim ngắn TikTok và quảng cáo liên quan trên bảng tin. Tab trên đầu sẽ biến mất sau khi khởi động lại"
+    },
+    "0xefbec0": {
+      "src": "Скрывать фото-посты",
+      "vi": "Ẩn bài đăng ảnh"
+    },
+    "0xefbf00": {
+      "src": "Убирает из ленты посты с фотографиями, оставляя видео",
+      "vi": "Ẩn các bài đăng ảnh/slideshow khỏi bảng tin, chỉ giữ lại video"
+    },
+    "0xefbf40": {
+      "src": "Разблокирует запись и прослушивание голосовых в комментариях",
+      "vi": "Mở khoá ghi âm và nghe bình luận thoại"
+    },
+    "0xefbf80": {
+      "src": "Убирает ряд быстрых эмодзи над клавиатурой в комментариях",
+      "vi": "Ẩn hàng emoji nhanh phía trên bàn phím trong phần bình luận"
+    },
+    "0xefbfc0": {
+      "src": "Скачивать аватар по долгому нажатию",
+      "vi": "Nhấn giữ để tải ảnh đại diện"
+    },
+    "0xefc000": {
+      "src": "Скачивать медиа из комментариев",
+      "vi": "Tải ảnh/sticker từ bình luận"
+    },
+    "0xefc040": {
+      "src": "Скачивать голосовые комментарии",
+      "vi": "Tải bình luận thoại"
+    },
+    "0xefc080": {
+      "src": "Кастомная загрузка войса",
+      "vi": "Tải lên ghi âm tuỳ chỉnh"
+    },
+    "0xefc0c0": {
+      "src": "Зажми микрофон в комментариях, чтобы добавить войс из аудиофайла",
+      "vi": "Nhấn giữ nút micro trong bình luận để gửi bình luận thoại từ tệp âm thanh"
+    },
+    "0xefc100": {
+      "src": "Твой файл. Твой войс.",
+      "vi": "Tệp của bạn. Giọng của bạn."
+    },
+    "0xefc140": {
+      "src": "Выбери аудио, послушай фрагмент и добавь его в комментарий.",
+      "vi": "Chọn tệp âm thanh, nghe thử đoạn cắt rồi gắn vào bình luận."
+    },
+    "0xefc180": {
+      "src": "Аудиофайл не выбран",
+      "vi": "Chưa chọn tệp âm thanh"
+    },
+    "0xefc1c0": {
+      "src": "MP3, M4A, WAV и другие аудиоформаты",
+      "vi": "MP3, M4A, WAV và các định dạng âm thanh khác"
+    },
+    "0xefc200": {
+      "src": "Звуковая волна",
+      "vi": "Sóng âm"
+    },
+    "0xefc240": {
+      "src": "Послушать фрагмент",
+      "vi": "Nghe thử đoạn cắt"
+    },
+    "0xefc280": {
+      "src": "Выбрать аудиофайл",
+      "vi": "Chọn tệp âm thanh"
+    },
+    "0xefc2c0": {
+      "src": "Фрагмент до 60 секунд",
+      "vi": "Đoạn tối đa 60 giây"
+    },
+    "0xefc300": {
+      "src": "Начало фрагмента",
+      "vi": "Điểm bắt đầu"
+    },
+    "0xefc340": {
+      "src": "Длительность",
+      "vi": "Thời lượng"
+    },
+    "0xefc380": {
+      "src": "После добавления нажми обычную кнопку отправки TikTok.",
+      "vi": "Sau khi thêm xong, nhấn nút gửi bình luận như bình thường của TikTok."
+    },
+    "0xefc3c0": {
+      "src": "Добавить войс",
+      "vi": "Thêm ghi âm"
+    },
+    "0xefc400": {
+      "src": "Подготовка аудио…",
+      "vi": "Đang xử lý âm thanh…"
+    },
+    "0xefc440": {
+      "src": "Не удалось подготовить войс",
+      "vi": "Không thể xử lý ghi âm"
+    },
+    "0xefc480": {
+      "src": "Файл слишком большой (максимум 128 МБ)",
+      "vi": "Tệp quá lớn (tối đa 128 MB)"
+    },
+    "0xefc4c0": {
+      "src": "Выбери аудиофайл длительностью не меньше одной секунды.",
+      "vi": "Hãy chọn tệp âm thanh dài tối thiểu 1 giây."
+    },
+    "0xefc500": {
+      "src": "Не удалось прочитать аудиофайл. Попробуй другой формат.",
+      "vi": "Không thể đọc tệp âm thanh. Hãy thử định dạng khác."
+    },
+    "0xefc540": {
+      "src": "Остановить",
+      "vi": "Dừng"
+    },
+    "0xefc580": {
+      "src": "Поле комментария закрыто. Открой его и попробуй снова.",
+      "vi": "Ô bình luận đã đóng. Hãy mở lại rồi thử lại."
+    },
+    "0xefc5c0": {
+      "src": "Зажми голосовой комментарий — откроется аудиофайл для сохранения в «Файлы» или отправки",
+      "vi": "Nhấn giữ bình luận thoại để mở tệp âm thanh lưu vào Tệp hoặc chia sẻ"
+    },
+    "0xefc600": {
+      "src": "Скачивание голосового комментария…",
+      "vi": "Đang tải bình luận thoại…"
+    },
+    "0xefc640": {
+      "src": "Не удалось скачать голосовой комментарий",
+      "vi": "Không tải được bình luận thoại"
+    },
+    "0xefc680": {
+      "src": "Открой комментарии заново и попробуй ещё раз.",
+      "vi": "Hãy mở lại phần bình luận rồi thử lại."
+    },
+    "0xefc6c0": {
+      "src": "Скрыть Tako",
+      "vi": "Ẩn AI Tako"
+    },
+    "0xefc700": {
+      "src": "Скрыть название аудио",
+      "vi": "Ẩn tên nhạc đang chạy"
+    },
+    "0xefc740": {
+      "src": "Точная дата публикации",
+      "vi": "Ngày giờ đăng chính xác"
+    },
+    "0xefc780": {
+      "src": "Пропускать рекламу в видео",
+      "vi": "Tự động bỏ qua quảng cáo trong video"
+    },
+    "0xefc7c0": {
+      "src": "Перематывает рекламу, которую авторы вклеивают в свои ролики. Видео проверяет сервер, батарея не тратится",
+      "vi": "Tự tua qua đoạn quảng cáo do nhà sáng tạo chèn trong video. Kiểm tra trên máy chủ nên không hao pin"
+    },
+    "0xefc800": {
+      "src": "Какую рекламу пропускать",
+      "vi": "Loại quảng cáo cần bỏ qua"
+    },
+    "0xefc840": {
+      "src": "%lu из %lu",
+      "vi": "%lu trên %lu"
+    },
+    "0xefc880": {
+      "src": "Все",
+      "vi": "Tất cả"
+    },
+    "0xefc8c0": {
+      "src": "Видео проверяет сервер, поэтому телефон не тратит на это батарею. Новая реклама появляется в списке сама и включена сразу.",
+      "vi": "Video được máy chủ phân tích nên điện thoại không tốn pin. Các mẫu quảng cáo mới tự thêm vào danh sách và được bật sẵn."
+    },
+    "0xefc900": {
+      "src": "Показывает нативную дату TikTok справа от ника автора",
+      "vi": "Hiển thị ngày đăng gốc của TikTok ngay bên phải tên tác giả"
+    },
+    "0xefc940": {
+      "src": "Показывать видео от",
+      "vi": "Hiện video từ ngày"
+    },
+    "0xefc980": {
+      "src": "Видео от %@",
+      "vi": "Video từ %@"
+    },
+    "0xefc9c0": {
+      "src": "Фильтр по дате публикации",
+      "vi": "Lọc theo ngày đăng"
+    },
+    "0xefca00": {
+      "src": "Видео с %@ по %@",
+      "vi": "Video từ %@ đến %@"
+    },
+    "0xefca40": {
+      "src": "От",
+      "vi": "Từ ngày"
+    },
+    "0xefca80": {
+      "src": "До",
+      "vi": "Đến ngày"
+    },
+    "0xefcac0": {
+      "src": "Ограничить сверху",
+      "vi": "Giới hạn ngày kết thúc"
+    },
+    "0xefcb00": {
+      "src": "Показывать видео, опубликованные не раньше этой даты. Видео старше полностью скрываются из ленты, поиска и профилей.",
+      "vi": "Chỉ hiện video đăng từ ngày này trở về sau. Video cũ hơn sẽ bị ẩn khỏi bảng tin, tìm kiếm và hồ sơ."
+    },
+    "0xefcb40": {
+      "src": "Необязательно. Если включить — прячутся и видео новее выбранной даты, и видно только сегмент [от; до].",
+      "vi": "Tuỳ chọn. Nếu bật sẽ ẩn cả video mới hơn ngày đã chọn, chỉ hiện trong khoảng [từ; đến]."
+    },
+    "0xefcb80": {
+      "src": "Диапазон",
+      "vi": "Khoảng thời gian"
+    },
+    "0xefcbc0": {
+      "src": "ПРЕДУПРЕЖДЕНИЕ",
+      "vi": "CẢNH BÁO"
+    },
+    "0xefcc00": {
+      "src": "После изменения настроек желательно полностью перезайти в TikTok и подождать 1–2 минуты.",
+      "vi": "Sau khi đổi cài đặt, nên tắt hẳn TikTok mở lại và chờ 1–2 phút."
+    },
+    "0xefcc40": {
+      "src": "Мастер-переключатель фильтра по дате",
+      "vi": "Bật bộ lọc theo ngày đăng"
+    },
+    "0xefcc80": {
+      "src": "Не показывать видео старше этой даты",
+      "vi": "Không hiện video cũ hơn ngày này"
+    },
+    "0xefccc0": {
+      "src": "Добавить верхнюю границу диапазона",
+      "vi": "Thêm mốc giới hạn trên"
+    },
+    "0xefcd00": {
+      "src": "Не показывать видео новее этой даты",
+      "vi": "Không hiện video mới hơn ngày này"
+    },
+    "0xefcd40": {
+      "src": "Показывает только видео, опубликованные в выбранном диапазоне. Всё остальное полностью скрывается из ленты, поиска и профилей.",
+      "vi": "Chỉ hiện video đăng trong khoảng ngày đã chọn. Các video ngoài khoảng bị ẩn khỏi bảng tin, tìm kiếm và hồ sơ."
+    },
+    "0xefcd80": {
+      "src": "Чем уже диапазон, тем меньше видео остаётся в реках: рекомендации приходят за все годы, и всё вне диапазона отбрасывается.",
+      "vi": "Khoảng thời gian càng hẹp thì càng ít video trong Dành cho bạn, vì đề xuất đến từ nhiều năm và video ngoài mốc sẽ bị loại bỏ."
+    },
+    "0xefcdc0": {
+      "src": "Подменяет регион во всех запросах TikTok: параметры запроса, заголовки PNS, часовой пояс, оператор SIM, параметры загрузки видео. Язык интерфейса не меняется. Полностью применяется после перезапуска.",
+      "vi": "Đổi mã khu vực trong yêu cầu TikTok: tham số, header PNS, múi giờ, nhà mạng SIM và tải lên. Không đổi ngôn ngữ app. Áp dụng sau khi khởi động lại."
+    },
+    "0xefce00": {
+      "src": "Сейчас уходит: регион %@, часовой пояс %@ (%@), оператор %@ (если есть SIM).",
+      "vi": "Đang gửi: khu vực %@, múi giờ %@ (%@), nhà mạng %@ (nếu có SIM)."
+    },
+    "0xefce40": {
+      "src": "Для загрузки и публикации обходится клиентский диспетчер региона. Подмена не меняет IP-адрес и регион аккаунта на сервере; для смены IP используй VLESS CONNECT.",
+      "vi": "Bỏ qua kiểm tra khu vực phía máy khách khi đăng video. Không đổi địa chỉ IP hay khu vực tài khoản trên máy chủ."
+    },
+    "0xefce80": {
+      "src": "Публикация",
+      "vi": "Đăng tải"
+    },
+    "0xefcec0": {
+      "src": "Увеличить лимит комментария",
+      "vi": "Tăng giới hạn ký tự bình luận"
+    },
+    "0xefcf00": {
+      "src": "Убирает AI-кнопку Tako из правого бара ленты",
+      "vi": "Ẩn nút AI Tako khỏi thanh công cụ bên phải bảng tin"
+    },
+    "0xefcf40": {
+      "src": "Показывает createTime до секунды прямо поверх видео",
+      "vi": "Hiển thị thời gian đăng chính xác đến từng giây ngay trên video"
+    },
+    "0xefcf80": {
+      "src": "Убирает бегущую строку трека, не меняя звук",
+      "vi": "Ẩn dòng chữ tên bài nhạc đang chạy mà không ảnh hưởng âm thanh"
+    },
+    "0xefcfc0": {
+      "src": "Разрешает стабильный ползунок и перетаскивание",
+      "vi": "Luôn bật thanh tua mượt và dễ kéo trên mọi video"
+    },
+    "0xefd000": {
+      "src": "Использует быструю нативную decelerationRate",
+      "vi": "Dùng tốc độ giảm tốc lướt nhanh nguyên bản của iOS"
+    },
+    "0xefd040": {
+      "src": "Снимает клиентский запрет share/download",
+      "vi": "Gỡ bỏ giới hạn cấm chia sẻ/tải video từ tác giả"
+    },
+    "0xefd080": {
+      "src": "Показывает системный вопрос перед сохранением",
+      "vi": "Hỏi xác nhận trước khi lưu tệp"
+    },
+    "0xefd0c0": {
+      "src": "Долгое нажатие на картинку/стикер комментария",
+      "vi": "Nhấn giữ vào ảnh hoặc sticker trong bình luận để lưu"
+    },
+    "0xefd100": {
+      "src": "Долгое нажатие на аватар; берётся лучший доступный URL",
+      "vi": "Nhấn giữ ảnh đại diện để tải ảnh chất lượng cao nhất"
+    },
+    "0xefd140": {
+      "src": "Отключает View more и раскрывает до 100 ответов",
+      "vi": "Bỏ nút Xem thêm và tự động mở tới 100 phản hồi"
+    },
+    "0xefd180": {
+      "src": "Клиентский лимит 2200 символов; сервер может иметь свой лимит",
+      "vi": "Mở giới hạn 2200 ký tự phía ứng dụng (máy chủ có thể giới hạn riêng)"
+    },
+    "0xefd1c0": {
+      "src": "Показывает ISO-регион/флаг из Aweme metadata",
+      "vi": "Hiển thị mã quốc gia/cờ ISO từ siêu dữ liệu video"
+    },
+    "0xefd200": {
+      "src": "Показывает страну рядом с ником независимо от настройки даты",
+      "vi": "Hiển thị quốc gia cạnh tên tác giả độc lập với tuỳ chọn ngày đăng"
+    },
+    "0xefd240": {
+      "src": "Лента, медиа и комментарии",
+      "vi": "Bảng tin, media & bình luận"
+    },
+    "0xefd280": {
+      "src": "Оформление",
+      "vi": "Giao diện"
+    },
+    "0xefd2c0": {
+      "src": "OLED-тема",
+      "vi": "Chế độ đen tuyền OLED"
+    },
+    "0xefd300": {
+      "src": "Включает тёмный интерфейс и фон #000000, не затрагивая клавиатуру и окна ввода",
+      "vi": "Bật giao diện tối với nền đen #000000, không ảnh hưởng bàn phím và ô nhập liệu"
+    },
+    "0xefd340": {
+      "src": "В тёмной теме включает фон #000000, не меняя выбранную тему TikTok",
+      "vi": "Đổi nền giao diện tối sang đen tuyền #000000 mà không đổi chủ đề TikTok"
+    },
+    "0xefd380": {
+      "src": "OLED-клавиатура",
+      "vi": "Bàn phím đen OLED"
+    },
+    "0xefd3c0": {
+      "src": "Отправить всем огонькам",
+      "vi": "Gửi lửa cho tất cả chuỗi"
+    },
+    "0xefd400": {
+      "src": "Шлёт по всем диалогам с огоньком — и серым, и горящим",
+      "vi": "Gửi tin giữ lửa tới toàn bộ đoạn chat có chuỗi (cả chuỗi xám lẫn đang cháy)"
+    },
+    "0xefd440": {
+      "src": "Повторная отправка",
+      "vi": "Gửi lại"
+    },
+    "0xefd480": {
+      "src": "Отправлять вместо сохранения",
+      "vi": "Mở Chia sẻ thay vì lưu trực tiếp"
+    },
+    "0xefd4c0": {
+      "src": "Открывает меню «Поделиться» с готовым видео вместо записи в «Фото»",
+      "vi": "Mở bảng Chia sẻ với video đã tải xong thay vì tự lưu vào Ảnh"
+    },
+    "0xefd500": {
+      "src": "Скорость до 3×",
+      "vi": "Tốc độ phát tối đa 3×"
+    },
+    "0xefd540": {
+      "src": "Добавляет 3.0× в панель скорости долгого нажатия",
+      "vi": "Thêm mức tốc độ 3.0× vào bảng chọn tốc độ khi nhấn giữ"
+    },
+    "0xefd580": {
+      "src": "Запоминается скорость, выбранная в панели долгого нажатия. Ускорение удержанием пальца не запоминается.",
+      "vi": "Ghi nhớ tốc độ chọn trong bảng nhấn giữ. Giữ ngón tay để tua nhanh tạm thời sẽ không bị lưu."
+    },
+    "0xefd5c0": {
+      "src": "Кнопки ленты слева",
+      "vi": "Chuyển nút tương tác sang trái"
+    },
+    "0xefd600": {
+      "src": "Переносит аватар и кнопки действий налево, а подпись — вправо",
+      "vi": "Đưa ảnh đại diện và nút tương tác sang cạnh trái, mô tả sang phải"
+    },
+    "0xefd640": {
+      "src": "Прозрачные комментарии",
+      "vi": "Khung bình luận trong suốt"
+    },
+    "0xefd680": {
+      "src": "Поднимать видео при открытии комментариев",
+      "vi": "Thu gọn video lên trên khi mở bình luận"
+    },
+    "0xefd6c0": {
+      "src": "Как в оригинале. Выключи, чтобы видео осталось на месте под прозрачной панелью",
+      "vi": "Giữ như mặc định. Tắt để video đứng yên phía sau khung bình luận trong suốt"
+    },
+    "0xefd700": {
+      "src": "Сквозь панель комментариев видно видео; степень задаётся ползунком",
+      "vi": "Nhìn xuyên qua khung bình luận thấy video phía sau; chỉnh độ mờ bằng thanh trượt"
+    },
+    "0xefd740": {
+      "src": "Скрыть вкладки ленты",
+      "vi": "Ẩn thanh tab trên bảng tin"
+    },
+    "0xefd780": {
+      "src": "Убирает «Подписки | Для вас» в верхней панели; переключать ленту станет нельзя",
+      "vi": "Ẩn mục «Đang follow | Dành cho bạn» ở trên cùng (sẽ không chuyển tab được)"
+    },
+    "0xefd7c0": {
+      "src": "Красит фон системной клавиатуры в #000000",
+      "vi": "Đổi nền bàn phím hệ thống sang màu đen tuyền #000000"
+    },
+    "0xefd800": {
+      "src": "OLED делает фон тёмной темы полностью чёрным и не меняет выбранную тему TikTok. OLED-клавиатура работает только при включённой OLED-теме. Цвет обводки применяется сразу.",
+      "vi": "OLED chuyển nền tối thành đen hoàn toàn mà không đổi chủ đề TikTok. Bàn phím OLED chỉ hoạt động khi đã bật chế độ OLED. Màu viền áp dụng ngay."
+    },
+    "0xefd840": {
+      "src": "Своя обводка сторис",
+      "vi": "Tuỳ chỉnh viền Story"
+    },
+    "0xefd880": {
+      "src": "Использовать выбранный цвет для непросмотренных сторис",
+      "vi": "Dùng màu đã chọn cho vòng tròn Story chưa xem"
+    },
+    "0xefd8c0": {
+      "src": "Цвет обводки сторис",
+      "vi": "Màu viền Story"
+    },
+    "0xefd900": {
+      "src": "OLED включает тёмный интерфейс и безопасный фон #000000 только для главного окна. Цвет обводки применяется сразу.",
+      "vi": "OLED bật giao diện tối nền đen #000000 an toàn cho cửa sổ chính. Màu viền áp dụng ngay."
+    },
+    "0xefd940": {
+      "src": "OLED делает фон тёмной темы полностью чёрным и не меняет выбранную тему TikTok. Цвет обводки применяется сразу.",
+      "vi": "OLED chuyển nền tối thành đen hoàn toàn mà không đổi chủ đề TikTok. Màu viền áp dụng ngay."
+    },
+    "0xefd980": {
+      "src": "Хуки применяются сразу. Серверный лимит комментариев может отличаться от клиентского.",
+      "vi": "Thay đổi áp dụng ngay. Giới hạn ký tự phía máy chủ có thể khác phía ứng dụng."
+    },
+    "0xefd9c0": {
+      "src": "Вы уверены, что хотите скачать?",
+      "vi": "Bạn có chắc muốn tải xuống không?"
+    },
+    "0xefda00": {
+      "src": "Скачать?",
+      "vi": "Tải xuống?"
+    },
+    "0xefda40": {
+      "src": "Изображение",
+      "vi": "Hình ảnh"
+    },
+    "0xefda80": {
+      "src": "Меню TikTok",
+      "vi": "Menu TikTok"
+    },
+    "0xefdac0": {
+      "src": "Сохранить",
+      "vi": "Lưu"
+    },
+    "0xefdb00": {
+      "src": "Сохранить в Фото",
+      "vi": "Lưu vào Ảnh"
+    },
+    "0xefdb40": {
+      "src": "Сохранить изображение?",
+      "vi": "Lưu hình ảnh này?"
+    },
+    "0xefdb80": {
+      "src": "Сохранить стикер в TikTok",
+      "vi": "Lưu sticker vào TikTok"
+    },
+    "0xefdbc0": {
+      "src": "Стикер",
+      "vi": "Sticker"
+    },
+    "0xefdc00": {
+      "src": "Акцентный цвет",
+      "vi": "Màu nhấn"
+    },
+    "0xefdc40": {
+      "src": "Без «прочитано» в ЛС",
+      "vi": "Tắt «Đã xem» trong tin nhắn"
+    },
+    "0xefdc80": {
+      "src": "Блокировать рекламу",
+      "vi": "Chặn quảng cáo"
+    },
+    "0xefdcc0": {
+      "src": "Весь восстановленный текст удалённых сообщений будет стёрт без возможности вернуть.",
+      "vi": "Toàn bộ nội dung tin nhắn đã thu hồi được lưu sẽ bị xoá vĩnh viễn."
+    },
+    "0xefdd00": {
+      "src": "Видео",
+      "vi": "Video"
+    },
+    "0xefdd40": {
+      "src": "Видео без водяного знака сохранено в Фото.",
+      "vi": "Đã lưu video không logo vào Ảnh."
+    },
+    "0xefdd80": {
+      "src": "Видео не записываются как уже просмотренные",
+      "vi": "Không ghi nhận lịch sử đã xem video"
+    },
+    "0xefddc0": {
+      "src": "Вкл, прозрачность %ld%%",
+      "vi": "Bật, độ trong suốt %ld%%"
+    },
+    "0xefde00": {
+      "src": "Вкл, функций: %lu",
+      "vi": "Bật, %lu tính năng"
+    },
+    "0xefde40": {
+      "src": "Подтверждение",
+      "vi": "Xác nhận"
+    },
+    "0xefde80": {
+      "src": "ОК",
+      "vi": "OK"
+    },
+    "0xefdec0": {
+      "src": "Действия",
+      "vi": "Hành động"
+    },
+    "0xefdf00": {
+      "src": "скоро",
+      "vi": "sắp ra mắt"
+    },
+    "0xefdf40": {
+      "src": "Подтверждение действий",
+      "vi": "Xác nhận thao tác"
+    },
+    "0xefdf80": {
+      "src": "Мастер-переключатель подтверждений",
+      "vi": "Bật xác nhận thao tác"
+    },
+    "0xefdfc0": {
+      "src": "Показывает системный вопрос перед действием. Функции ниже работают только при включённом режиме.",
+      "vi": "Hỏi xác nhận trước khi thực hiện thao tác. Các mục dưới chỉ chạy khi bật công tắc này."
+    },
+    "0xefe000": {
+      "src": "Вкл, действий: %lu",
+      "vi": "Bật, %lu thao tác"
+    },
+    "0xefe040": {
+      "src": "Подписаться на автора?",
+      "vi": "Follow tác giả này?"
+    },
+    "0xefe080": {
+      "src": "Поставить лайк?",
+      "vi": "Thả tim video này?"
+    },
+    "0xefe0c0": {
+      "src": "Подтверждать подписку",
+      "vi": "Xác nhận trước khi follow"
+    },
+    "0xefe100": {
+      "src": "Спрашивать перед подпиской на автора",
+      "vi": "Hỏi trước khi follow một tài khoản"
+    },
+    "0xefe140": {
+      "src": "Подтверждать лайк",
+      "vi": "Xác nhận trước khi thả tim"
+    },
+    "0xefe180": {
+      "src": "Спрашивать перед лайком видео",
+      "vi": "Hỏi trước khi thả tim video"
+    },
+    "0xefe1c0": {
+      "src": "Подтверждать отправку комментария",
+      "vi": "Xác nhận gửi bình luận"
+    },
+    "0xefe200": {
+      "src": "Спрашивать перед отправкой комментария",
+      "vi": "Hỏi trước khi đăng bình luận"
+    },
+    "0xefe240": {
+      "src": "Подтверждать «В избранное»",
+      "vi": "Xác nhận lưu Yêu thích"
+    },
+    "0xefe280": {
+      "src": "Спрашивать перед сохранением в избранное",
+      "vi": "Hỏi trước khi thêm video vào Yêu thích"
+    },
+    "0xefe2c0": {
+      "src": "Подтверждать репост",
+      "vi": "Xác nhận đăng lại"
+    },
+    "0xefe300": {
+      "src": "Спрашивать перед репостом",
+      "vi": "Hỏi trước khi đăng lại video"
+    },
+    "0xefe340": {
+      "src": "Подтверждать лайк комментария",
+      "vi": "Xác nhận thả tim bình luận"
+    },
+    "0xefe380": {
+      "src": "Спрашивать перед лайком комментария",
+      "vi": "Hỏi trước khi thả tim một bình luận"
+    },
+    "0xefe3c0": {
+      "src": "Подтверждать дизлайк комментария",
+      "vi": "Xác nhận không thích bình luận"
+    },
+    "0xefe400": {
+      "src": "Спрашивать перед дизлайком комментария",
+      "vi": "Hỏi trước khi bấm không thích bình luận"
+    },
+    "0xefe440": {
+      "src": "Поставить лайк комментарию?",
+      "vi": "Thả tim bình luận này?"
+    },
+    "0xefe480": {
+      "src": "Поставить дизлайк комментарию?",
+      "vi": "Bấm không thích bình luận này?"
+    },
+    "0xefe4c0": {
+      "src": "Подтверждать отправку в «Поделиться»",
+      "vi": "Xác nhận gửi trong «Chia sẻ»"
+    },
+    "0xefe500": {
+      "src": "Спрашивать перед отправкой выбранным людям",
+      "vi": "Hỏi trước khi gửi video cho người đã chọn"
+    },
+    "0xefe540": {
+      "src": "Включено",
+      "vi": "Đang bật"
+    },
+    "0xefe580": {
+      "src": "Включи скачивание без водяных знаков в меню GTok.",
+      "vi": "Hãy bật «Tải video không logo» trong Cài đặt GTok."
+    },
+    "0xefe5c0": {
+      "src": "Включить смену региона",
+      "vi": "Bật đổi khu vực"
+    },
+    "0xefe600": {
+      "src": "Внешние ссылки открываются в Safari, а не во встроенном браузере",
+      "vi": "Mở liên kết ngoài bằng Safari thay vì trình duyệt tích hợp"
+    },
+    "0xefe640": {
+      "src": "Восстанавливает текст unsent-сообщений в чате",
+      "vi": "Giữ lại nội dung tin nhắn bị thu hồi trong đoạn chat"
+    },
+    "0xefe680": {
+      "src": "Выбрать",
+      "vi": "Chọn"
+    },
+    "0xefe6c0": {
+      "src": "Выключено",
+      "vi": "Đang tắt"
+    },
+    "0xefe700": {
+      "src": "Двойной тап по видео не ставит лайк (защита от случайных)",
+      "vi": "Chạm hai lần vào video sẽ không thả tim (tránh lỡ tay)"
+    },
+    "0xefe740": {
+      "src": "Диалоги ещё не загружены",
+      "vi": "Chưa tải được danh sách đoạn chat"
+    },
+    "0xefe780": {
+      "src": "Загрузить шрифт из файла",
+      "vi": "Nhập phông chữ từ tệp"
+    },
+    "0xefe7c0": {
+      "src": "Импорт",
+      "vi": "Nhập"
+    },
+    "0xefe800": {
+      "src": "Импортировано: %lu · .ttf, .otf, .ttc",
+      "vi": "Đã nhập: %lu · .ttf, .otf, .ttc"
+    },
+    "0xefe840": {
+      "src": "Истории, видео, ЛС-активность, «прочитано»",
+      "vi": "Story, video, trạng thái hoạt động, «Đã xem»"
+    },
+    "0xefe880": {
+      "src": "Кастомный шрифт",
+      "vi": "Phông chữ tuỳ chỉnh"
+    },
+    "0xefe8c0": {
+      "src": "Мастер-переключатель невидимости. Функции ниже работают только при включённом режиме.",
+      "vi": "Công tắc chính cho Chế độ ẩn danh. Các mục bên dưới chỉ hoạt động khi bật chế độ này."
+    },
+    "0xefe900": {
+      "src": "Настройка интерфейса",
+      "vi": "Tuỳ biến giao diện"
+    },
+    "0xefe940": {
+      "src": "Органайзер таббара",
+      "vi": "Sắp xếp thanh điều hướng"
+    },
+    "0xefe980": {
+      "src": "Вкладки",
+      "vi": "Các tab"
+    },
+    "0xefe9c0": {
+      "src": "По умолчанию",
+      "vi": "Mặc định"
+    },
+    "0xefea00": {
+      "src": "Порядок изменён",
+      "vi": "Đã đổi thứ tự"
+    },
+    "0xefea40": {
+      "src": "Порядок изменён · переименовано: %lu",
+      "vi": "Đã đổi thứ tự · đổi tên: %lu"
+    },
+    "0xefea80": {
+      "src": "Переименовано: %lu",
+      "vi": "Đã đổi tên: %lu"
+    },
+    "0xefeac0": {
+      "src": "Зажми значок справа и перетащи вкладку. Нажми на строку, чтобы изменить её название.",
+      "vi": "Nhấn giữ biểu tượng bên phải để kéo đổi vị trí tab. Chạm vào dòng để đổi tên hiển thị."
+    },
+    "0xefeb00": {
+      "src": "Сброс возвращает родной порядок и названия TikTok.",
+      "vi": "Đặt lại sẽ khôi phục thứ tự và tên gốc của TikTok."
+    },
+    "0xefeb40": {
+      "src": "Сбросить порядок и названия",
+      "vi": "Khôi phục thứ tự và tên gốc"
+    },
+    "0xefeb80": {
+      "src": "Нажми, чтобы переименовать",
+      "vi": "Chạm để đổi tên"
+    },
+    "0xefebc0": {
+      "src": "Оригинал: %@",
+      "vi": "Tên gốc: %@"
+    },
+    "0xefec00": {
+      "src": "Название вкладки",
+      "vi": "Tên tab"
+    },
+    "0xefec40": {
+      "src": "Оставь поле пустым, чтобы вернуть оригинальное название.",
+      "vi": "Để trống để dùng lại tên gốc."
+    },
+    "0xefec80": {
+      "src": "Сбросить органайзер?",
+      "vi": "Đặt lại thanh điều hướng?"
+    },
+    "0xefecc0": {
+      "src": "Вернуть родной порядок и названия всех вкладок TikTok?",
+      "vi": "Khôi phục thứ tự và tên mặc định của tất cả các tab TikTok?"
+    },
+    "0xefed00": {
+      "src": "Сбросить",
+      "vi": "Đặt lại"
+    },
+    "0xefed40": {
+      "src": "Не нашел модель текущего видео для скачивания.",
+      "vi": "Không tìm thấy dữ liệu video hiện tại để tải."
+    },
+    "0xefed80": {
+      "src": "Не нашел чистую ссылку для этого поста.",
+      "vi": "Không tìm thấy liên kết video không logo cho bài đăng này."
+    },
+    "0xefedc0": {
+      "src": "Не отмечать просмотр видео",
+      "vi": "Không đánh dấu đã xem video"
+    },
+    "0xefee00": {
+      "src": "Не отмечать просмотр историй",
+      "vi": "Không đánh dấu đã xem Story"
+    },
+    "0xefee40": {
+      "src": "Смотреть истории анонимно (как с ПК)",
+      "vi": "Xem Story ẩn danh (kiểu máy tính)"
+    },
+    "0xefee80": {
+      "src": "Историю грузим публичным веб-API без сессии — своим аккаунтом за ней не ходим",
+      "vi": "Tải Story qua Web API công khai không kèm phiên đăng nhập — không để lại dấu vết tài khoản"
+    },
+    "0xefeec0": {
+      "src": "анонимно",
+      "vi": "ẩn danh"
+    },
+    "0xefef00": {
+      "src": "Не отправлять TikTok твой online/activity status",
+      "vi": "Không gửi trạng thái online/đang hoạt động cho TikTok"
+    },
+    "0xefef40": {
+      "src": "Не удалось загрузить",
+      "vi": "Không thể tải"
+    },
+    "0xefef80": {
+      "src": "Не удалось подготовить аудиофайл.",
+      "vi": "Không thể xử lý tệp âm thanh."
+    },
+    "0xefefc0": {
+      "src": "Не удалось подготовить изображение.",
+      "vi": "Không thể xử lý hình ảnh."
+    },
+    "0xeff000": {
+      "src": "Не удалось скачать изображения этого поста.",
+      "vi": "Không tải được hình ảnh của bài đăng này."
+    },
+    "0xeff040": {
+      "src": "Не удалось скачать музыку: %@",
+      "vi": "Không tải được nhạc: %@"
+    },
+    "0xeff080": {
+      "src": "Не удалось сохранить файл: %@",
+      "vi": "Không lưu được tệp: %@"
+    },
+    "0xeff0c0": {
+      "src": "Не удалось сохранить этот пост.",
+      "vi": "Không thể lưu bài đăng này."
+    },
+    "0xeff100": {
+      "src": "Не удалось сохранить: %@",
+      "vi": "Lưu thất bại: %@"
+    },
+    "0xeff140": {
+      "src": "Нет доступа к сохранению в Фото.",
+      "vi": "Chưa cấp quyền lưu vào Ảnh."
+    },
+    "0xeff180": {
+      "src": "Новый шрифт применяется после перезапуска TikTok.",
+      "vi": "Phông chữ mới sẽ áp dụng sau khi khởi động lại TikTok."
+    },
+    "0xeff1c0": {
+      "src": "Огоньки запрошены",
+      "vi": "Đã yêu cầu dữ liệu chuỗi lửa"
+    },
+    "0xeff200": {
+      "src": "Огоньков в кэше: %ld\nСерых найдено: %ld\nОтправлено сейчас: %ld\nУже писали сегодня: %ld\nБез данных о дедлайне: %ld\nЗапрошено диалогов: %ld",
+      "vi": "Chuỗi trong bộ nhớ đệm: %ld\nChuỗi sắp tắt: %ld\nĐã gửi ngay: %ld\nĐã giữ hôm nay: %ld\nChưa có hạn: %ld\nĐoạn chat đã hỏi: %ld"
+    },
+    "0xeff240": {
+      "src": "Отключить double-tap лайк",
+      "vi": "Tắt chạm đúp để thả tim"
+    },
+    "0xeff280": {
+      "src": "Открой личные сообщения один раз: после загрузки списка GTok сам подтянет огоньки по диалогам.",
+      "vi": "Hãy mở Hộp thư một lần: sau khi danh sách tải xong, GTok sẽ tự lấy dữ liệu chuỗi lửa."
+    },
+    "0xeff2c0": {
+      "src": "Открывать ссылки в Safari",
+      "vi": "Mở liên kết bằng Safari"
+    },
+    "0xeff300": {
+      "src": "Отмена",
+      "vi": "Huỷ"
+    },
+    "0xeff340": {
+      "src": "Очистить",
+      "vi": "Xoá sạch"
+    },
+    "0xeff380": {
+      "src": "Очистить сохранённые",
+      "vi": "Xoá tin nhắn đã lưu"
+    },
+    "0xeff3c0": {
+      "src": "Очистить сохранённые?",
+      "vi": "Xoá toàn bộ tin nhắn đã lưu?"
+    },
+    "0xeff400": {
+      "src": "Перезапустить",
+      "vi": "Khởi động lại"
+    },
+    "0xeff440": {
+      "src": "Поддерживаются .ttf, .otf, .ttc",
+      "vi": "Hỗ trợ .ttf, .otf, .ttc"
+    },
+    "0xeff480": {
+      "src": "Поддержка огоньков",
+      "vi": "Tự động giữ chuỗi lửa"
+    },
+    "0xeff4c0": {
+      "src": "Поддержка отправлена",
+      "vi": "Đã gửi giữ chuỗi"
+    },
+    "0xeff500": {
+      "src": "Подмена акцентного цвета",
+      "vi": "Đổi màu nhấn giao diện"
+    },
+    "0xeff540": {
+      "src": "Подменяет адрес скачивания на видео без водяного знака",
+      "vi": "Thay đường dẫn tải về bằng video gốc không logo"
+    },
+    "0xeff580": {
+      "src": "Позже",
+      "vi": "Để sau"
+    },
+    "0xeff5c0": {
+      "src": "Показывать удалённые",
+      "vi": "Hiện tin nhắn đã thu hồi"
+    },
+    "0xeff600": {
+      "src": "Проверка повторится автоматически через несколько секунд.",
+      "vi": "Hệ thống sẽ tự kiểm tra lại sau vài giây."
+    },
+    "0xeff640": {
+      "src": "Прозрачность",
+      "vi": "Độ trong suốt"
+    },
+    "0xeff680": {
+      "src": "Размер текста",
+      "vi": "Cỡ chữ"
+    },
+    "0xeff6c0": {
+      "src": "Регион",
+      "vi": "Khu vực"
+    },
+    "0xeff700": {
+      "src": "Регион изменён",
+      "vi": "Đã đổi khu vực"
+    },
+    "0xeff740": {
+      "src": "Режим призрака",
+      "vi": "Chế độ ẩn danh"
+    },
+    "0xeff780": {
+      "src": "Серых огоньков нет",
+      "vi": "Không có chuỗi nào sắp tắt"
+    },
+    "0xeff7c0": {
+      "src": "Ресурс nudge загружается",
+      "vi": "Đang tải tài nguyên nudge"
+    },
+    "0xeff800": {
+      "src": "\nЖдут загрузки ресурса: %ld\n\nGTok запросил ресурс nudge у TikTok и повторит отправку автоматически через пару минут.",
+      "vi": "\nĐang chờ tải tài nguyên: %ld\n\nGTok đã yêu cầu tài nguyên nudge từ TikTok và sẽ tự gửi lại sau vài phút."
+    },
+    "0xeff840": {
+      "src": "Системный (по умолчанию)",
+      "vi": "Mặc định hệ thống"
+    },
+    "0xeff880": {
+      "src": "Скачать",
+      "vi": "Tải xuống"
+    },
+    "0xeff8c0": {
+      "src": "Скачивание видео без водяных знаков",
+      "vi": "Tải video không logo"
+    },
+    "0xeff900": {
+      "src": "Кнопка скачивания в историях",
+      "vi": "Nút tải trên Story"
+    },
+    "0xeff940": {
+      "src": "Кнопка справа на каждой истории сохраняет её в «Фото» — и в обычном, и в анонимном просмотре",
+      "vi": "Hiện nút bên phải mỗi Story để lưu vào Ảnh — hoạt động ở cả chế độ thường và ẩn danh"
+    },
+    "0xeff980": {
+      "src": "Скачать историю",
+      "vi": "Tải Story"
+    },
+    "0xeff9c0": {
+      "src": "Не нашёл, какую историю скачивать.",
+      "vi": "Không xác định được Story cần tải."
+    },
+    "0xeffa00": {
+      "src": "Не нашёл ссылку на файл этой истории.",
+      "vi": "Không tìm thấy liên kết tệp của Story này."
+    },
+    "0xeffa40": {
+      "src": "Историю не удалось скачать.",
+      "vi": "Không tải được Story."
+    },
+    "0xeffa80": {
+      "src": "Скачивание не удалось: %@",
+      "vi": "Tải xuống thất bại: %@"
+    },
+    "0xeffac0": {
+      "src": "Скачивать музыку",
+      "vi": "Tải nhạc"
+    },
+    "0xeffb00": {
+      "src": "Скрывает отдельные вкладки родного таббара TikTok.",
+      "vi": "Ẩn từng tab trên thanh điều hướng gốc của TikTok."
+    },
+    "0xeffb40": {
+      "src": "Скрывает элементы поверх видео. Применяется сразу.",
+      "vi": "Ẩn các thành phần hiển thị trên video. Áp dụng ngay lập tức."
+    },
+    "0xeffb80": {
+      "src": "Скрывать LIVE в ленте",
+      "vi": "Ẩn LIVE trên bảng tin"
+    },
+    "0xeffbc0": {
+      "src": "Скрывать рекомендации аккаунтов",
+      "vi": "Ẩn tài khoản đề xuất"
+    },
+    "0xeffc00": {
+      "src": "Скрытый просмотр профилей",
+      "vi": "Xem hồ sơ ẩn danh"
+    },
+    "0xeffc40": {
+      "src": "Скрыть 2-й слот (Друзья/Магазин)",
+      "vi": "Ẩn mục thứ 2 (Bạn bè / Cửa hàng)"
+    },
+    "0xeffc80": {
+      "src": "Скрыть «Входящие»",
+      "vi": "Ẩn tab «Hộp thư»"
+    },
+    "0xeffcc0": {
+      "src": "Скрыть «Главная»",
+      "vi": "Ẩn tab «Trang chủ»"
+    },
+    "0xeffd00": {
+      "src": "Скрыть «Профиль»",
+      "vi": "Ẩn tab «Hồ sơ»"
+    },
+    "0xeffd40": {
+      "src": "Скрыть «в избранное»",
+      "vi": "Ẩn nút Yêu thích"
+    },
+    "0xeffd80": {
+      "src": "Скрыть «печатает…»",
+      "vi": "Ẩn trạng thái «đang nhập…»"
+    },
+    "0xeffdc0": {
+      "src": "Скрыть ИИ-видео",
+      "vi": "Ẩn video do AI tạo"
+    },
+    "0xeffe00": {
+      "src": "Скрыть в ленте",
+      "vi": "Ẩn trên bảng tin"
+    },
+    "0xeffe40": {
+      "src": "Скрыть кнопку +",
+      "vi": "Ẩn nút dấu +"
+    },
+    "0xeffe80": {
+      "src": "Скрыть кнопку поиска",
+      "vi": "Ẩn nút Tìm kiếm"
+    },
+    "0xeffec0": {
+      "src": "Скрыть кнопку стримов",
+      "vi": "Ẩn nút LIVE"
+    },
+    "0xefff00": {
+      "src": "Скрыть комментарии",
+      "vi": "Ẩn nút Bình luận"
+    },
+    "0xefff40": {
+      "src": "Скрыть лайки",
+      "vi": "Ẩn nút Thả tim"
+    },
+    "0xefff80": {
+      "src": "Скрыть музыку",
+      "vi": "Ẩn nút Âm thanh"
+    },
+    "0xefffc0": {
+      "src": "Скрыть никнейм",
+      "vi": "Ẩn tên người dùng"
+    },
+    "0xf00000": {
+      "src": "Скрыть онлайн в ЛС",
+      "vi": "Ẩn trạng thái online trong tin nhắn"
+    },
+    "0xf00040": {
+      "src": "Скрыть описание/хэштеги",
+      "vi": "Ẩn mô tả & hashtag"
+    },
+    "0xf00080": {
+      "src": "Скрыть пересылку",
+      "vi": "Ẩn nút Chia sẻ"
+    },
+    "0xf000c0": {
+      "src": "Скрыть профиль (аватар)",
+      "vi": "Ẩn ảnh đại diện"
+    },
+    "0xf00100": {
+      "src": "Скрыть слоты таббара",
+      "vi": "Ẩn các mục thanh điều hướng"
+    },
+    "0xf00140": {
+      "src": "Смена региона",
+      "vi": "Đổi khu vực"
+    },
+    "0xf00180": {
+      "src": "Сменить регион",
+      "vi": "Thay đổi khu vực"
+    },
+    "0xf001c0": {
+      "src": "Смотришь профили незаметно, но видишь своих гостей",
+      "vi": "Xem trang cá nhân người khác mà không để lại lịch sử, vẫn thấy ai xem trang mình"
+    },
+    "0xf00200": {
+      "src": "Смотришь чужие истории — тебя нет в списке смотревших",
+      "vi": "Xem Story người khác mà không hiện tên trong danh sách người xem"
+    },
+    "0xf00240": {
+      "src": "Собеседник не видит, что ты набираешь текст",
+      "vi": "Đối phương sẽ không thấy trạng thái bạn đang soạn tin nhắn"
+    },
+    "0xf00280": {
+      "src": "Сохранено %lu из %lu фото в Фото.",
+      "vi": "Đã lưu %lu/%lu ảnh vào Ảnh."
+    },
+    "0xf002c0": {
+      "src": "Сохранено в Фото.",
+      "vi": "Đã lưu vào Ảnh."
+    },
+    "0xf00300": {
+      "src": "Сохранено сообщений: %lu. Удалит весь восстановленный текст без возможности вернуть.",
+      "vi": "Tin nhắn đã lưu: %lu. Thao tác này sẽ xoá vĩnh viễn toàn bộ nội dung khôi phục."
+    },
+    "0xf00340": {
+      "src": "Стандартный шрифт TikTok",
+      "vi": "Phông chữ mặc định của TikTok"
+    },
+    "0xf00380": {
+      "src": "Убирает Promoted, suggested accounts и people you may know",
+      "vi": "Ẩn bài được tài trợ, tài khoản đề xuất và người bạn có thể biết"
+    },
+    "0xf003c0": {
+      "src": "Убирает из ленты видео с пометкой «сгенерировано ИИ»",
+      "vi": "Ẩn khỏi bảng tin các video gắn nhãn «Do AI tạo»"
+    },
+    "0xf00400": {
+      "src": "Убирает кнопку LIVE в левом верхнем углу ленты",
+      "vi": "Ẩn nút LIVE ở góc trên bên trái bảng tin"
+    },
+    "0xf00440": {
+      "src": "Убирает кнопку поиска в правом верхнем углу ленты",
+      "vi": "Ẩn nút Tìm kiếm ở góc trên bên phải bảng tin"
+    },
+    "0xf00480": {
+      "src": "Убирает рекламные ролики из ленты",
+      "vi": "Loại bỏ video quảng cáo khỏi bảng tin"
+    },
+    "0xf004c0": {
+      "src": "Убирает случайные LIVE-стримы, попадающиеся при листании",
+      "vi": "Ẩn các phiên LIVE ngẫu nhiên khi lướt bảng tin"
+    },
+    "0xf00500": {
+      "src": "Удалённые сообщения",
+      "vi": "Tin nhắn đã thu hồi"
+    },
+    "0xf00540": {
+      "src": "Уже поддержано сегодня",
+      "vi": "Đã giữ chuỗi hôm nay"
+    },
+    "0xf00580": {
+      "src": "Фото не приняло изображения: %@",
+      "vi": "Thư viện Ảnh không nhận hình ảnh: %@"
+    },
+    "0xf005c0": {
+      "src": "Функции",
+      "vi": "Tính năng"
+    },
+    "0xf00600": {
+      "src": "Цвет",
+      "vi": "Màu sắc"
+    },
+    "0xf00640": {
+      "src": "Читаешь сообщения, у собеседника не появляется «прочитано»",
+      "vi": "Đọc tin nhắn mà phía đối phương không hiện trạng thái «Đã xem»"
+    },
+    "0xf00680": {
+      "src": "Чтобы регион применился полностью, нужно перезапустить TikTok.",
+      "vi": "Cần khởi động lại TikTok để khu vực mới có hiệu lực hoàn toàn."
+    },
+    "0xf006c0": {
+      "src": "Шрифт",
+      "vi": "Phông chữ"
+    },
+    "0xf00700": {
+      "src": "Шрифт «%@» выбран. Перезапустите TikTok, чтобы он применился ко всему приложению.",
+      "vi": "Đã chọn phông «%@». Khởi động lại TikTok để áp dụng cho toàn bộ ứng dụng."
+    },
+    "0xf00740": {
+      "src": "Шрифт выбран",
+      "vi": "Đã chọn phông chữ"
+    },
+    "0xf00780": {
+      "src": "да",
+      "vi": "có"
+    },
+    "0xf007c0": {
+      "src": "нет",
+      "vi": "không"
+    },
+    "0xf00800": {
+      "src": "скрыто слотов: %lu",
+      "vi": "đã ẩn %lu mục"
+    },
+    "0xf00840": {
+      "src": "скрыто элементов: %lu",
+      "vi": "đã ẩn %lu phần tử"
+    },
+    "0xf00880": {
+      "src": "Language",
+      "vi": "Ngôn ngữ"
+    },
+    "0xf008a0": {
+      "src": "Русский",
+      "vi": "Tiếng Việt"
+    },
+    "0xf008c0": {
+      "src": "Английский",
+      "vi": "Tiếng Việt (mặc định)"
+    },
+    "0xf008e0": {
+      "src": "English",
+      "vi": "Tiếng Việt"
+    },
+    "0xf00900": {
+      "src": "Настройка ленты",
+      "vi": "Tuỳ chỉnh bảng tin"
+    },
+    "0xf00940": {
+      "src": "Фильтры применяются к ленте, поиску и профилям на этапе загрузки видео.",
+      "vi": "Bộ lọc áp dụng cho bảng tin, tìm kiếm và hồ sơ ngay khi tải video."
+    },
+    "0xf00980": {
+      "src": "Фильтр по дате",
+      "vi": "Lọc theo ngày đăng"
+    },
+    "0xf009c0": {
+      "src": "Фильтр по длительности",
+      "vi": "Lọc theo thời lượng"
+    },
+    "0xf00a00": {
+      "src": "Чёрный список слов",
+      "vi": "Từ khoá chặn"
+    },
+    "0xf00a40": {
+      "src": "Фильтров: %lu",
+      "vi": "Bộ lọc: %lu"
+    },
+    "0xf00a80": {
+      "src": "Слов: %lu",
+      "vi": "Từ khoá: %lu"
+    },
+    "0xf00ac0": {
+      "src": "Длиннее %@",
+      "vi": "Dài hơn %@"
+    },
+    "0xf00b00": {
+      "src": "Короче %@",
+      "vi": "Ngắn hơn %@"
+    },
+    "0xf00b60": {
+      "src": "Пороги",
+      "vi": "Ngưỡng lọc"
+    },
+    "0xf00ba0": {
+      "src": "Мастер-переключатель фильтра длительности",
+      "vi": "Bật bộ lọc thời lượng"
+    },
+    "0xf00be0": {
+      "src": "Скрывает из ленты, поиска и профилей видео короче или длиннее выбранной длительности.",
+      "vi": "Ẩn khỏi bảng tin, tìm kiếm và hồ sơ các video ngắn hoặc dài hơn ngưỡng đã chọn."
+    },
+    "0xf00c20": {
+      "src": "Скрывать длиннее",
+      "vi": "Ẩn video dài hơn"
+    },
+    "0xf00c60": {
+      "src": "Убирать видео длиннее верхнего порога",
+      "vi": "Loại bỏ video vượt quá thời lượng tối đa"
+    },
+    "0xf00ca0": {
+      "src": "Длиннее чем",
+      "vi": "Dài hơn"
+    },
+    "0xf00ce0": {
+      "src": "Скрывать короче",
+      "vi": "Ẩn video ngắn hơn"
+    },
+    "0xf00d20": {
+      "src": "Убирать видео короче нижнего порога",
+      "vi": "Loại bỏ video ngắn hơn thời lượng tối thiểu"
+    },
+    "0xf00d60": {
+      "src": "Короче чем",
+      "vi": "Ngắn hơn"
+    },
+    "0xf00da0": {
+      "src": "Мастер-переключатель словесного фильтра",
+      "vi": "Bật bộ lọc từ khoá"
+    },
+    "0xf00de0": {
+      "src": "Слова и хэштеги",
+      "vi": "Từ khoá và hashtag"
+    },
+    "0xf00e20": {
+      "src": "Скрывает видео, у которых в описании или хэштегах есть эти слова. Регистр и знак «#» не важны. Смахни строку влево, чтобы удалить.",
+      "vi": "Ẩn video có chứa các từ này trong mô tả hoặc hashtag. Không phân biệt hoa thường hay dấu «#». Vuốt sang trái để xoá."
+    },
+    "0xf00e60": {
+      "src": "Добавить слово",
+      "vi": "Thêm từ khoá"
+    },
+    "0xf00ea0": {
+      "src": "Видео с этим словом в описании или хэштегах скроется из ленты.",
+      "vi": "Video chứa từ khoá này trong mô tả hoặc hashtag sẽ bị ẩn khỏi bảng tin."
+    },
+    "0xf00ee0": {
+      "src": "слово или #хэштег",
+      "vi": "từ khoá hoặc #hashtag"
+    },
+    "0xf00f20": {
+      "src": "Добавить",
+      "vi": "Thêm"
+    },
+    "0xf00f60": {
+      "src": "Блокировка входа",
+      "vi": "Khoá ứng dụng"
+    },
+    "0xf00fa0": {
+      "src": "Face ID / код-пароль",
+      "vi": "Face ID / Mật mã"
+    },
+    "0xf00fe0": {
+      "src": "Face ID, Touch ID или код-пароль",
+      "vi": "Face ID, Touch ID hoặc Mật mã"
+    },
+    "0xf01020": {
+      "src": "TikTok откроется только после подтверждения владельца. Если на устройстве нет биометрии и код-пароля, замок снимается сам.",
+      "vi": "Yêu cầu xác thực chủ máy mới mở được TikTok. Nếu thiết bị không cài sinh trắc học hoặc mật mã, khoá sẽ tự tắt."
+    },
+    "0xf01060": {
+      "src": "Блокировать при возврате",
+      "vi": "Khoá lại khi thoát ra ngoài"
+    },
+    "0xf010a0": {
+      "src": "Свернул TikTok — при возврате снова попросит разблокировку",
+      "vi": "Thoát ra màn hình chính rồi quay lại TikTok sẽ hỏi mở khoá lại"
+    },
+    "0xf010e0": {
+      "src": "Скрывать в переключателе приложений",
+      "vi": "Che màn hình ở trình đa nhiệm"
+    },
+    "0xf01120": {
+      "src": "Закрывает превью TikTok шторкой в переключателе приложений",
+      "vi": "Che mờ bản xem trước của TikTok khi mở trình chuyển đổi ứng dụng"
+    },
+    "0xf01160": {
+      "src": "TikTok заблокирован",
+      "vi": "TikTok đang bị khoá"
+    },
+    "0xf011a0": {
+      "src": "Разблокировать",
+      "vi": "Mở khoá"
+    },
+    "0xf011e0": {
+      "src": "Разблокируйте TikTok",
+      "vi": "Mở khoá TikTok"
+    },
+    "0xf01220": {
+      "src": "Ввести код-пароль",
+      "vi": "Nhập mật mã"
+    },
+    "0xf01260": {
+      "src": "Автоперевод",
+      "vi": "Tự động dịch"
+    },
+    "0xf01280": {
+      "src": "Auto-translation",
+      "vi": "Tự động dịch"
+    },
+    "0xf012a0": {
+      "src": "Язык перевода",
+      "vi": "Ngôn ngữ dịch"
+    },
+    "0xf012c0": {
+      "src": "Translation language",
+      "vi": "Ngôn ngữ dịch"
+    },
+    "0xf012e0": {
+      "src": "Add your own translation",
+      "vi": "Thêm bản dịch riêng"
+    },
+    "0xf01300": {
+      "src": "All GTok texts are translated automatically via Google Translate and stored on the device.",
+      "vi": "Bản GTok Lite này đã được Việt hoá 100% nguyên bản (không dùng Google Dịch)."
+    },
+    "0xf01320": {
+      "src": "Переводим… %lu из %lu",
+      "vi": "Đang dịch… %lu/%lu"
+    },
+    "0xf01360": {
+      "src": "Перевод добавлен",
+      "vi": "Đã thêm bản dịch"
+    },
+    "0xf01380": {
+      "src": "Translation added",
+      "vi": "Đã thêm bản dịch"
+    },
+    "0xf013a0": {
+      "src": "GTok переключён на «%@».",
+      "vi": "Đã chuyển GTok sang «%@»."
+    },
+    "0xf013e0": {
+      "src": "Не удалось перевести: %@",
+      "vi": "Dịch thất bại: %@"
+    },
+    "0xf01400": {
+      "src": "Translation failed: %@",
+      "vi": "Dịch thất bại: %@"
+    },
+    "0xf01440": {
+      "src": "Видео офлайн",
+      "vi": "Video ngoại tuyến"
+    },
+    "0xf01480": {
+      "src": "Свой лимит офлайн-видео",
+      "vi": "Tuỳ chỉnh giới hạn video ngoại tuyến"
+    },
+    "0xf014c0": {
+      "src": "Снимает потолок в 480 роликов",
+      "vi": "Gỡ giới hạn tối đa 480 video"
+    },
+    "0xf01500": {
+      "src": "Сколько роликов",
+      "vi": "Số lượng video"
+    },
+    "0xf01540": {
+      "src": "%ld видео",
+      "vi": "%ld video"
+    },
+    "0xf01580": {
+      "src": "Своё количество",
+      "vi": "Số lượng tuỳ chọn"
+    },
+    "0xf015c0": {
+      "src": "Ввести число вручную",
+      "vi": "Nhập số thủ công"
+    },
+    "0xf01600": {
+      "src": "около %.0f МБ",
+      "vi": "khoảng %.0f MB"
+    },
+    "0xf01640": {
+      "src": "около %.1f ГБ",
+      "vi": "khoảng %.1f GB"
+    },
+    "0xf01680": {
+      "src": "Сколько роликов держать офлайн. Это запрос к серверу — сколько он реально отдаст, зависит от него.",
+      "vi": "Số video muốn lưu xem ngoại tuyến. Đây là mức yêu cầu gửi lên máy chủ — số lượng thực tế phụ thuộc vào máy chủ."
+    },
+    "0xf016c0": {
+      "src": "TikTok сам разрешает не больше 480 роликов. GTok снимает это ограничение: клиент попросит столько, сколько выбрано здесь. Место на диске занимается настоящее, так что смотри на оценку под каждым пунктом.",
+      "vi": "TikTok mặc định giới hạn tối đa 480 video. GTok gỡ bỏ trần này để ứng dụng yêu cầu đúng số lượng bạn chọn. Video chiếm dung lượng thật trên máy nên hãy chú ý ước tính bên dưới."
+    },
+    "0xf01700": {
+      "src": "Подписки",
+      "vi": "Đang follow"
+    },
+    "0xf01740": {
+      "src": "Поиск по людям",
+      "vi": "Tìm theo tên người dùng"
+    },
+    "0xf01780": {
+      "src": "Обновить список подписок",
+      "vi": "Cập nhật danh sách đang follow"
+    },
+    "0xf017c0": {
+      "src": "Загружаю подписки…",
+      "vi": "Đang tải danh sách đang follow…"
+    },
+    "0xf01800": {
+      "src": "Людей: %lu",
+      "vi": "Số người: %lu"
+    },
+    "0xf01840": {
+      "src": "Никого не нашлось",
+      "vi": "Không tìm thấy ai"
+    },
+    "0xf01880": {
+      "src": "Подписки ещё не загружены",
+      "vi": "Chưa tải danh sách đang follow"
+    },
+    "0xf018c0": {
+      "src": "Нажми «Обновить список подписок» — GTok спросит его у TikTok.",
+      "vi": "Nhấn «Cập nhật danh sách đang follow» để GTok lấy danh sách từ TikTok."
+    },
+    "0xf01900": {
+      "src": "Выбрать из подписок",
+      "vi": "Chọn từ danh sách đang follow"
+    },
+    "0xf01940": {
+      "src": "Список людей, на которых ты подписан, с поиском",
+      "vi": "Danh sách người bạn đang follow kèm tìm kiếm"
+    },
+    "0xf01980": {
+      "src": "Отмеченные авторы попадут в чёрный список — их видео исчезнут из ленты, поиска и профилей.",
+      "vi": "Các tác giả được đánh dấu sẽ vào danh sách chặn — video của họ sẽ biến mất khỏi bảng tin, tìm kiếm và hồ sơ."
+    },
+    "0xf019c0": {
+      "src": "Чьи репосты показывать",
+      "vi": "Cho phép hiện bài đăng lại của"
+    },
+    "0xf01a00": {
+      "src": "Исключений: %lu",
+      "vi": "Ngoại lệ: %lu"
+    },
+    "0xf01a40": {
+      "src": "Скрываются у всех",
+      "vi": "Ẩn của tất cả mọi người"
+    },
+    "0xf01a80": {
+      "src": "Репосты этих людей останутся в ленте, у остальных — скроются. Список берётся из твоих подписок.",
+      "vi": "Bài đăng lại của những người này vẫn hiện trên bảng tin, của người khác sẽ bị ẩn. Danh sách lấy từ mục Đang follow."
+    },
+    "0xf01ac0": {
+      "src": "Скрывать репосты",
+      "vi": "Ẩn bài đăng lại"
+    },
+    "0xf01b00": {
+      "src": "Убирает чужие репосты из «Подписок» и «Друзей», оставляя их собственные видео",
+      "vi": "Ẩn video người khác đăng lại trong «Đang follow» và «Bạn bè», chỉ giữ video chính chủ"
+    },
+    "0xf01b40": {
+      "src": "%@ — команда GCONNECT",
+      "vi": "%@ — đội ngũ GCONNECT"
+    },
+    "0xf01b80": {
+      "src": "%@ поддерживает разработку GCONNECT",
+      "vi": "%@ đang ủng hộ phát triển GCONNECT"
+    },
+    "0xf01bc0": {
+      "src": "Поддержи разработку GCONNECT",
+      "vi": "Ủng hộ phát triển GCONNECT"
+    },
+    "0xf01c00": {
+      "src": "Спасибо за поддержку!",
+      "vi": "Cảm ơn bạn đã ủng hộ!"
+    },
+    "0xf01c40": {
+      "src": "Твой значок видят все, у кого стоит GTok: в ленте, комментариях, профиле и директе.",
+      "vi": "Huy hiệu của bạn hiển thị với mọi người dùng GTok ở bảng tin, bình luận, hồ sơ và tin nhắn."
+    },
+    "0xf01c80": {
+      "src": "Команда GCONNECT — делает GTok, Ghostgram и другие проекты",
+      "vi": "Đội ngũ GCONNECT — phát triển GTok, Ghostgram và các dự án khác"
+    },
+    "0xf01cc0": {
+      "src": "Значок GTok — подарок от %@",
+      "vi": "Huy hiệu GTok — quà tặng từ %@"
+    },
+    "0xf01d00": {
+      "src": "Поддерживает проекты GCONNECT — у него значок GTok",
+      "vi": "Người ủng hộ dự án GCONNECT — sở hữu huy hiệu GTok"
+    },
+    "0xf01d40": {
+      "src": "Отметка рядом с твоим ником в TikTok. Её видят все, у кого стоит GTok — в ленте, комментариях, профиле и директе.",
+      "vi": "Biểu tượng cạnh tên TikTok của bạn. Hiển thị với tất cả người dùng GTok ở bảng tin, bình luận, hồ sơ và tin nhắn."
+    },
+    "0xf01d80": {
+      "src": "Твой значок",
+      "vi": "Huy hiệu của bạn"
+    },
+    "0xf01dc0": {
+      "src": "Так будет у тебя",
+      "vi": "Xem trước hiển thị của bạn"
+    },
+    "0xf01e00": {
+      "src": "твой ник",
+      "vi": "tên của bạn"
+    },
+    "0xf01e40": {
+      "src": "Призрак GCONNECT у ника — навсегда",
+      "vi": "Biểu tượng GCONNECT cạnh tên — vĩnh viễn"
+    },
+    "0xf01e80": {
+      "src": "Своя картинка и свой текст по тапу",
+      "vi": "Hình ảnh và chữ tuỳ chỉnh khi chạm vào"
+    },
+    "0xf01ec0": {
+      "src": "Получить в Telegram",
+      "vi": "Nhận qua Telegram"
+    },
+    "0xf01f00": {
+      "src": "Оплата разовая · Telegram Stars прямо в боте",
+      "vi": "Thanh toán một lần · Telegram Stars ngay trong bot"
+    },
+    "0xf01f40": {
+      "src": "Скопировано: %@",
+      "vi": "Đã sao chép: %@"
+    },
+    "0xf01f80": {
+      "src": "Свой значок",
+      "vi": "Huy hiệu riêng"
+    },
+    "0xf01fc0": {
+      "src": "Значок GTok",
+      "vi": "Huy hiệu GTok"
+    },
+    "0xf02020": {
+      "src": "Показывать значки",
+      "vi": "Hiển thị huy hiệu"
+    },
+    "0xf02060": {
+      "src": "Значки GTok рядом с никами",
+      "vi": "Huy hiệu GTok cạnh tên người dùng"
+    },
+    "0xf020a0": {
+      "src": "Значки у ников — их видят все пользователи GTok",
+      "vi": "Huy hiệu cạnh tên — hiển thị với mọi người dùng GTok"
+    },
+    "0xf020e0": {
+      "src": "Мой значок",
+      "vi": "Huy hiệu của tôi"
+    },
+    "0xf02120": {
+      "src": "Список значков",
+      "vi": "Danh sách huy hiệu"
+    },
+    "0xf02160": {
+      "src": "Получить значок",
+      "vi": "Nhận huy hiệu"
+    },
+    "0xf021a0": {
+      "src": "Свой значок или значок GTok — навсегда",
+      "vi": "Huy hiệu riêng hoặc huy hiệu GTok — vĩnh viễn"
+    },
+    "0xf021e0": {
+      "src": "Скопировать мой UID",
+      "vi": "Sao chép UID của tôi"
+    },
+    "0xf02220": {
+      "src": "UID скопирован",
+      "vi": "Đã sao chép UID"
+    },
+    "0xf02260": {
+      "src": "Войди в аккаунт TikTok",
+      "vi": "Hãy đăng nhập tài khoản TikTok"
+    },
+    "0xf022a0": {
+      "src": "Пока нет",
+      "vi": "Chưa có"
+    },
+    "0xf022e0": {
+      "src": "значок GTok",
+      "vi": "huy hiệu GTok"
+    },
+    "0xf02300": {
+      "src": "свой значок",
+      "vi": "huy hiệu riêng"
+    },
+    "0xf02340": {
+      "src": "значок команды GTok",
+      "vi": "huy hiệu đội ngũ GTok"
+    },
+    "0xf02380": {
+      "src": "У тебя %@ №%lu",
+      "vi": "Bạn đang có %@ số %lu"
+    },
+    "0xf023c0": {
+      "src": "Обновить список",
+      "vi": "Cập nhật danh sách"
+    },
+    "0xf02400": {
+      "src": "Обновляю…",
+      "vi": "Đang cập nhật…"
+    },
+    "0xf02440": {
+      "src": "Значков: %lu · %@",
+      "vi": "Huy hiệu: %lu · %@"
+    },
+    "0xf02480": {
+      "src": "Список обновлён",
+      "vi": "Đã cập nhật danh sách"
+    },
+    "0xf024c0": {
+      "src": "Список уже свежий",
+      "vi": "Danh sách đã mới nhất"
+    },
+    "0xf02500": {
+      "src": "Не удалось обновить: %@",
+      "vi": "Cập nhật thất bại: %@"
+    },
+    "0xf02540": {
+      "src": "Значки видят все, у кого стоит GTok: в ленте, комментариях, профиле и директе. Тап по значку — кто это и как получить такой же.",
+      "vi": "Mọi người dùng GTok đều thấy huy hiệu ở bảng tin, bình luận, hồ sơ và tin nhắn. Chạm vào huy hiệu để xem thông tin."
+    },
+    "0xf02580": {
+      "src": "Список хранится на телефоне и обновляется сам: при запуске, раз в полчаса и сразу после возвращения из бота.",
+      "vi": "Danh sách được lưu trên máy và tự cập nhật khi mở app, mỗi 30 phút và ngay khi quay lại từ bot."
+    },
+    "0xf025c0": {
+      "src": "Этот человек",
+      "vi": "Người này"
+    },
+    "0xf02600": {
+      "src": "%@ — член команды разработки GTok",
+      "vi": "%@ — thành viên đội ngũ phát triển GTok"
+    },
+    "0xf02640": {
+      "src": "%@ получил(а) значок GTok в подарок от %@",
+      "vi": "%@ nhận được huy hiệu GTok do %@ tặng"
+    },
+    "0xf02680": {
+      "src": "%@ поддержал(а) разработку GTok",
+      "vi": "%@ đã ủng hộ phát triển GTok"
+    },
+    "0xf026c0": {
+      "src": "Подробнее",
+      "vi": "Chi tiết"
+    },
+    "0xf02700": {
+      "src": "Поддержать",
+      "vi": "Ủng hộ"
+    },
+    "0xf02740": {
+      "src": "Поддержите разработку",
+      "vi": "Ủng hộ quá trình phát triển"
+    },
+    "0xf02780": {
+      "src": "Станьте спонсором разработки GTok и получите уникальный значок у ника — его видят все, у кого стоит GTok.",
+      "vi": "Trở thành nhà tài trợ GTok và nhận huy hiệu độc quyền cạnh tên — hiển thị với mọi người dùng GTok."
+    },
+    "0xf027c0": {
+      "src": "Откройте бота",
+      "vi": "Mở bot"
+    },
+    "0xf02800": {
+      "src": "Кнопка «Поддержать» откроет @%@ — он сразу узнает твой аккаунт TikTok",
+      "vi": "Nhấn «Ủng hộ» để mở @%@ — bot sẽ tự nhận diện tài khoản TikTok của bạn"
+    },
+    "0xf02840": {
+      "src": "Кнопка «Поддержать» откроет бота GTok — он сразу узнает твой аккаунт TikTok",
+      "vi": "Nhấn «Ủng hộ» để mở bot GTok — bot sẽ tự nhận diện tài khoản TikTok của bạn"
+    },
+    "0xf02880": {
+      "src": "Оплатите значок",
+      "vi": "Thanh toán huy hiệu"
+    },
+    "0xf028c0": {
+      "src": "Оплатите от %@ (%@)",
+      "vi": "Thanh toán từ %@ (%@)"
+    },
+    "0xf02900": {
+      "src": "Оплатите от %@",
+      "vi": "Thanh toán từ %@"
+    },
+    "0xf02940": {
+      "src": "Telegram Stars или криптой через @CryptoBot — прямо в боте",
+      "vi": "Telegram Stars hoặc tiền mã hoá qua @CryptoBot ngay trong bot"
+    },
+    "0xf02980": {
+      "src": "Telegram Stars — прямо в боте",
+      "vi": "Telegram Stars ngay trong bot"
+    },
+    "0xf029c0": {
+      "src": "Получите значок",
+      "vi": "Nhận huy hiệu"
+    },
+    "0xf02a00": {
+      "src": "Он сразу появится у ника и будет виден всем пользователям GTok",
+      "vi": "Huy hiệu sẽ hiện ngay cạnh tên bạn với mọi người dùng GTok"
+    },
+    "0xf02a40": {
+      "src": "Сервер значков недоступен",
+      "vi": "Máy chủ huy hiệu không phản hồi"
+    },
+    "0xf02a80": {
+      "src": "Не удалось узнать адрес бота. Проверь интернет и попробуй ещё раз через минуту.",
+      "vi": "Không lấy được địa chỉ bot. Kiểm tra mạng và thử lại sau một phút."
+    },
+    "0xf02ac0": {
+      "src": "Замок на переписку",
+      "vi": "Khoá đoạn chat"
+    },
+    "0xf02b00": {
+      "src": "Переписки",
+      "vi": "Đoạn chat"
+    },
+    "0xf02b40": {
+      "src": "Диалоги",
+      "vi": "Cuộc trò chuyện"
+    },
+    "0xf02b60": {
+      "src": "Face ID, Touch ID или код-пароль на выбранные диалоги",
+      "vi": "Khoá từng cuộc trò chuyện bằng Face ID, Touch ID hoặc Mật mã"
+    },
+    "0xf02ba0": {
+      "src": "Выбранные переписки открываются только после Face ID, Touch ID или код-пароля. Остальной TikTok работает как обычно. Если на устройстве нет ни биометрии, ни код-пароля, замок снимается сам.",
+      "vi": "Các đoạn chat đã chọn chỉ mở được sau khi xác thực Face ID, Touch ID hoặc Mật mã. Phần còn lại của TikTok hoạt động bình thường. Nếu máy không đặt mật mã/sinh trắc học, khoá sẽ tự tắt."
+    },
+    "0xf02be0": {
+      "src": "Переписка заблокирована",
+      "vi": "Đoạn chat đã bị khoá"
+    },
+    "0xf02c20": {
+      "src": "Откройте переписку",
+      "vi": "Mở khoá đoạn chat"
+    },
+    "0xf02c60": {
+      "src": "Диалогов под замком: %lu",
+      "vi": "Đoạn chat đang khoá: %lu"
+    },
+    "0xf02ca0": {
+      "src": "Ни один диалог не выбран",
+      "vi": "Chưa chọn đoạn chat nào"
+    },
+    "0xf02ce0": {
+      "src": "Диалогов пока не видно",
+      "vi": "Chưa thấy đoạn chat nào"
+    },
+    "0xf02d20": {
+      "src": "Открой «Входящие» в TikTok один раз — после этого список появится здесь.",
+      "vi": "Hãy mở «Hộp thư» trong TikTok một lần — danh sách đoạn chat sẽ xuất hiện tại đây."
+    },
+    "0xf02d60": {
+      "src": "Не обновлять ленту свайпом",
+      "vi": "Tắt vuốt xuống để làm mới"
+    },
+    "0xf02da0": {
+      "src": "Рывок вниз в начале ленты больше её не перезагружает",
+      "vi": "Kéo xuống ở đầu bảng tin sẽ không tải lại bảng tin nữa"
+    },
+    "0xf02e20": {
+      "src": "Меню GTok",
+      "vi": "Menu GTok"
+    },
+    "0xf02e80": {
+      "src": "Контент",
+      "vi": "Nội dung"
+    },
+    "0xf02ec0": {
+      "src": "Приватность",
+      "vi": "Riêng tư"
+    },
+    "0xf02f00": {
+      "src": "Ещё",
+      "vi": "Thêm"
+    },
+    "0xf02f20": {
+      "src": "Скачивание",
+      "vi": "Tải xuống"
+    },
+    "0xf02f60": {
+      "src": "Лента и фильтры",
+      "vi": "Bảng tin & Bộ lọc"
+    },
+    "0xf02fa0": {
+      "src": "Видео и истории",
+      "vi": "Video & Story"
+    },
+    "0xf02fe0": {
+      "src": "Комментарии",
+      "vi": "Bình luận"
+    },
+    "0xf03020": {
+      "src": "Защита",
+      "vi": "Bảo mật"
+    },
+    "0xf03060": {
+      "src": "Сообщения и огоньки",
+      "vi": "Tin nhắn & Chuỗi lửa"
+    },
+    "0xf030a0": {
+      "src": "Интерфейс",
+      "vi": "Giao diện"
+    },
+    "0xf030e0": {
+      "src": "Регион и VPN",
+      "vi": "Khu vực & VPN"
+    },
+    "0xf03120": {
+      "src": "Дополнительно",
+      "vi": "Nâng cao"
+    },
+    "0xf03160": {
+      "src": "Сохранено в «Фото»",
+      "vi": "Đã lưu vào Ảnh"
+    },
+    "0xf031a0": {
+      "src": "Не удалось скачать картинку",
+      "vi": "Không tải được ảnh"
+    },
+    "0xf031e0": {
+      "src": "Не нашёл файл картинки.",
+      "vi": "Không tìm thấy tệp ảnh."
+    },
+    "0xf03220": {
+      "src": "У этого звука нет ссылки на файл.",
+      "vi": "Âm thanh này không có liên kết tệp."
+    },
+    "0xf03260": {
+      "src": "Без рекламы",
+      "vi": "Chặn quảng cáo"
+    },
+    "0xf032a0": {
+      "src": "Вкл",
+      "vi": "Bật"
+    },
+    "0xf032c0": {
+      "src": "Код-пароль",
+      "vi": "Mật mã"
+    },
+    "0xf03300": {
+      "src": "Скрыто: %ld",
+      "vi": "Đã ẩn: %ld"
+    },
+    "0xf03340": {
+      "src": "Истории и профиль",
+      "vi": "Story & Hồ sơ"
+    },
+    "0xf03380": {
+      "src": "Без водяных знаков",
+      "vi": "Không logo"
+    },
+    "0xf033c0": {
+      "src": "Долгое нажатие → «Скачать» сохраняет чистый файл",
+      "vi": "Nhấn giữ → «Lưu video» sẽ tải tệp gốc không logo"
+    },
+    "0xf03400": {
+      "src": "Открывает «Поделиться» с готовым видео",
+      "vi": "Mở bảng «Chia sẻ» với video đã tải sẵn"
+    },
+    "0xf03440": {
+      "src": "Спрашивает перед сохранением в «Фото»",
+      "vi": "Hỏi xác nhận trước khi lưu vào Ảnh"
+    },
+    "0xf03480": {
+      "src": "Снимает запрет автора на скачивание",
+      "vi": "Bỏ qua giới hạn cấm tải video của tác giả"
+    },
+    "0xf034c0": {
+      "src": "Звук по долгому нажатию на диск",
+      "vi": "Nhấn giữ đĩa nhạc để tải âm thanh"
+    },
+    "0xf03500": {
+      "src": "Зажми крутящийся диск — сохранится трек",
+      "vi": "Nhấn giữ biểu tượng đĩa nhạc đang xoay để lưu bài nhạc"
+    },
+    "0xf03540": {
+      "src": "Круглая кнопка справа на каждой истории",
+      "vi": "Nút tròn bên phải trên mỗi Story"
+    },
+    "0xf03580": {
+      "src": "Медиа из комментариев",
+      "vi": "Ảnh & sticker bình luận"
+    },
+    "0xf035c0": {
+      "src": "Долгое нажатие на картинку или стикер",
+      "vi": "Nhấn giữ vào ảnh hoặc sticker trong bình luận"
+    },
+    "0xf03600": {
+      "src": "Зажми войс — откроется аудиофайл",
+      "vi": "Nhấn giữ bình luận thoại để mở tệp âm thanh"
+    },
+    "0xf03640": {
+      "src": "Аватар по долгому нажатию",
+      "vi": "Nhấn giữ ảnh đại diện"
+    },
+    "0xf03680": {
+      "src": "Сохраняет аватар в лучшем качестве",
+      "vi": "Lưu ảnh đại diện ở chất lượng cao nhất"
+    },
+    "0xf036c0": {
+      "src": "Слайдшоу из нескольких фото: GTok спросит — сохранить все, только текущее или выбрать вручную.",
+      "vi": "Bài đăng nhiều ảnh: GTok sẽ hỏi lưu tất cả, chỉ ảnh hiện tại hay tự chọn từng ảnh."
+    },
+    "0xf03700": {
+      "src": "Фильтры",
+      "vi": "Bộ lọc"
+    },
+    "0xf03740": {
+      "src": "Убрать из ленты",
+      "vi": "Ẩn khỏi bảng tin"
+    },
+    "0xf03780": {
+      "src": "Прокрутка",
+      "vi": "Cuộn trang"
+    },
+    "0xf037c0": {
+      "src": "Реклама внутри роликов",
+      "vi": "Quảng cáo lồng trong video"
+    },
+    "0xf03800": {
+      "src": "Скорость, фон и субтитры",
+      "vi": "Tốc độ, chạy nền & phụ đề"
+    },
+    "0xf03840": {
+      "src": "Не повторять видео",
+      "vi": "Không tự lặp lại video"
+    },
+    "0xf03880": {
+      "src": "Видео останавливается в конце и не запускается заново",
+      "vi": "Video dừng lại khi phát hết thay vì tự chạy lại từ đầu"
+    },
+    "0xf038c0": {
+      "src": "Сведения о видео",
+      "vi": "Thông tin video"
+    },
+    "0xf03900": {
+      "src": "Добавляет дату в нативную строку автора TikTok",
+      "vi": "Thêm ngày đăng vào dòng tên tác giả của TikTok"
+    },
+    "0xf03940": {
+      "src": "Добавляет страну в нативную строку автора независимо от даты",
+      "vi": "Thêm quốc gia vào dòng tên tác giả độc lập với ngày đăng"
+    },
+    "0xf03980": {
+      "src": "Предупреждения",
+      "vi": "Cảnh báo"
+    },
+    "0xf039c0": {
+      "src": "Истории",
+      "vi": "Story"
+    },
+    "0xf03a00": {
+      "src": "Список",
+      "vi": "Danh sách"
+    },
+    "0xf03a40": {
+      "src": "Написание",
+      "vi": "Soạn thảo"
+    },
+    "0xf03a80": {
+      "src": "Панель",
+      "vi": "Bảng công cụ"
+    },
+    "0xf03ac0": {
+      "src": "Серверный лимит комментариев может отличаться от клиентского.",
+      "vi": "Giới hạn bình luận của máy chủ có thể khác với máy khách."
+    },
+    "0xf03b00": {
+      "src": "Блокировка",
+      "vi": "Khoá bảo vệ"
+    },
+    "0xf03b40": {
+      "src": "Подтверждения",
+      "vi": "Xác nhận"
+    },
+    "0xf03b80": {
+      "src": "Спрашивать перед лайком, подпиской, репостом и комментарием",
+      "vi": "Hỏi xác nhận trước khi thả tim, follow, đăng lại hoặc bình luận"
+    },
+    "0xf03bc0": {
+      "src": "Сообщения",
+      "vi": "Tin nhắn"
+    },
+    "0xf03c00": {
+      "src": "Огоньки",
+      "vi": "Chuỗi lửa"
+    },
+    "0xf03c40": {
+      "src": "Данные огоньков ещё не загружены (запрошено диалогов: %ld).\n\nGTok повторит отправку сам, как только TikTok их отдаст. Можно ускорить, открыв «Входящие».",
+      "vi": "Chưa tải xong dữ liệu chuỗi lửa (đã hỏi %ld đoạn chat).\n\nGTok sẽ tự gửi lại ngay khi TikTok trả dữ liệu. Mở «Hộp thư» để tải nhanh hơn."
+    },
+    "0xf03c80": {
+      "src": "Огоньков: %ld (серых: %ld)\nПоставлено в отправку: %ld\nПропущено: %ld",
+      "vi": "Chuỗi lửa: %ld (sắp tắt: %ld)\nĐã xếp hàng gửi: %ld\nĐã bỏ qua: %ld"
+    },
+    "0xf03cc0": {
+      "src": "Цвет и тема",
+      "vi": "Màu sắc & Chủ đề"
+    },
+    "0xf03d00": {
+      "src": "OLED-клавиатура работает только при включённой OLED-теме.",
+      "vi": "Bàn phím OLED chỉ hoạt động khi đã bật chế độ OLED."
+    },
+    "0xf03d40": {
+      "src": "Лента",
+      "vi": "Bảng tin"
+    },
+    "0xf03d80": {
+      "src": "Приглушить интерфейс поверх видео",
+      "vi": "Làm mờ giao diện đè lên video"
+    },
+    "0xf03dc0": {
+      "src": "Кнопки, ник, описание и музыка становятся полупрозрачными; нажимаются как обычно",
+      "vi": "Nút tương tác, tên, mô tả và nhạc trở nên bán trong suốt nhưng vẫn bấm bình thường"
+    },
+    "0xf03e00": {
+      "src": "Нужен перезапуск",
+      "vi": "Cần khởi động lại"
+    },
+    "0xf03e40": {
+      "src": "Полностью закрой TikTok и открой заново, чтобы приглушение применилось ко всей ленте.",
+      "vi": "Hãy tắt hẳn TikTok rồi mở lại để áp dụng độ mờ cho toàn bộ bảng tin."
+    },
+    "0xf03e80": {
+      "src": "Полностью закрой TikTok и открой заново, чтобы новый размер применился ко всем аватаркам.",
+      "vi": "Hãy tắt hẳn TikTok rồi mở lại để áp dụng kích thước mới cho mọi ảnh đại diện."
+    },
+    "0xf03ec0": {
+      "src": "Понятно",
+      "vi": "Đã hiểu"
+    },
+    "0xf03f00": {
+      "src": "Верх ленты",
+      "vi": "Đầu bảng tin"
+    },
+    "0xf03f40": {
+      "src": "Таббар",
+      "vi": "Thanh điều hướng"
+    },
+    "0xf03f80": {
+      "src": "Камера",
+      "vi": "Camera"
+    },
+    "0xf03fc0": {
+      "src": "Скриншоты",
+      "vi": "Ảnh chụp màn hình"
+    },
+    "0xf04000": {
+      "src": "Профиль",
+      "vi": "Hồ sơ"
+    },
+    "0xf04040": {
+      "src": "Ссылки",
+      "vi": "Liên kết"
+    },
+    "0xf04080": {
+      "src": "Воспроизведение",
+      "vi": "Phát lại"
+    },
+    "0xf040c0": {
+      "src": "Фоновое воспроизведение",
+      "vi": "Phát trong nền"
+    },
+    "0xf04100": {
+      "src": "Данные и жесты",
+      "vi": "Dữ liệu & Cử chỉ"
+    },
+    "0xf04140": {
+      "src": "«Только звук» продолжает аудио при выключенном экране.",
+      "vi": "«Chỉ âm thanh» tiếp tục phát tiếng khi tắt màn hình."
+    },
+    "0xf04180": {
+      "src": "Аудиофайл откроется в системном меню сохранения.",
+      "vi": "Tệp âm thanh sẽ mở trong menu chia sẻ/lưu của hệ thống."
+    },
+    "0xf041c0": {
+      "src": "Жест открывает меню поверх текущего экрана TikTok.",
+      "vi": "Cử chỉ mở nhanh menu GTok ngay trên màn hình hiện tại."
+    },
+    "0xf04200": {
+      "src": "Запоминать скорость между видео",
+      "vi": "Ghi nhớ tốc độ giữa các video"
+    },
+    "0xf04240": {
+      "src": "Следующие видео открываются с последней выбранной скоростью",
+      "vi": "Các video tiếp theo sẽ phát theo tốc độ bạn chọn gần nhất"
+    },
+    "0xf04280": {
+      "src": "Только звук при выключенном экране",
+      "vi": "Phát âm thanh khi tắt màn hình"
+    },
+    "0xf042c0": {
+      "src": "Продолжает воспроизводить аудио, когда экран гаснет",
+      "vi": "Tiếp tục phát tiếng của video sau khi màn hình tắt"
+    },
+    "0xf04300": {
+      "src": "Размер шрифта субтитров",
+      "vi": "Cỡ chữ phụ đề"
+    },
+    "0xf04340": {
+      "src": "Размер применяется только к caption/subtitle-компонентам.",
+      "vi": "Kích thước chỉ áp dụng cho thành phần phụ đề/caption."
+    },
+    "0xf04380": {
+      "src": "Тряска телефона",
+      "vi": "Lắc điện thoại"
+    },
+    "0xf043c0": {
+      "src": "Касание тремя пальцами",
+      "vi": "Chạm bằng ba ngón tay"
+    },
+    "0xf04400": {
+      "src": "Экспортировать все настройки",
+      "vi": "Xuất toàn bộ cài đặt"
+    },
+    "0xf04440": {
+      "src": "Импортировать все настройки",
+      "vi": "Nhập toàn bộ cài đặt"
+    },
+    "0xf04480": {
+      "src": "Экспорт, импорт и быстрый доступ",
+      "vi": "Sao lưu & Truy cập nhanh"
+    },
+    "0xf044c0": {
+      "src": "Один JSON-файл содержит все настройки GTok.",
+      "vi": "Toàn bộ cấu hình GTok được lưu trong một tệp JSON duy nhất."
+    },
+    "0xf04500": {
+      "src": "Настройки импортированы. Перезапусти TikTok, чтобы применить все хуки.",
+      "vi": "Đã nhập cài đặt. Khởi động lại TikTok để áp dụng đầy đủ các tuỳ chọn."
+    },
+    "0xf04540": {
+      "src": "Это не файл настроек GTok.",
+      "vi": "Đây không phải tệp cài đặt của GTok."
+    },
+    "0xf04580": {
+      "src": "Не удалось найти текущее видео.",
+      "vi": "Không tìm thấy video hiện tại."
+    },
+    "0xf045c0": {
+      "src": "Скачать музыку?",
+      "vi": "Tải bài nhạc này?"
+    },
+    "0xf04600": {
+      "src": "включено: %lu",
+      "vi": "đang bật: %lu"
+    },
+    "0xf04640": {
+      "src": "жестов включено: %lu",
+      "vi": "cử chỉ đang bật: %lu"
+    },
+    "0xf04680": {
+      "src": "Скорость",
+      "vi": "Tốc độ"
+    },
+    "0xf046c0": {
+      "src": "Субтитры",
+      "vi": "Phụ đề"
+    },
+    "0xf04700": {
+      "src": "Резервная копия",
+      "vi": "Sao lưu"
+    },
+    "0xf04740": {
+      "src": "Быстрый доступ к GTok",
+      "vi": "Mở nhanh GTok"
+    },
+    "0xf04780": {
+      "src": "Фоновое воспроизведение и загрузка",
+      "vi": "Phát nền & Tải xuống"
+    },
+    "0xf047c0": {
+      "src": "Чёрный список авторов",
+      "vi": "Danh sách chặn tác giả"
+    },
+    "0xf04800": {
+      "src": "Мастер-переключатель фильтра авторов",
+      "vi": "Bật bộ lọc chặn tác giả"
+    },
+    "0xf04840": {
+      "src": "Аккаунты",
+      "vi": "Tài khoản"
+    },
+    "0xf04880": {
+      "src": "Аккаунтов: %lu",
+      "vi": "Tài khoản: %lu"
+    },
+    "0xf048c0": {
+      "src": "Добавить аккаунт",
+      "vi": "Thêm tài khoản"
+    },
+    "0xf04900": {
+      "src": "@юзернейм или имя автора",
+      "vi": "@username hoặc tên tác giả"
+    },
+    "0xf04940": {
+      "src": "Видео этого автора не будут появляться в ленте, поиске и рекомендациях.",
+      "vi": "Video của tác giả này sẽ không xuất hiện ở bảng tin, tìm kiếm và đề xuất."
+    },
+    "0xf04980": {
+      "src": "Скрывает все видео этих авторов. Сверяются @юзернейм и отображаемое имя целиком, «@» и регистр не важны. Можно вставить ссылку на профиль. Смахни строку влево, чтобы удалить.",
+      "vi": "Ẩn toàn bộ video của các tác giả này. Khớp theo @username hoặc tên hiển thị (không phân biệt hoa thường hay dấu «@»). Có thể dán link trang cá nhân. Vuốt sang trái để xoá."
+    },
+    "0xf049c0": {
+      "src": "Прочитать всё",
+      "vi": "Đánh dấu đã đọc tất cả"
+    },
+    "0xf04a00": {
+      "src": "Отмечено прочитанным",
+      "vi": "Đã đánh dấu đọc tất cả"
+    },
+    "0xf04a40": {
+      "src": "Не удалось отметить все личные сообщения. Попробуйте ещё раз после загрузки входящих.",
+      "vi": "Không thể đánh dấu đọc toàn bộ tin nhắn. Hãy thử lại sau khi Hộp thư tải xong."
+    },
+    "0xf04a80": {
+      "src": "Не удалось отметить все уведомления. Попробуйте ещё раз после обновления входящих.",
+      "vi": "Không thể đánh dấu đọc toàn bộ thông báo. Hãy thử lại sau khi làm mới Hộp thư."
+    },
+    "0xf04ac0": {
+      "src": "Поиск по комментариям",
+      "vi": "Tìm trong bình luận"
+    },
+    "0xf04b00": {
+      "src": "Готов искать среди %ld комментариев",
+      "vi": "Sẵn sàng tìm trong %ld bình luận"
+    },
+    "0xf04b40": {
+      "src": "Грузить сразу все комментарии",
+      "vi": "Tải sẵn toàn bộ bình luận"
+    },
+    "0xf04b80": {
+      "src": "Тянет весь список сразу при открытии, без лимита",
+      "vi": "Tải toàn bộ danh sách bình luận ngay khi mở, không giới hạn"
+    },
+    "0xf04bc0": {
+      "src": "Тянет список сразу при открытии, до %ld комментариев",
+      "vi": "Tải sẵn danh sách ngay khi mở, tối đa %ld bình luận"
+    },
+    "0xf04c00": {
+      "src": "Лимит загрузки",
+      "vi": "Giới hạn tải"
+    },
+    "0xf04c40": {
+      "src": "Сколько комментариев тянуть при открытии. 0 — без лимита.",
+      "vi": "Số bình luận tối đa tải khi mở. Đặt 0 để không giới hạn."
+    },
+    "0xf04c80": {
+      "src": "Загружаю комментарии: %ld из %ld",
+      "vi": "Đang tải bình luận: %ld/%ld"
+    },
+    "0xf04cc0": {
+      "src": "Загружаю комментарии: %ld",
+      "vi": "Đang tải bình luận: %ld"
+    },
+    "0xf04d00": {
+      "src": "верх %ld · ответы %ld · сеть %ld · %@",
+      "vi": "gốc %ld · phản hồi %ld · mạng %ld · %@"
+    },
+    "0xf04d40": {
+      "src": "ветки:",
+      "vi": "nhánh:"
+    },
+    "0xf04d80": {
+      "src": "Загружаю…",
+      "vi": "Đang tải…"
+    },
+    "0xf04dc0": {
+      "src": "только что",
+      "vi": "vừa xong"
+    },
+    "0xf04e00": {
+      "src": "Профили",
+      "vi": "Hồ sơ"
+    },
+    "0xf04e40": {
+      "src": "Просмотр заблокированных профилей",
+      "vi": "Xem hồ sơ bị chặn"
+    },
+    "0xf04e80": {
+      "src": "На заблокированном профиле появляется кнопка: шапка и видео как с ПК, без входа в аккаунт",
+      "vi": "Hiện nút xem trang cá nhân đã chặn: xem tiểu sử và video kiểu máy tính không cần đăng nhập"
+    },
+    "0xf04ec0": {
+      "src": "Открыть профиль как с ПК",
+      "vi": "Mở hồ sơ kiểu máy tính"
+    },
+    "0xf04f00": {
+      "src": "По нику или ссылке, без входа в аккаунт",
+      "vi": "Bằng tên người dùng hoặc đường link, không cần đăng nhập"
+    },
+    "0xf04f40": {
+      "src": "Ник или ссылка на профиль. Закрытые аккаунты так не откроются.",
+      "vi": "Nhập ID hoặc link hồ sơ. Tài khoản riêng tư không thể mở theo cách này."
+    },
+    "0xf04f80": {
+      "src": "Открыть",
+      "vi": "Mở"
+    },
+    "0xf04fc0": {
+      "src": "Смотреть как с ПК",
+      "vi": "Xem kiểu máy tính"
+    },
+    "0xf05000": {
+      "src": "Не похоже на ник или ссылку на профиль.",
+      "vi": "Không phải ID hoặc đường link hồ sơ hợp lệ."
+    },
+    "0xf05040": {
+      "src": "TikTok не отдал ник этого профиля. Открой его по нику через меню GTok.",
+      "vi": "TikTok không trả về ID của hồ sơ này. Hãy mở thủ công theo ID trong Menu GTok."
+    },
+    "0xf05080": {
+      "src": "Вид как с ПК, без входа в аккаунт",
+      "vi": "Chế độ xem máy tính, không cần đăng nhập"
+    },
+    "0xf050c0": {
+      "src": "Просмотры: %@",
+      "vi": "Lượt xem: %@"
+    },
+    "0xf05100": {
+      "src": "Лайки: %@",
+      "vi": "Lượt tim: %@"
+    },
+    "0xf05140": {
+      "src": "Комментарии: %@",
+      "vi": "Bình luận: %@"
+    },
+    "0xf05180": {
+      "src": "Не удалось скачать видео",
+      "vi": "Không tải được video"
+    },
+    "0xf051c0": {
+      "src": "Не удалось скачать фото",
+      "vi": "Không tải được ảnh"
+    },
+    "0xf05200": {
+      "src": "Профиль не найден. Ник мог измениться, а аккаунт — быть удалён.",
+      "vi": "Không tìm thấy hồ sơ. ID có thể đã đổi hoặc tài khoản đã bị xoá."
+    },
+    "0xf05240": {
+      "src": "TikTok не показывает этот профиль без входа в аккаунт.",
+      "vi": "TikTok không cho xem hồ sơ này khi chưa đăng nhập."
+    },
+    "0xf05280": {
+      "src": "Закрытый аккаунт. Без входа его видео не показываются.",
+      "vi": "Tài khoản riêng tư. Không thể xem video nếu chưa đăng nhập."
+    },
+    "0xf052c0": {
+      "src": "Публичных видео нет.",
+      "vi": "Không có video công khai."
+    },
+    "0xf05300": {
+      "src": "Не удалось загрузить профиль. Проверь интернет или VPN и повтори.",
+      "vi": "Không tải được hồ sơ. Kiểm tra mạng hoặc VPN rồi thử lại."
+    },
+    "0xf05340": {
+      "src": "Не удалось загрузить видео. Проверь интернет или VPN и повтори.",
+      "vi": "Không tải được video. Kiểm tra mạng hoặc VPN rồi thử lại."
+    },
+    "0xf05380": {
+      "src": "Стекло таббара",
+      "vi": "Thanh điều hướng kính mờ"
+    },
+    "0xf053c0": {
+      "src": "Цвет капсулы, материал и скругление",
+      "vi": "Màu nền, chất liệu và độ bo góc thanh điều hướng"
+    },
+    "0xf05400": {
+      "src": "Свой вид",
+      "vi": "Tuỳ biến"
+    },
+    "0xf05440": {
+      "src": "своё стекло",
+      "vi": "kính tuỳ chỉnh"
+    },
+    "0xf05480": {
+      "src": "Образец. Настоящая капсула меняется сразу.",
+      "vi": "Mẫu xem trước. Thanh điều hướng thật sẽ đổi ngay lập tức."
+    },
+    "0xf054c0": {
+      "src": "Стеклянный таббар работает на iOS 26 и новее, здесь настройки ни на что не влияют.",
+      "vi": "Hiệu ứng kính mờ chỉ hỗ trợ từ iOS 26 trở lên; cài đặt này không có tác dụng trên máy bạn."
+    },
+    "0xf05500": {
+      "src": "Когда вкладки скрыты в органайзере, капсула сужается под оставшиеся.",
+      "vi": "Khi ẩn bớt tab trong mục sắp xếp, thanh điều hướng tự thu gọn vừa khít các tab còn lại."
+    },
+    "0xf05540": {
+      "src": "Материал",
+      "vi": "Chất liệu"
+    },
+    "0xf05580": {
+      "src": "Цвет капсулы",
+      "vi": "Màu thanh điều hướng"
+    },
+    "0xf055c0": {
+      "src": "Форма",
+      "vi": "Hình dáng"
+    },
+    "0xf05600": {
+      "src": "Подсветка выбранной вкладки",
+      "vi": "Đánh dấu tab đang chọn"
+    },
+    "0xf05640": {
+      "src": "Тема",
+      "vi": "Chủ đề"
+    },
+    "0xf05680": {
+      "src": "Тёмная",
+      "vi": "Tối"
+    },
+    "0xf056c0": {
+      "src": "Светлая",
+      "vi": "Sáng"
+    },
+    "0xf05700": {
+      "src": "Стекло",
+      "vi": "Kính mờ"
+    },
+    "0xf05740": {
+      "src": "Плотное",
+      "vi": "Đặc"
+    },
+    "0xf05780": {
+      "src": "Прозрачное",
+      "vi": "Trong suốt"
+    },
+    "0xf057a0": {
+      "src": "Свой цвет",
+      "vi": "Màu riêng"
+    },
+    "0xf057e0": {
+      "src": "Насыщенность",
+      "vi": "Độ đậm"
+    },
+    "0xf05820": {
+      "src": "Тень под капсулой",
+      "vi": "Đổ bóng dưới thanh"
+    },
+    "0xf05860": {
+      "src": "Ширина по числу вкладок",
+      "vi": "Độ rộng theo số tab"
+    },
+    "0xf058a0": {
+      "src": "Сбросить стекло",
+      "vi": "Đặt lại kính mờ"
+    },
+    "0xf058e0": {
+      "src": "Аватарки",
+      "vi": "Ảnh đại diện"
+    },
+    "0xf05920": {
+      "src": "Квадратные вместо круглых и свой размер",
+      "vi": "Đổi sang hình vuông và tuỳ chỉnh kích thước"
+    },
+    "0xf05960": {
+      "src": "Размер аватарок",
+      "vi": "Kích thước ảnh đại diện"
+    },
+    "0xf059a0": {
+      "src": "Квадрат",
+      "vi": "Hình vuông"
+    },
+    "0xf059e0": {
+      "src": "100 % — родной размер; работает и с выключенным квадратом. Раскладка не меняется, поэтому крупная аватарка может наехать на значки рядом, а местами её обрежет край. Большая аватарка в профиле остаётся как есть.",
+      "vi": "100% là cỡ gốc; áp dụng kể cả khi tắt hình vuông. Bố cục không đổi nên ảnh quá lớn có thể đè biểu tượng bên cạnh hoặc bị cắt mép. Ảnh lớn trong trang cá nhân giữ nguyên."
+    },
+    "0xf05a20": {
+      "src": "Квадратные аватарки",
+      "vi": "Ảnh đại diện vuông"
+    },
+    "0xf05a60": {
+      "src": "Вместо круга — квадрат, в ленте, чатах, комментариях и профилях",
+      "vi": "Đổi từ hình tròn sang hình vuông ở bảng tin, tin nhắn, bình luận và hồ sơ"
+    },
+    "0xf05aa0": {
+      "src": "Скругление углов",
+      "vi": "Bo góc"
+    },
+    "0xf05ae0": {
+      "src": "Чаты",
+      "vi": "Tin nhắn"
+    },
+    "0xf05b00": {
+      "src": "0 % — острые углы, 100 % — обычный круг. Кольцо истории идёт за формой, открытая большая аватарка показывается целиком. Видно только тебе.",
+      "vi": "0% — góc vuông sắc nét, 100% — hình tròn mặc định. Viền Story đi theo hình dáng này, ảnh đại diện phóng to vẫn hiện đầy đủ. Chỉ hiển thị trên máy bạn."
+    },
+    "0xf05b40": {
+      "src": "Вспышка на фронталке",
+      "vi": "Đèn flash camera trước"
+    },
+    "0xf05b80": {
+      "src": "Своя вспышка на фронталке",
+      "vi": "Tuỳ chỉnh màu đèn flash trước"
+    },
+    "0xf05bc0": {
+      "src": "Добавляет к трём цветам подсветки четвёртый — твой",
+      "vi": "Thêm màu thứ tư do bạn chọn vào 3 màu đèn chiếu sáng màn hình"
+    },
+    "0xf05c00": {
+      "src": "Цвет вспышки",
+      "vi": "Màu đèn flash"
+    },
+    "0xf05c40": {
+      "src": "заменяет третий цвет",
+      "vi": "thay thế màu thứ ba"
+    },
+    "0xf05c80": {
+      "src": "Панель вспышки открывается долгим нажатием на кнопку вспышки в режиме съёмки с фронтальной камеры. Яркость там родная: она меняет ширину свечения, а не цвет.",
+      "vi": "Bảng chọn màu mở bằng cách nhấn giữ nút flash khi quay bằng camera trước. Thanh độ sáng gốc chỉ chỉnh độ rộng vùng sáng chứ không đổi màu."
+    },
+    "0xf05cc0": {
+      "src": "Защита от укачивания",
+      "vi": "Chống say xe"
+    },
+    "0xf05d00": {
+      "src": "Поездки",
+      "vi": "Di chuyển"
+    },
+    "0xf05d40": {
+      "src": "Точки по краям экрана двигаются вместе с машиной: глаза видят то же, что чувствует тело, и меньше мутит",
+      "vi": "Các chấm ven màn hình chuyển động theo hướng xe chạy giúp mắt khớp với cảm giác cơ thể và đỡ chóng mặt"
+    },
+    "0xf05d80": {
+      "src": "Определять поездку автоматически",
+      "vi": "Tự nhận diện khi đang đi xe"
+    },
+    "0xf05dc0": {
+      "src": "Точки появляются сами, когда ты едешь. Выключишь — будут видны всегда",
+      "vi": "Chấm tự hiện khi bạn di chuyển trên xe. Tắt đi để luôn hiển thị"
+    },
+    "0xf05e00": {
+      "src": "Сейчас",
+      "vi": "Trạng thái"
+    },
+    "0xf05e40": {
+      "src": "Автоопределение приблизительное: оно работает по датчикам телефона, без геолокации. Обычно срабатывает за полминуты пути, на ровной трассе может опоздать на несколько минут или не сработать. Тогда выключи его, и точки будут видны всегда.",
+      "vi": "Tính năng tự nhận diện hoạt động dựa trên cảm biến máy (không dùng GPS). Thường kích hoạt sau khoảng 30 giây, trên đường bằng phẳng có thể chậm hơn — khi đó hãy tắt tự động để bật thủ công."
+    },
+    "0xf05e80": {
+      "src": "Вид",
+      "vi": "Hiển thị"
+    },
+    "0xf05ec0": {
+      "src": "Размер точек",
+      "vi": "Kích thước chấm"
+    },
+    "0xf05f00": {
+      "src": "Точек на сторону",
+      "vi": "Số chấm mỗi cạnh"
+    },
+    "0xf05f40": {
+      "src": "Непрозрачность",
+      "vi": "Độ rõ nét"
+    },
+    "0xf05f80": {
+      "src": "Цвет точек",
+      "vi": "Màu chấm"
+    },
+    "0xf05fc0": {
+      "src": "Реакция",
+      "vi": "Phản hồi"
+    },
+    "0xf06000": {
+      "src": "Сила реакции",
+      "vi": "Độ nhạy phản hồi"
+    },
+    "0xf06040": {
+      "src": "Инвертировать направление",
+      "vi": "Đảo ngược hướng"
+    },
+    "0xf06080": {
+      "src": "Если при торможении точки уходят вниз, а не вверх",
+      "vi": "Bật nếu khi phanh xe các chấm trôi xuống dưới thay vì lên trên"
+    },
+    "0xf060c0": {
+      "src": "Проверить",
+      "vi": "Thử nghiệm"
+    },
+    "0xf06100": {
+      "src": "Точки появятся на 10 секунд и будут двигаться от наклона телефона",
+      "vi": "Các chấm sẽ hiện trong 10 giây và di chuyển theo độ nghiêng điện thoại"
+    },
+    "0xf06140": {
+      "src": "Авто",
+      "vi": "Tự động"
+    },
+    "0xf06180": {
+      "src": "Всегда",
+      "vi": "Luôn bật"
+    },
+    "0xf061c0": {
+      "src": "В поездке",
+      "vi": "Đang đi xe"
+    },
+    "0xf06200": {
+      "src": "Отслеживание онлайна",
+      "vi": "Theo dõi trạng thái online"
+    },
+    "0xf06240": {
+      "src": "Определяет примерный онлайн у пользователей со скрытым онлайном по времени их последнего репоста",
+      "vi": "Ước đoán thời gian hoạt động của người ẩn trạng thái online dựa vào bài đăng lại gần nhất"
+    },
+    "0xf06280": {
+      "src": "≈ %@ · по репосту",
+      "vi": "≈ %@ · theo bài đăng lại"
+    },
+    "0xf062c0": {
+      "src": "нет данных о репостах",
+      "vi": "không có dữ liệu đăng lại"
+    },
+    "0xf06300": {
+      "src": "%ld мин назад",
+      "vi": "%ld phút trước"
+    },
+    "0xf06340": {
+      "src": "%ld ч назад",
+      "vi": "%ld giờ trước"
+    },
+    "0xf06380": {
+      "src": "%ld дн назад",
+      "vi": "%ld ngày trước"
+    },
+    "0xf063c0": {
+      "src": "больше месяца назад",
+      "vi": "hơn 1 tháng trước"
+    },
+    "0xf06400": {
+      "src": "%ld мин.",
+      "vi": "%ld phút"
+    },
+    "0xf06440": {
+      "src": "%ld ч.",
+      "vi": "%ld giờ"
+    },
+    "0xf06480": {
+      "src": "%ld дн.",
+      "vi": "%ld ngày"
+    },
+    "0xf064c0": {
+      "src": "ответ",
+      "vi": "trả lời"
+    },
+    "0xf06500": {
+      "src": "без текста",
+      "vi": "không có chữ"
+    },
+    "0xf06540": {
+      "src": "Стикер для огонька",
+      "vi": "Sticker giữ chuỗi lửa"
+    },
+    "0xf06580": {
+      "src": "Штатный жест 👆",
+      "vi": "Cử chỉ mặc định 👆"
+    },
+    "0xf065c0": {
+      "src": "Штатный огонёк 🔥",
+      "vi": "Biểu tượng lửa mặc định 🔥"
+    },
+    "0xf06600": {
+      "src": "Стикер из избранного",
+      "vi": "Sticker từ Yêu thích"
+    },
+    "0xf06640": {
+      "src": "Подмигнуть 👆",
+      "vi": "Chọc 👆"
+    },
+    "0xf06680": {
+      "src": "Огонёк 🔥",
+      "vi": "Lửa 🔥"
+    },
+    "0xf066c0": {
+      "src": "Что отправлять для поддержки",
+      "vi": "Nội dung gửi để giữ chuỗi"
+    },
+    "0xf06700": {
+      "src": "Загружаю избранные стикеры…",
+      "vi": "Đang tải sticker yêu thích…"
+    },
+    "0xf06740": {
+      "src": "В избранном пока пусто — сохрани стикер в любом чате TikTok, и он появится здесь.",
+      "vi": "Mục yêu thích đang trống — hãy lưu một sticker trong bất kỳ đoạn chat TikTok nào để hiện ở đây."
+    },
+    "0xf06780": {
+      "src": "Не удалось загрузить избранное — проверь сеть и открой этот экран ещё раз.",
+      "vi": "Không tải được mục yêu thích — kiểm tra mạng rồi mở lại màn hình này."
+    },
+    "0xf067c0": {
+      "src": "Выбранное уходит вместо штатного жеста — и при автоподдержке, и по кнопке «Отправить всем огонькам». Кнопки панели берутся из кэша чатов TikTok (набор тот же, что над полем ввода в переписке), стикеры — из твоего избранного в личных сообщениях. Отдельному собеседнику можно назначить своё в «Кому отправлять огонёк». Если выбранное отправить не удалось, GTok отправит штатный жест, чтобы огонёк не погас.",
+      "vi": "Nội dung đã chọn sẽ thay thế cử chỉ mặc định khi tự động giữ chuỗi và khi bấm «Gửi lửa cho tất cả». Nút nhanh lấy từ bộ đệm chat, sticker lấy từ mục Yêu thích. Có thể đặt riêng cho từng người trong «Chọn người nhận lửa». Nếu gửi lỗi, GTok tự gửi cử chỉ mặc định để không mất chuỗi."
+    },
+    "0xf06800": {
+      "src": "Этот выбор действует только для этого собеседника — и при автоподдержке, и по кнопке «Отправить всем огонькам». «Как у всех» возвращает общую настройку. Если выбранное отправить не удалось, GTok отправит штатный жест, чтобы огонёк не погас.",
+      "vi": "Tuỳ chọn này chỉ áp dụng riêng cho người này khi tự động giữ chuỗi và bấm «Gửi lửa cho tất cả». Chọn «Giống tất cả» để quay về cài đặt chung. Nếu gửi lỗi, GTok tự gửi cử chỉ mặc định để không mất chuỗi."
+    },
+    "0xf06840": {
+      "src": "как у всех (%@)",
+      "vi": "giống tất cả (%@)"
+    },
+    "0xf06880": {
+      "src": " · персонально: %lu",
+      "vi": " · đặt riêng: %lu"
+    },
+    "0xf068c0": {
+      "src": "Собеседник",
+      "vi": "Người trò chuyện"
+    },
+    "0xf06900": {
+      "src": "Собеседник без имени",
+      "vi": "Người dùng chưa có tên"
+    },
+    "0xf06940": {
+      "src": "Только этому собеседнику",
+      "vi": "Chỉ riêng người này"
+    },
+    "0xf06980": {
+      "src": "Как у всех",
+      "vi": "Giống tất cả"
+    },
+    "0xf069c0": {
+      "src": "Персонально",
+      "vi": "Đặt riêng"
+    },
+    "0xf06a00": {
+      "src": "Кому отправлять огонёк",
+      "vi": "Chọn người nhận lửa"
+    },
+    "0xf06a40": {
+      "src": "Кому отправлять огонёк · настроено: %lu",
+      "vi": "Chọn người nhận lửa · đã chỉnh: %lu"
+    },
+    "0xf06a80": {
+      "src": "Шлём:",
+      "vi": "Gửi:"
+    },
+    "0xf06ac0": {
+      "src": "Шлём",
+      "vi": "Gửi"
+    },
+    "0xf06b00": {
+      "src": "стикер из избранного",
+      "vi": "sticker yêu thích"
+    },
+    "0xf06b40": {
+      "src": "кнопка панели",
+      "vi": "nút trả lời nhanh"
+    },
+    "0xf06b80": {
+      "src": "Выключенным диалогам GTok не отправляет огонёк — ни сам, ни кнопкой «Отправить всем». Нажми на собеседника, чтобы выбрать, что именно ему отправлять (жест, кнопку панели или стикер). Ники и аватарки берутся из «Входящих».",
+      "vi": "GTok sẽ không gửi giữ chuỗi cho các đoạn chat đã tắt (kể cả tự động hay bấm gửi tất cả). Chạm vào từng người để chọn nội dung gửi riêng. Tên và ảnh đại diện lấy từ Hộp thư."
+    },
+    "0xf06bc0": {
+      "src": "Показываем диалоги, по которым TikTok отдал данные огонька. Открой «Входящие» в TikTok и вернись сюда.",
+      "vi": "Hiển thị các đoạn chat TikTok đã trả về dữ liệu chuỗi lửa. Hãy mở «Hộp thư» rồi quay lại đây."
+    },
+    "0xf06c00": {
+      "src": "Штатные жесты",
+      "vi": "Cử chỉ mặc định"
+    },
+    "0xf06c40": {
+      "src": "Панель быстрых ответов в чате",
+      "vi": "Thanh trả lời nhanh trong chat"
+    },
+    "0xf06c80": {
+      "src": "Избранные стикеры",
+      "vi": "Sticker yêu thích"
+    },
+    "0xf06cc0": {
+      "src": "Панель ещё не закэширована — открой любой чат в TikTok и вернись сюда.",
+      "vi": "Thanh trả lời nhanh chưa có trong bộ nhớ đệm — hãy mở một đoạn chat bất kỳ rồi quay lại."
+    },
+    "0xf06d00": {
+      "src": "Из панели чата: %@",
+      "vi": "Từ thanh chat: %@"
+    },
+    "0xf06d40": {
+      "src": "Кнопка из панели чата",
+      "vi": "Nút từ thanh chat"
+    },
+    "0xf06d80": {
+      "src": "Подключение через VLESS-подписку",
+      "vi": "Kết nối qua gói đăng ký VLESS"
+    },
+    "0xf06dc0": {
+      "src": "Выключено · серверов: %lu",
+      "vi": "Đang tắt · máy chủ: %lu"
+    },
+    "0xf06e00": {
+      "src": "Подключаемся…",
+      "vi": "Đang kết nối…"
+    },
+    "0xf06e40": {
+      "src": "Подключено: %@",
+      "vi": "Đã kết nối: %@"
+    },
+    "0xf06e80": {
+      "src": "Ошибка: %@",
+      "vi": "Lỗi: %@"
+    },
+    "0xf06ec0": {
+      "src": "Протокол %@ не поддерживается",
+      "vi": "Không hỗ trợ giao thức %@"
+    },
+    "0xf06f00": {
+      "src": "Постквантовое шифрование VLESS не поддерживается",
+      "vi": "Không hỗ trợ mã hoá hậu lượng tử VLESS"
+    },
+    "0xf06f40": {
+      "src": "Защита %@ не поддерживается",
+      "vi": "Không hỗ trợ lớp bảo mật %@"
+    },
+    "0xf06f80": {
+      "src": "Транспорт %@ не поддерживается",
+      "vi": "Không hỗ trợ giao vận %@"
+    },
+    "0xf06fc0": {
+      "src": "Режим flow %@ не поддерживается",
+      "vi": "Không hỗ trợ chế độ flow %@"
+    },
+    "0xf07000": {
+      "src": "Вставьте ссылку на подписку.",
+      "vi": "Hãy dán liên kết gói đăng ký."
+    },
+    "0xf07040": {
+      "src": "Это зашифрованная ссылка Happ. Попросите у провайдера обычную ссылку подписки (https://…).",
+      "vi": "Đây là liên kết Happ đã mã hoá. Hãy xin nhà cung cấp liên kết đăng ký thường (https://…)."
+    },
+    "0xf07080": {
+      "src": "Это не похоже на ссылку подписки.",
+      "vi": "Không giống liên kết gói đăng ký hợp lệ."
+    },
+    "0xf070c0": {
+      "src": "Подписку можно загрузить только по https://.",
+      "vi": "Chỉ tải được gói đăng ký qua giao thức https://."
+    },
+    "0xf07100": {
+      "src": "срок истёк",
+      "vi": "đã hết hạn"
+    },
+    "0xf07140": {
+      "src": "до %@",
+      "vi": "đến %@"
+    },
+    "0xf07180": {
+      "src": "по умолчанию",
+      "vi": "mặc định"
+    },
+    "0xf071c0": {
+      "src": "раз в час",
+      "vi": "mỗi giờ"
+    },
+    "0xf07200": {
+      "src": "раз в сутки",
+      "vi": "mỗi ngày"
+    },
+    "0xf07240": {
+      "src": "каждые %ld дн.",
+      "vi": "mỗi %ld ngày"
+    },
+    "0xf07280": {
+      "src": "каждые %ld ч.",
+      "vi": "mỗi %ld giờ"
+    },
+    "0xf072c0": {
+      "src": "проверка…",
+      "vi": "đang kiểm tra…"
+    },
+    "0xf07300": {
+      "src": "%ld мс",
+      "vi": "%ld ms"
+    },
+    "0xf07340": {
+      "src": "нет ответа",
+      "vi": "không phản hồi"
+    },
+    "0xf07380": {
+      "src": "Подписка не найдена или отозвана.",
+      "vi": "Không tìm thấy gói đăng ký hoặc đã bị thu hồi."
+    },
+    "0xf073c0": {
+      "src": "Подписка уже обновляется.",
+      "vi": "Gói đăng ký đang được cập nhật."
+    },
+    "0xf07400": {
+      "src": "Подписка отдала Clash-конфиг. Выберите в кабинете формат v2ray/xray.",
+      "vi": "Gói đăng ký trả về cấu hình Clash. Hãy chọn định dạng v2ray/xray trên trang nhà cung cấp."
+    },
+    "0xf07440": {
+      "src": "Подписка пуста.",
+      "vi": "Gói đăng ký trống."
+    },
+    "0xf07480": {
+      "src": "Не удалось разобрать формат подписки.",
+      "vi": "Không đọc được định dạng gói đăng ký."
+    },
+    "0xf074c0": {
+      "src": "Достигнут лимит устройств для этой подписки.",
+      "vi": "Đã đạt giới hạn thiết bị cho gói đăng ký này."
+    },
+    "0xf07500": {
+      "src": "В подписке не нашлось ни одного сервера.",
+      "vi": "Không có máy chủ nào trong gói đăng ký."
+    },
+    "0xf07540": {
+      "src": "Ответ подписки слишком большой.",
+      "vi": "Dữ liệu gói đăng ký quá lớn."
+    },
+    "0xf07580": {
+      "src": "Не удалось загрузить подписку.",
+      "vi": "Không tải được gói đăng ký."
+    },
+    "0xf075c0": {
+      "src": "Нет соединения с интернетом.",
+      "vi": "Không có kết nối Internet."
+    },
+    "0xf07600": {
+      "src": "Сервер подписки не ответил вовремя.",
+      "vi": "Máy chủ gói đăng ký phản hồi quá chậm."
+    },
+    "0xf07640": {
+      "src": "Слишком частые обновления. Попробуйте позже.",
+      "vi": "Cập nhật quá thường xuyên. Vui lòng thử lại sau."
+    },
+    "0xf07680": {
+      "src": "Сервер подписки ответил ошибкой %ld.",
+      "vi": "Máy chủ gói đăng ký báo lỗi %ld."
+    },
+    "0xf076c0": {
+      "src": "Этот сервер не поддерживается текущим ядром.",
+      "vi": "Lõi hiện tại không hỗ trợ máy chủ này."
+    },
+    "0xf07700": {
+      "src": "Не удалось занять локальный порт.",
+      "vi": "Không thể mở cổng cục bộ."
+    },
+    "0xf07740": {
+      "src": "Не удалось собрать конфигурацию.",
+      "vi": "Không tạo được cấu hình."
+    },
+    "0xf07780": {
+      "src": "Ядро отклонило настройки этого сервера.",
+      "vi": "Lõi đã từ chối cấu hình máy chủ này."
+    },
+    "0xf077c0": {
+      "src": "Не удалось запустить VPN-ядро.",
+      "vi": "Không khởi động được lõi VPN."
+    },
+    "0xf07800": {
+      "src": "Туннель поднят, но проверка соединения через сервер не прошла. Возможно, сервер недоступен — попробуйте другой.",
+      "vi": "Đường hầm đã bật nhưng kiểm tra kết nối qua máy chủ thất bại. Có thể máy chủ đang lỗi — hãy chọn máy chủ khác."
+    },
+    "0xf07840": {
+      "src": "VPN-ядро остановилось и не поднялось заново. VLESS CONNECT выключен — TikTok снова ходит напрямую.",
+      "vi": "Lõi VPN đã dừng và không tự khởi động lại. VLESS CONNECT đã tắt — TikTok đang kết nối trực tiếp."
+    },
+    "0xf07880": {
+      "src": "VPN-ядро остановилось. VLESS CONNECT выключен — TikTok снова ходит напрямую.",
+      "vi": "Lõi VPN đã dừng. VLESS CONNECT đã tắt — TikTok đang kết nối trực tiếp."
+    },
+    "0xf078c0": {
+      "src": "Сервер больше не входит в подписку. Обновите её.",
+      "vi": "Máy chủ không còn trong gói đăng ký. Hãy cập nhật lại gói."
+    },
+    "0xf07900": {
+      "src": "Этот сервер использует неподдерживаемый протокол.",
+      "vi": "Máy chủ này dùng giao thức không được hỗ trợ."
+    },
+    "0xf07940": {
+      "src": "Сначала выберите сервер в списке.",
+      "vi": "Hãy chọn một máy chủ trong danh sách trước."
+    },
+    "0xf07980": {
+      "src": "Не удалось поднять VPN при запуске — TikTok пока ходит напрямую. Откройте VLESS CONNECT и выберите сервер.",
+      "vi": "Không bật được VPN khi khởi động — TikTok tạm kết nối trực tiếp. Hãy mở VLESS CONNECT và chọn máy chủ."
+    },
+    "0xf079c0": {
+      "src": "Сервер, через который шёл трафик, исчез из подписки. VLESS CONNECT выключен — выберите другой сервер.",
+      "vi": "Máy chủ đang dùng đã bị xoá khỏi gói đăng ký. VLESS CONNECT đã tắt — hãy chọn máy chủ khác."
+    },
+    "0xf07a00": {
+      "src": "TikTok будет ходить через выбранный VLESS-сервер. Ссылку на подписку выдаёт ваш VPN-провайдер; отдельная ссылка vless:// тоже подойдёт.",
+      "vi": "TikTok sẽ truy cập qua máy chủ VLESS đã chọn. Dùng liên kết gói từ nhà cung cấp VPN hoặc liên kết vless:// riêng lẻ."
+    },
+    "0xf07a40": {
+      "src": "VPN по подписке",
+      "vi": "VPN theo gói đăng ký"
+    },
+    "0xf07a80": {
+      "src": "Вставьте ссылку на подписку от вашего VPN-провайдера — серверы появятся здесь, и TikTok сможет ходить через любой из них.",
+      "vi": "Dán liên kết đăng ký từ nhà cung cấp VPN — danh sách máy chủ sẽ hiện tại đây để TikTok kết nối qua."
+    },
+    "0xf07ac0": {
+      "src": "Серверы",
+      "vi": "Máy chủ"
+    },
+    "0xf07b00": {
+      "src": "Нажмите на сервер, чтобы подключиться через него. Серверы, добавленные вручную, удаляются смахиванием влево.",
+      "vi": "Chạm vào máy chủ để kết nối. Vuốt sang trái để xoá máy chủ thêm thủ công."
+    },
+    "0xf07b40": {
+      "src": "Параметры",
+      "vi": "Tuỳ chọn"
+    },
+    "0xf07b80": {
+      "src": "Без «Весь трафик через VPN» в туннель идут только HTTP-запросы приложения, а видео грузится напрямую. DNS-запросы в любом случае уходят через системный резолвер, а встроенный браузер TikTok живёт в отдельном процессе и туннель не видит.",
+      "vi": "Nếu tắt «Toàn bộ lưu lượng qua VPN», chỉ các yêu cầu HTTP đi qua đường hầm còn video tải trực tiếp. Truy vấn DNS luôn dùng hệ thống, còn trình duyệt nội bộ chạy tiến trình riêng nên không qua VPN."
+    },
+    "0xf07bc0": {
+      "src": "серверов: %ld",
+      "vi": "máy chủ: %ld"
+    },
+    "0xf07c00": {
+      "src": "обновлено %@",
+      "vi": "cập nhật %@"
+    },
+    "0xf07c40": {
+      "src": "ещё не обновлялась",
+      "vi": "chưa cập nhật"
+    },
+    "0xf07c80": {
+      "src": "Через туннель",
+      "vi": "Qua đường hầm"
+    },
+    "0xf07cc0": {
+      "src": "Подписка",
+      "vi": "Gói đăng ký"
+    },
+    "0xf07d00": {
+      "src": "Добавить подписку",
+      "vi": "Thêm gói đăng ký"
+    },
+    "0xf07d40": {
+      "src": "Обновляем…",
+      "vi": "Đang cập nhật…"
+    },
+    "0xf07d60": {
+      "src": "Обновить подписки",
+      "vi": "Cập nhật gói đăng ký"
+    },
+    "0xf07da0": {
+      "src": "Протокол не поддерживается",
+      "vi": "Giao thức không được hỗ trợ"
+    },
+    "0xf07de0": {
+      "src": "Подключено",
+      "vi": "Đã kết nối"
+    },
+    "0xf07e20": {
+      "src": "Проверяем серверы…",
+      "vi": "Đang kiểm tra máy chủ…"
+    },
+    "0xf07e60": {
+      "src": "Проверить пинг у всех",
+      "vi": "Đo ping tất cả"
+    },
+    "0xf07ea0": {
+      "src": "Весь трафик через VPN",
+      "vi": "Toàn bộ lưu lượng qua VPN"
+    },
+    "0xf07ee0": {
+      "src": "Заворачивает в туннель и загрузчик видео, и всё, что ходит через сокеты напрямую",
+      "vi": "Đưa cả trình tải video và mọi kết nối socket trực tiếp đi qua VPN"
+    },
+    "0xf07f20": {
+      "src": "Блокировать UDP",
+      "vi": "Chặn UDP"
+    },
+    "0xf07f60": {
+      "src": "QUIC не уйдёт мимо туннеля — TikTok сам перейдёт на TCP",
+      "vi": "Ngăn QUIC đi ngoài đường hầm — TikTok sẽ tự chuyển sang TCP"
+    },
+    "0xf07fa0": {
+      "src": "Скрывать адреса серверов",
+      "vi": "Ẩn địa chỉ máy chủ"
+    },
+    "0xf07fe0": {
+      "src": "Не показывать host:port в списке серверов",
+      "vi": "Không hiện host:port trong danh sách máy chủ"
+    },
+    "0xf08020": {
+      "src": "Не удалось подключиться",
+      "vi": "Kết nối thất bại"
+    },
+    "0xf08060": {
+      "src": "Галерея",
+      "vi": "Thư viện"
+    },
+    "0xf080a0": {
+      "src": "Наведите камеру на QR-код с ссылкой на подписку или выберите картинку с ним из галереи.",
+      "vi": "Đưa camera vào mã QR chứa liên kết gói đăng ký hoặc chọn ảnh mã QR từ thư viện."
+    },
+    "0xf080e0": {
+      "src": "Камера недоступна",
+      "vi": "Không dùng được camera"
+    },
+    "0xf08120": {
+      "src": "Не тот QR-код",
+      "vi": "Sai mã QR"
+    },
+    "0xf08160": {
+      "src": "Это не ссылка на VPN-подписку.",
+      "vi": "Đây không phải liên kết gói đăng ký VPN."
+    },
+    "0xf081a0": {
+      "src": "QR-код на картинке не найден.",
+      "vi": "Không tìm thấy mã QR trong ảnh."
+    },
+    "0xf081e0": {
+      "src": "Новая подписка",
+      "vi": "Gói đăng ký mới"
+    },
+    "0xf08220": {
+      "src": "Название",
+      "vi": "Tên gói"
+    },
+    "0xf08260": {
+      "src": "Вставьте ссылку, которую выдал провайдер VPN: обычную https:// или из приложения — happ://, v2raytun://, sing-box://. Отдельная ссылка vless:// тоже подойдёт. Серверы загрузятся автоматически. Ссылка — это ключ доступа, не пересылайте её никому.",
+      "vi": "Dán liên kết từ nhà cung cấp VPN: https:// thường hoặc liên kết app (happ://, v2raytun://, sing-box://) hoặc vless:// riêng lẻ. Liên kết này là khoá truy cập, không chia sẻ cho người khác."
+    },
+    "0xf082a0": {
+      "src": "Вставить из буфера обмена",
+      "vi": "Dán từ bộ nhớ tạm"
+    },
+    "0xf082e0": {
+      "src": "Сканировать QR-код",
+      "vi": "Quét mã QR"
+    },
+    "0xf08320": {
+      "src": "Необязательно",
+      "vi": "Tuỳ chọn"
+    },
+    "0xf08360": {
+      "src": "Загружаем список серверов…",
+      "vi": "Đang tải danh sách máy chủ…"
+    },
+    "0xf083a0": {
+      "src": "Нет доступа к камере",
+      "vi": "Chưa cấp quyền Camera"
+    },
+    "0xf083e0": {
+      "src": "Разрешите TikTok доступ к камере в Настройках, чтобы сканировать QR-код. Картинку с QR-кодом можно выбрать и без камеры.",
+      "vi": "Hãy cấp quyền Camera cho TikTok trong Cài đặt để quét mã QR. Bạn vẫn có thể chọn ảnh QR từ thư viện."
+    },
+    "0xf08420": {
+      "src": "Открыть настройки",
+      "vi": "Mở Cài đặt"
+    },
+    "0xf08460": {
+      "src": "Не удалось добавить",
+      "vi": "Không thể thêm"
+    },
+    "0xf084a0": {
+      "src": "Настройки подписки",
+      "vi": "Cài đặt gói đăng ký"
+    },
+    "0xf084e0": {
+      "src": "Ссылка",
+      "vi": "Liên kết"
+    },
+    "0xf08520": {
+      "src": "Обновление",
+      "vi": "Cập nhật"
+    },
+    "0xf08560": {
+      "src": "Ссылка — это ключ доступа к вашему VPN. Не публикуйте её и не пересылайте.",
+      "vi": "Liên kết này là khoá truy cập VPN của bạn. Không đăng công khai hoặc gửi cho người khác."
+    },
+    "0xf085a0": {
+      "src": "ID устройства нужен провайдерам, которые считают количество устройств на подписку: без него часть подписок отдаёт ошибку. Cookie — запасной способ передачи для панелей, которые не читают заголовок.",
+      "vi": "ID thiết bị cần thiết với các nhà cung cấp giới hạn số máy; thiếu sẽ gây lỗi. Cookie là phương án dự phòng cho máy chủ không đọc header."
+    },
+    "0xf085e0": {
+      "src": "Последнее обновление: %@",
+      "vi": "Cập nhật lần cuối: %@"
+    },
+    "0xf08620": {
+      "src": "Подписка ещё ни разу не обновлялась.",
+      "vi": "Gói đăng ký chưa cập nhật lần nào."
+    },
+    "0xf08660": {
+      "src": "Скопировать ссылку",
+      "vi": "Sao chép liên kết"
+    },
+    "0xf086a0": {
+      "src": "Отправлять ID устройства",
+      "vi": "Gửi ID thiết bị"
+    },
+    "0xf086e0": {
+      "src": "ID устройства в Cookie",
+      "vi": "Gửi ID thiết bị trong Cookie"
+    },
+    "0xf08720": {
+      "src": "Автообновление",
+      "vi": "Tự động cập nhật"
+    },
+    "0xf08760": {
+      "src": "Обновить сейчас",
+      "vi": "Cập nhật ngay"
+    },
+    "0xf087a0": {
+      "src": "Обновляем список серверов…",
+      "vi": "Đang cập nhật danh sách máy chủ…"
+    },
+    "0xf087e0": {
+      "src": "Удалить подписку",
+      "vi": "Xoá gói đăng ký"
+    },
+    "0xf08820": {
+      "src": "Ссылка скопирована.",
+      "vi": "Đã sao chép liên kết."
+    },
+    "0xf08860": {
+      "src": "Ссылка пустая.",
+      "vi": "Liên kết đang trống."
+    },
+    "0xf088a0": {
+      "src": "Здесь нужна ссылка на подписку, а не на отдельный сервер. Отдельный сервер добавляется через «Добавить подписку».",
+      "vi": "Mục này cần liên kết gói đăng ký, không phải máy chủ đơn lẻ. Muốn thêm máy chủ lẻ hãy chọn «Thêm gói đăng ký»."
+    },
+    "0xf088e0": {
+      "src": "Не удалось сохранить",
+      "vi": "Lưu thất bại"
+    },
+    "0xf08920": {
+      "src": "Не удалось обновить",
+      "vi": "Cập nhật thất bại"
+    },
+    "0xf08960": {
+      "src": "Серверы этой подписки исчезнут из списка. Если сейчас включён один из них, VPN отключится.",
+      "vi": "Các máy chủ thuộc gói này sẽ bị xoá khỏi danh sách. Nếu đang kết nối, VPN sẽ ngắt."
+    },
+    "0xf089a0": {
+      "src": "Мой бейдж",
+      "vi": "Huy hiệu của tôi"
+    },
+    "0xf089c0": {
+      "src": "Изменить",
+      "vi": "Chỉnh sửa"
+    },
+    "0xf08a00": {
+      "src": "Бейджи",
+      "vi": "Huy hiệu"
+    },
+    "0xf08a40": {
+      "src": "Как на скриншоте",
+      "vi": "Hiển thị như khi chụp màn hình"
+    },
+    "0xf08a80": {
+      "src": "На этом устройстве нет островка или чёлки — бейджу некуда лечь.",
+      "vi": "Thiết bị này không có Dynamic Island hoặc tai thỏ — không có vị trí đặt huy hiệu."
+    },
+    "0xf08ac0": {
+      "src": "островком",
+      "vi": "Dynamic Island"
+    },
+    "0xf08b00": {
+      "src": "чёлкой",
+      "vi": "tai thỏ"
+    },
+    "0xf08b40": {
+      "src": "Бейдж лежит точно под %@ (%@): на экране его закрывает сам вырез, а на скриншотах и записи экрана его видно. Размер подгоняется под вырез этого iPhone.",
+      "vi": "Huy hiệu nằm khớp ngay dưới %@ (%@): bị che khi nhìn trực tiếp nhưng sẽ xuất hiện trên ảnh chụp và quay màn hình. Kích thước tự khớp với phần khuyết của iPhone này."
+    },
+    "0xf08b80": {
+      "src": "Показывать бейджик",
+      "vi": "Hiển thị huy hiệu"
+    },
+    "0xf08bc0": {
+      "src": "Пилюля под островком или чёлкой — видна только на скриншотах и записи экрана",
+      "vi": "Thanh nhỏ dưới Dynamic Island hoặc tai thỏ — chỉ hiện khi chụp/quay màn hình"
+    },
+    "0xf08c00": {
+      "src": "Пилюля под островком — видна на скриншотах",
+      "vi": "Thanh nhỏ dưới Dynamic Island — hiện khi chụp màn hình"
+    },
+    "0xf08c40": {
+      "src": "Создать свой бейдж",
+      "vi": "Tự tạo huy hiệu"
+    },
+    "0xf08c80": {
+      "src": "Фото, текст, слои, фон — с живым предпросмотром",
+      "vi": "Ảnh, chữ, nhiều lớp, nền — xem trước trực tiếp"
+    },
+    "0xf08cc0": {
+      "src": "Скачать бейдж по ссылке",
+      "vi": "Tải huy hiệu qua liên kết"
+    },
+    "0xf08d00": {
+      "src": "Картинка или файл бейджа — расширение не важно",
+      "vi": "Hình ảnh hoặc tệp huy hiệu — không phân biệt đuôi tệp"
+    },
+    "0xf08d40": {
+      "src": "Бейдж по ссылке",
+      "vi": "Huy hiệu qua liên kết"
+    },
+    "0xf08d80": {
+      "src": "Прямая ссылка на картинку (PNG/JPEG) или на файл бейджа. Расширение не важно — важно, что лежит по ссылке.",
+      "vi": "Liên kết trực tiếp tới ảnh (PNG/JPEG) hoặc tệp huy hiệu. Không quan trọng đuôi tệp, chỉ cần đúng nội dung tệp."
+    },
+    "0xf08dc0": {
+      "src": "Загрузить",
+      "vi": "Tải về"
+    },
+    "0xf08de0": {
+      "src": "Не удалось импортировать бейдж",
+      "vi": "Không nhập được huy hiệu"
+    },
+    "0xf08e20": {
+      "src": "Ок",
+      "vi": "OK"
+    },
+    "0xf08e40": {
+      "src": "Предпросмотр",
+      "vi": "Xem trước"
+    },
+    "0xf08e80": {
+      "src": "На тёмном",
+      "vi": "Trên nền tối"
+    },
+    "0xf08ec0": {
+      "src": "На светлом",
+      "vi": "Trên nền sáng"
+    },
+    "0xf08f00": {
+      "src": "Редактор бейджа",
+      "vi": "Trình sửa huy hiệu"
+    },
+    "0xf08f40": {
+      "src": "Тяни, щипай и вращай слой прямо здесь · слайдеры ниже — для точной доводки",
+      "vi": "Kéo, phóng to/thu nhỏ và xoay lớp ngay tại đây · dùng thanh trượt dưới để căn chuẩn"
+    },
+    "0xf08f80": {
+      "src": "Холст %d×%d pt · рендер @%dx",
+      "vi": "Khung %d×%d pt · xuất @%dx"
+    },
+    "0xf08fc0": {
+      "src": "Слои",
+      "vi": "Các lớp"
+    },
+    "0xf09000": {
+      "src": "Импорт по ссылке",
+      "vi": "Nhập từ liên kết"
+    },
+    "0xf09040": {
+      "src": "Слой",
+      "vi": "Lớp"
+    },
+    "0xf09080": {
+      "src": "Фон и холст",
+      "vi": "Nền & Khung"
+    },
+    "0xf090c0": {
+      "src": "Взять за основу",
+      "vi": "Dùng làm nền mẫu"
+    },
+    "0xf09100": {
+      "src": "Готовый бейдж ляжет отдельным слоем — поверх можно дописать текст или наложить своё фото.",
+      "vi": "Huy hiệu có sẵn sẽ đặt thành một lớp riêng — bạn có thể thêm chữ hoặc ghép ảnh lên trên."
+    },
+    "0xf09140": {
+      "src": "Фото",
+      "vi": "Ảnh"
+    },
+    "0xf09180": {
+      "src": "Текст",
+      "vi": "Chữ"
+    },
+    "0xf091c0": {
+      "src": "Ссылка на картинку — она ляжет новым слоем. Ссылка на бейдж — импортируется целиком со слоями. Расширение не важно: важно, что лежит по ссылке (PNG, JPEG, .%@, .json).",
+      "vi": "Link ảnh sẽ thêm thành lớp mới. Link huy hiệu sẽ nhập trọn bộ các lớp. Không phân biệt đuôi tệp, chỉ cần đúng định dạng (PNG, JPEG, .%@, .json)."
+    },
+    "0xf09200": {
+      "src": "Вставить",
+      "vi": "Dán"
+    },
+    "0xf09240": {
+      "src": "В буфере обмена пусто",
+      "vi": "Bộ nhớ tạm đang trống"
+    },
+    "0xf09280": {
+      "src": "Открыть бейдж или картинку из файлов",
+      "vi": "Mở huy hiệu hoặc ảnh từ Tệp"
+    },
+    "0xf092c0": {
+      "src": "Бейдж «%@» импортирован",
+      "vi": "Đã nhập huy hiệu «%@»"
+    },
+    "0xf09300": {
+      "src": "Файл не похож ни на бейдж, ни на картинку",
+      "vi": "Tệp này không phải huy hiệu cũng không phải hình ảnh"
+    },
+    "0xf09340": {
+      "src": "Не удалось прочитать файл",
+      "vi": "Không đọc được tệp"
+    },
+    "0xf09380": {
+      "src": "Пропорции %d×%d сильно отличаются от полоски %d×%d. Как вписать?",
+      "vi": "Tỉ lệ %d×%d khác nhiều so với khung %d×%d. Bạn muốn căn chỉnh thế nào?"
+    },
+    "0xf093c0": {
+      "src": "Фото не по размеру бейджа",
+      "vi": "Ảnh không khớp kích thước huy hiệu"
+    },
+    "0xf09400": {
+      "src": "Не удалось импортировать фото",
+      "vi": "Không nhập được ảnh"
+    },
+    "0xf09440": {
+      "src": "Не удалось открыть %@",
+      "vi": "Không mở được %@"
+    },
+    "0xf09480": {
+      "src": "Не удалось добавить основу",
+      "vi": "Không thêm được nền mẫu"
+    },
+    "0xf094c0": {
+      "src": "Размер",
+      "vi": "Kích thước"
+    },
+    "0xf09500": {
+      "src": "Сдвиг X",
+      "vi": "Dịch chuyển X"
+    },
+    "0xf09540": {
+      "src": "Сдвиг Y",
+      "vi": "Dịch chuyển Y"
+    },
+    "0xf09580": {
+      "src": "Поворот",
+      "vi": "Góc xoay"
+    },
+    "0xf095c0": {
+      "src": "Центрировать слой",
+      "vi": "Căn giữa lớp"
+    },
+    "0xf09600": {
+      "src": "Текст бейджа",
+      "vi": "Nội dung chữ"
+    },
+    "0xf09640": {
+      "src": "Кегль",
+      "vi": "Cỡ chữ"
+    },
+    "0xf09680": {
+      "src": "Трекинг",
+      "vi": "Giãn chữ"
+    },
+    "0xf096c0": {
+      "src": "Обводка",
+      "vi": "Viền"
+    },
+    "0xf09700": {
+      "src": "Начертание",
+      "vi": "Độ đậm chữ"
+    },
+    "0xf09740": {
+      "src": "Скруглённый шрифт",
+      "vi": "Phông chữ bo tròn"
+    },
+    "0xf09780": {
+      "src": "Цвет текста",
+      "vi": "Màu chữ"
+    },
+    "0xf097c0": {
+      "src": "Цвет обводки",
+      "vi": "Màu viền"
+    },
+    "0xf09800": {
+      "src": "Отступы",
+      "vi": "Lề trong"
+    },
+    "0xf09840": {
+      "src": "Отступы автоматом",
+      "vi": "Tự căn lề"
+    },
+    "0xf09880": {
+      "src": "Скругление",
+      "vi": "Bo góc"
+    },
+    "0xf098c0": {
+      "src": "Залить цветом",
+      "vi": "Tô màu nền"
+    },
+    "0xf09900": {
+      "src": "Цвет заливки",
+      "vi": "Màu tô"
+    },
+    "0xf09940": {
+      "src": "Заменить фото",
+      "vi": "Đổi ảnh khác"
+    },
+    "0xf09980": {
+      "src": "Прозрачный",
+      "vi": "Trong suốt"
+    },
+    "0xf099c0": {
+      "src": "Градиент",
+      "vi": "Chuyển sắc"
+    },
+    "0xf09a00": {
+      "src": "Цвет фона",
+      "vi": "Màu nền"
+    },
+    "0xf09a40": {
+      "src": "Начало",
+      "vi": "Màu đầu"
+    },
+    "0xf09a80": {
+      "src": "Конец",
+      "vi": "Màu cuối"
+    },
+    "0xf09ac0": {
+      "src": "Угол",
+      "vi": "Góc"
+    },
+    "0xf09b00": {
+      "src": "Скругление холста",
+      "vi": "Bo góc khung"
+    },
+    "0xf09b40": {
+      "src": "Название бейджа",
+      "vi": "Tên huy hiệu"
+    },
+    "0xf09b80": {
+      "src": "Сохранить и применить",
+      "vi": "Lưu và áp dụng"
+    },
+    "0xf09bc0": {
+      "src": "Только сохранить",
+      "vi": "Chỉ lưu"
+    },
+    "0xf09c00": {
+      "src": "Поделиться бейджем",
+      "vi": "Chia sẻ huy hiệu"
+    },
+    "0xf09c40": {
+      "src": "Дублировать",
+      "vi": "Nhân bản"
+    },
+    "0xf09c80": {
+      "src": "Удалить бейдж",
+      "vi": "Xoá huy hiệu"
+    },
+    "0xf09cc0": {
+      "src": "Не удалось сохранить бейдж",
+      "vi": "Không lưu được huy hiệu"
+    },
+    "0xf09d00": {
+      "src": "Не удалось дублировать",
+      "vi": "Không nhân bản được"
+    },
+    "0xf09d40": {
+      "src": "Удалить бейдж?",
+      "vi": "Xoá huy hiệu này?"
+    },
+    "0xf09d80": {
+      "src": "Не удалось удалить",
+      "vi": "Không xoá được"
+    },
+    "0xf09dc0": {
+      "src": "Вписать целиком",
+      "vi": "Vừa khít toàn bộ"
+    },
+    "0xf09e00": {
+      "src": "Заполнить и обрезать",
+      "vi": "Lấp đầy và cắt bớt"
+    },
+    "0xf09e40": {
+      "src": "Вручную",
+      "vi": "Thủ công"
+    },
+    "0xf09e80": {
+      "src": "Обычный",
+      "vi": "Thường"
+    },
+    "0xf09ec0": {
+      "src": "Средний",
+      "vi": "Vừa"
+    },
+    "0xf09f00": {
+      "src": "Полужирный",
+      "vi": "Hơi đậm"
+    },
+    "0xf09f40": {
+      "src": "Очень жирный",
+      "vi": "Rất đậm"
+    },
+    "0xf09f80": {
+      "src": "Жирный",
+      "vi": "Đậm"
+    },
+    "0xf09fc0": {
+      "src": "Бейдж",
+      "vi": "Huy hiệu"
+    },
+    "0xf0a000": {
+      "src": "Не удалось импортировать",
+      "vi": "Nhập thất bại"
+    },
+    "0xf0a040": {
+      "src": "Файл не похож на бейдж",
+      "vi": "Tệp không đúng định dạng huy hiệu"
+    },
+    "0xf0a080": {
+      "src": "Пакет версии %ld новее, чем понимает приложение",
+      "vi": "Gói phiên bản %ld mới hơn phiên bản ứng dụng hỗ trợ"
+    },
+    "0xf0a0c0": {
+      "src": "Хранилище недоступно",
+      "vi": "Không truy cập được bộ nhớ lưu trữ"
+    },
+    "0xf0a100": {
+      "src": "Бейдж не найден",
+      "vi": "Không tìm thấy huy hiệu"
+    },
+    "0xf0a140": {
+      "src": "Не удалось отрисовать бейдж",
+      "vi": "Không thể dựng hình huy hiệu"
+    },
+    "0xf0a180": {
+      "src": "Картинка не читается",
+      "vi": "Không đọc được hình ảnh"
+    },
+    "0xf0a1c0": {
+      "src": "%@ копия",
+      "vi": "%@ (bản sao)"
+    },
+    "0xf0a200": {
+      "src": "Новый бейдж",
+      "vi": "Huy hiệu mới"
+    },
+    "0xf0a240": {
+      "src": "Не похоже на ссылку",
+      "vi": "Không giống đường liên kết hợp lệ"
+    },
+    "0xf0a280": {
+      "src": "Только http и https",
+      "vi": "Chỉ hỗ trợ http và https"
+    },
+    "0xf0a2c0": {
+      "src": "Файл слишком большой — больше %ld МБ",
+      "vi": "Tệp quá lớn — vượt quá %ld MB"
+    },
+    "0xf0a300": {
+      "src": "Сервер ответил %ld",
+      "vi": "Máy chủ phản hồi mã %ld"
+    },
+    "0xf0a340": {
+      "src": "По ссылке ни картинка, ни бейдж — нужен PNG/JPEG или файл бейджа",
+      "vi": "Liên kết không chứa ảnh hay huy hiệu — cần tệp PNG/JPEG hoặc tệp huy hiệu"
+    },
+    "0xf0a380": {
+      "src": "По ссылке веб-страница, а не файл — нужна прямая ссылка на бейдж или картинку",
+      "vi": "Liên kết dẫn đến trang web chứ không phải tệp — cần link trực tiếp tới ảnh hoặc huy hiệu"
+    },
+    "0xf0a3c0": {
+      "src": "Удалить все свои репосты",
+      "vi": "Gỡ toàn bộ bài đăng lại của tôi"
+    },
+    "0xf0a400": {
+      "src": "В фоне снимает каждый репост из вкладки «Репосты» твоего профиля",
+      "vi": "Chạy ngầm để gỡ lần lượt mọi video trong tab «Bài đăng lại» trên trang cá nhân"
+    },
+    "0xf0a440": {
+      "src": "Удалить все свои репосты?",
+      "vi": "Gỡ toàn bộ bài đăng lại?"
+    },
+    "0xf0a480": {
+      "src": "GTok по очереди снимет каждый репост из вкладки «Репосты» твоего профиля — как кнопка «Отменить репост», только для всех сразу. Вернуть их обратно нельзя.\n\nУдаление идёт в фоне: TikTok можно смотреть дальше. Если закрыть приложение полностью, оно остановится.",
+      "vi": "GTok sẽ lần lượt gỡ từng video trong mục «Bài đăng lại» của bạn — giống bấm «Xoá bài đăng lại» cho tất cả cùng lúc. Không thể hoàn tác.\n\nQuá trình chạy ngầm nên bạn vẫn lướt TikTok bình thường. Nếu đóng hẳn ứng dụng, tiến trình sẽ dừng."
+    },
+    "0xf0a4c0": {
+      "src": "Удаляю репосты…",
+      "vi": "Đang gỡ bài đăng lại…"
+    },
+    "0xf0a500": {
+      "src": "Удаляю репосты в фоне…",
+      "vi": "Đang gỡ bài đăng lại dưới nền…"
+    },
+    "0xf0a540": {
+      "src": "Продолжить в фоне",
+      "vi": "Chạy tiếp dưới nền"
+    },
+    "0xf0a580": {
+      "src": "Ты сменил аккаунт, поэтому удаление остановлено. Запусти его снова в нужном аккаунте.",
+      "vi": "Bạn vừa đổi tài khoản nên quá trình đã dừng. Hãy chạy lại ở tài khoản mong muốn."
+    },
+    "0xf0a5c0": {
+      "src": "Загружаю список репостов…",
+      "vi": "Đang tải danh sách bài đăng lại…"
+    },
+    "0xf0a600": {
+      "src": "Стоп",
+      "vi": "Dừng"
+    },
+    "0xf0a620": {
+      "src": "Снято: %ld · в очереди: %ld",
+      "vi": "Đã gỡ: %ld · còn lại: %ld"
+    },
+    "0xf0a660": {
+      "src": "Снято репостов: %ld",
+      "vi": "Đã gỡ bài đăng lại: %ld"
+    },
+    "0xf0a6a0": {
+      "src": "Остались в профиле: %ld — запусти ещё раз позже",
+      "vi": "Vẫn còn trên hồ sơ: %ld — hãy chạy lại sau"
+    },
+    "0xf0a6e0": {
+      "src": "Пропущено (TikTok не отдал данные репоста): %ld",
+      "vi": "Bỏ qua (TikTok không trả dữ liệu): %ld"
+    },
+    "0xf0a720": {
+      "src": "Остановлено вручную.",
+      "vi": "Đã dừng thủ công."
+    },
+    "0xf0a760": {
+      "src": "В профиле нет репостов.",
+      "vi": "Trang cá nhân không có bài đăng lại nào."
+    },
+    "0xf0a7a0": {
+      "src": "Эта версия TikTok не поддерживается: не нашлись классы репостов.",
+      "vi": "Phiên bản TikTok này chưa hỗ trợ: không tìm thấy lớp xử lý bài đăng lại."
+    },
+    "0xf0a7e0": {
+      "src": "Не удалось определить аккаунт — войди в TikTok и попробуй снова.",
+      "vi": "Không xác định được tài khoản — hãy đăng nhập TikTok rồi thử lại."
+    },
+    "0xf0a820": {
+      "src": "TikTok не ответил на запрос списка репостов. Проверь интернет и попробуй ещё раз.",
+      "vi": "TikTok không phản hồi yêu cầu tải danh sách bài đăng lại. Kiểm tra mạng và thử lại."
+    },
+    "0xf0a860": {
+      "src": "Ищу репосты… найдено: %ld · просмотрено позиций: %ld",
+      "vi": "Đang quét bài đăng lại… tìm thấy: %ld · đã duyệt: %ld"
+    },
+    "0xf0a8a0": {
+      "src": "Ошибок: %ld",
+      "vi": "Lỗi: %ld"
+    },
+    "0xf0a8e0": {
+      "src": "Проверка: в профиле больше нет репостов.",
+      "vi": "Đã kiểm tra: không còn bài đăng lại nào trên hồ sơ."
+    },
+    "0xf0a920": {
+      "src": "TikTok перестал принимать удаление: %@. Подожди немного и запусти ещё раз — уже снятое не пропадёт.",
+      "vi": "TikTok tạm chặn thao tác gỡ: %@. Đợi một lát rồi chạy lại — các bài đã gỡ sẽ không bị mất kết quả."
+    },
+    "0xf0a960": {
+      "src": "Список репостов загрузился не до конца: %@. Запусти ещё раз.",
+      "vi": "Chưa tải hết danh sách bài đăng lại: %@. Hãy chạy lại."
+    },
+    "0xf0a9a0": {
+      "src": "Настройка записи",
+      "vi": "Tuỳ chỉnh quay video"
+    },
+    "0xf0a9e0": {
+      "src": "Частота кадров",
+      "vi": "Tốc độ khung hình"
+    },
+    "0xf0aa20": {
+      "src": "Стабильность",
+      "vi": "Ổn định"
+    },
+    "0xf0aa60": {
+      "src": "Как в TikTok",
+      "vi": "Mặc định TikTok"
+    },
+    "0xf0aaa0": {
+      "src": "30 к/с — стабильно",
+      "vi": "30 fps — ổn định"
+    },
+    "0xf0aae0": {
+      "src": "60 к/с — стабильно",
+      "vi": "60 fps — ổn định"
+    },
+    "0xf0ab20": {
+      "src": "Частоту выбирает сам TikTok",
+      "vi": "Để TikTok tự chọn tốc độ khung hình"
+    },
+    "0xf0ab60": {
+      "src": "Ровные 30 кадров в секунду, лучше в темноте",
+      "vi": "Cố định 30 khung hình/giây, quay thiếu sáng tốt hơn"
+    },
+    "0xf0aba0": {
+      "src": "Ровные 60 кадров в секунду, как у системной камеры",
+      "vi": "Cố định 60 khung hình/giây, mượt như camera gốc"
+    },
+    "0xf0abe0": {
+      "src": "Не снижать качество при нагрузке",
+      "vi": "Không giảm chất lượng khi máy nóng"
+    },
+    "0xf0ac20": {
+      "src": "Включено вместе со стабильной частотой",
+      "vi": "Tự động bật cùng chế độ khung hình ổn định"
+    },
+    "0xf0ac60": {
+      "src": "FPS, разрешение и эффекты не урезаются, когда телефон греется",
+      "vi": "Giữ nguyên FPS, độ phân giải và hiệu ứng khi điện thoại nóng"
+    },
+    "0xf0aca0": {
+      "src": "Стабильно %d к/с",
+      "vi": "Ổn định %d fps"
+    },
+    "0xf0ace0": {
+      "src": "Без снижения качества",
+      "vi": "Không hạ chất lượng"
+    },
+    "0xf0ad20": {
+      "src": "TikTok показывает превью в 60 к/с, но в момент нажатия «запись» может сбросить камеру на 30, а в полутьме частота сама сползает. Стабильный режим держит выбранную частоту всю запись, как системная камера. При 60 к/с кадр не может быть длиннее 1/60 с, поэтому в темноте видео будет темнее. Применяется к следующей записи; если камера уже открыта — закрой и открой её.",
+      "vi": "TikTok xem trước ở 60 fps nhưng khi bấm quay có thể tụt xuống 30 hoặc giảm trong thiếu sáng. Chế độ ổn định giữ cố định FPS suốt quá trình quay. Ở 60 fps, màn trập tối đa 1/60s nên quay tối sẽ tối hơn. Nếu đang mở camera, hãy đóng mở lại để áp dụng."
+    },
+    "0xf0ad60": {
+      "src": "TikTok снижает частоту, разрешение и качество эффектов, когда телефон не успевает или греется, а во время записи ещё и выкидывает кадры. Этот пункт всё это отключает; со стабильной частотой он включён всегда. Если запись начнёт подтормаживать — выключи.",
+      "vi": "TikTok tự hạ FPS, độ phân giải và chất lượng hiệu ứng khi máy quá tải hoặc nóng. Tuỳ chọn này tắt cơ chế đó. Nếu thấy quay bị giật lag, hãy tắt mục này đi."
+    },
+    "0xf0ada0": {
+      "src": "Не листать истории автоматически",
+      "vi": "Không tự chuyển Story tiếp theo"
+    },
+    "0xf0ade0": {
+      "src": "Досмотренная история повторяется, а не переключается на следующую — дальше только тапом или свайпом",
+      "vi": "Story xem hết sẽ phát lặp lại thay vì tự nhảy sang Story kế tiếp — chỉ chuyển khi bạn chạm hoặc vuốt"
+    },
+    "0xf0ae20": {
+      "src": "Звук, снятый по копирайту",
+      "vi": "Mở khoá âm thanh bị bản quyền"
+    },
+    "0xf0ae60": {
+      "src": "Видео, у которых TikTok заглушил звук из-за авторских прав, играют со звуком",
+      "vi": "Video bị TikTok tắt tiếng do bản quyền vẫn phát được âm thanh bình thường"
+    },
+    "0xf0aea0": {
+      "src": "Время каждого сообщения",
+      "vi": "Hiện giờ gửi từng tin nhắn"
+    },
+    "0xf0aee0": {
+      "src": "Автоперевод комментариев",
+      "vi": "Tự động dịch bình luận"
+    },
+    "0xf0af20": {
+      "src": "Комментарии не на твоём языке сразу показываются переведёнными — переводом самого TikTok",
+      "vi": "Bình luận khác ngôn ngữ sẽ hiện sẵn bản dịch ngay lập tức bằng trình dịch gốc của TikTok"
+    },
+    "0xf0af60": {
+      "src": "Показывает время отправки рядом с каждым сообщением в чате",
+      "vi": "Hiển thị giờ gửi ngay cạnh mỗi tin nhắn trong đoạn chat"
+    },
+    "0xf0afa0": {
+      "src": "Запретить",
+      "vi": "Chặn"
+    },
+    "0xf0afe0": {
+      "src": "Запрещённые фото и стикеры",
+      "vi": "Ảnh & sticker đã chặn"
+    },
+    "0xf0b020": {
+      "src": "Картинки",
+      "vi": "Hình ảnh"
+    },
+    "0xf0b060": {
+      "src": "Кнопка «Запретить» есть в окне стикера и в просмотре фото из комментария.",
+      "vi": "Nút «Chặn» nằm trong khung xem sticker và khi xem ảnh trong bình luận."
+    },
+    "0xf0b0a0": {
+      "src": "Скрывает выбранные картинки в комментариях; запрет снимается здесь",
+      "vi": "Ẩn các hình ảnh đã chọn trong bình luận; gỡ chặn tại đây"
+    },
+    "0xf0b0e0": {
+      "src": "Что скрывать",
+      "vi": "Phạm vi ẩn"
+    },
+    "0xf0b120": {
+      "src": "Только фото и стикер",
+      "vi": "Chỉ ẩn ảnh và sticker"
+    },
+    "0xf0b160": {
+      "src": "Комментарий остаётся, вместо картинки — пометка",
+      "vi": "Giữ lại bình luận, thay hình ảnh bằng nhãn thông báo"
+    },
+    "0xf0b1a0": {
+      "src": "Комментарий вместе с фото и стикером",
+      "vi": "Ẩn toàn bộ bình luận chứa ảnh/sticker"
+    },
+    "0xf0b1e0": {
+      "src": "Комментарий пропадает из списка целиком",
+      "vi": "Bình luận biến mất hoàn toàn khỏi danh sách"
+    },
+    "0xf0b220": {
+      "src": "Запрет ставится кнопкой «Запретить» в окне стикера и значком в просмотре фото из комментария. Картинка скрывается сразу и при каждой загрузке комментариев.",
+      "vi": "Bấm «Chặn» ở cửa sổ sticker hoặc biểu tượng trong trình xem ảnh bình luận. Hình ảnh sẽ bị ẩn ngay lập tức và ở những lần tải sau."
+    },
+    "0xf0b260": {
+      "src": "Запрещённые",
+      "vi": "Đã chặn"
+    },
+    "0xf0b2a0": {
+      "src": "Запрещённые (%lu)",
+      "vi": "Đã chặn (%lu)"
+    },
+    "0xf0b2e0": {
+      "src": "Нажми на строку или смахни её влево, чтобы снять запрет.",
+      "vi": "Chạm vào dòng hoặc vuốt sang trái để gỡ chặn."
+    },
+    "0xf0b320": {
+      "src": "Пока ничего не запрещено",
+      "vi": "Chưa chặn mục nào"
+    },
+    "0xf0b360": {
+      "src": "Открой стикер или фото из комментария и нажми «Запретить».",
+      "vi": "Mở sticker hoặc ảnh trong bình luận rồi nhấn «Chặn»."
+    },
+    "0xf0b3a0": {
+      "src": "Снять все запреты",
+      "vi": "Gỡ chặn tất cả"
+    },
+    "0xf0b3e0": {
+      "src": "Снять все запреты (%lu)?",
+      "vi": "Gỡ chặn toàn bộ (%lu)?"
+    },
+    "0xf0b420": {
+      "src": "Снять запрет",
+      "vi": "Gỡ chặn"
+    },
+    "0xf0b460": {
+      "src": "Стикер «%@»",
+      "vi": "Sticker «%@»"
+    },
+    "0xf0b4a0": {
+      "src": "Запрещено: %@",
+      "vi": "Đã chặn: %@"
+    },
+    "0xf0b4e0": {
+      "src": "Запрещено: %lu",
+      "vi": "Đã chặn: %lu"
+    },
+    "0xf0b520": {
+      "src": "Ничего не запрещено",
+      "vi": "Chưa chặn gì"
+    },
+    "0xf0b560": {
+      "src": "комментарий целиком",
+      "vi": "cả bình luận"
+    },
+    "0xf0b5a0": {
+      "src": "только картинка",
+      "vi": "chỉ hình ảnh"
+    },
+    "0xf0b5e0": {
+      "src": "Стикер запрещён",
+      "vi": "Đã chặn sticker"
+    },
+    "0xf0b620": {
+      "src": "Фото запрещено",
+      "vi": "Đã chặn ảnh"
+    },
+    "0xf0b660": {
+      "src": "Не удалось определить фото",
+      "vi": "Không xác định được ảnh"
+    },
+    "0xf0b6a0": {
+      "src": "Картинка скрыта",
+      "vi": "Hình ảnh đã bị ẩn"
+    },
+    "0xf0b6e0": {
+      "src": "Визуальное число огоньков",
+      "vi": "Giả lập số ngày chuỗi lửa"
+    },
+    "0xf0b720": {
+      "src": "Любое число дней у выбранных огоньков — только на твоём экране",
+      "vi": "Tuỳ chỉnh số ngày chuỗi lửa bất kỳ — chỉ hiển thị trên máy bạn"
+    },
+    "0xf0b760": {
+      "src": "Показываем настоящие числа",
+      "vi": "Đang hiển thị số thật"
+    },
+    "0xf0b7a0": {
+      "src": "Изменено: %lu",
+      "vi": "Đã chỉnh: %lu"
+    },
+    "0xf0b7e0": {
+      "src": "Число, иконка уровня, панель огонька, виджет и сообщения о серии в чате меняются только на твоём экране; у собеседника, на сервере и в поддержке огоньков остаётся настоящее. Если визуальное число дотягивает до нового уровня, при следующем входе в чат один раз покажется поздравление с этим уровнем и предложение опубликовать сторис — с визуальным числом. Ники и аватарки берутся из «Входящих».",
+      "vi": "Số ngày, biểu tượng cấp độ, khung lửa và thông báo chuỗi chỉ thay đổi trên màn hình bạn; phía đối phương và máy chủ vẫn là số thật. Nếu số mới đạt mốc cấp độ mới, lần tới vào chat sẽ hiện chúc mừng theo số giả lập. Tên và ảnh lấy từ Hộp thư."
+    },
+    "0xf0b820": {
+      "src": "Огоньков пока не видно",
+      "vi": "Chưa thấy chuỗi lửa nào"
+    },
+    "0xf0b860": {
+      "src": "Вернуть настоящие числа",
+      "vi": "Khôi phục số thật"
+    },
+    "0xf0b8a0": {
+      "src": "Настоящее: %lld · на экране: %lld",
+      "vi": "Thật: %lld · hiển thị: %lld"
+    },
+    "0xf0b8e0": {
+      "src": "На экране: %lld",
+      "vi": "Hiển thị: %lld"
+    },
+    "0xf0b920": {
+      "src": "Настоящее: %lld",
+      "vi": "Thật: %lld"
+    },
+    "0xf0b960": {
+      "src": "Введи число от 1 до %lld",
+      "vi": "Nhập số từ 1 đến %lld"
+    },
+    "0xf0b9a0": {
+      "src": "Сколько дней показывать? Настоящее число — %lld.",
+      "vi": "Muốn hiển thị bao nhiêu ngày? Số thật là %lld."
+    },
+    "0xf0b9e0": {
+      "src": "Сколько дней показывать?",
+      "vi": "Muốn hiển thị bao nhiêu ngày?"
+    },
+    "0xf0ba20": {
+      "src": "Например, 365",
+      "vi": "Ví dụ: 365"
+    },
+    "0xf0ba60": {
+      "src": "Вернуть настоящее",
+      "vi": "Trả về số thật"
+    },
+    "0xf0baa0": {
+      "src": "Визуальные украшения",
+      "vi": "Trang trí hồ sơ (ảo)"
+    },
+    "0xf0bae0": {
+      "src": "галочка",
+      "vi": "tích xanh"
+    },
+    "0xf0bb20": {
+      "src": "лайки",
+      "vi": "lượt tim"
+    },
+    "0xf0bb60": {
+      "src": "подписчики",
+      "vi": "follower"
+    },
+    "0xf0bba0": {
+      "src": "подписки",
+      "vi": "đang follow"
+    },
+    "0xf0bbe0": {
+      "src": "имя",
+      "vi": "tên"
+    },
+    "0xf0bc00": {
+      "src": "описание",
+      "vi": "tiểu sử"
+    },
+    "0xf0bc40": {
+      "src": "аватар",
+      "vi": "ảnh đại diện"
+    },
+    "0xf0bc80": {
+      "src": "история",
+      "vi": "Story"
+    },
+    "0xf0bcc0": {
+      "src": "просмотры",
+      "vi": "lượt xem"
+    },
+    "0xf0bd00": {
+      "src": "Ничего не изменяется",
+      "vi": "Không thay đổi gì"
+    },
+    "0xf0bd40": {
+      "src": "Прямая ссылка на картинку (https), которая заменит аватар.",
+      "vi": "Liên kết trực tiếp tới ảnh (https) dùng thay ảnh đại diện."
+    },
+    "0xf0bd80": {
+      "src": "Из галереи",
+      "vi": "Từ thư viện"
+    },
+    "0xf0bdc0": {
+      "src": "Аватар",
+      "vi": "Ảnh đại diện"
+    },
+    "0xf0be00": {
+      "src": "Вставить ссылку",
+      "vi": "Dán liên kết"
+    },
+    "0xf0be40": {
+      "src": "Ссылка на аватар",
+      "vi": "Liên kết ảnh đại diện"
+    },
+    "0xf0be80": {
+      "src": "Убрать картинку",
+      "vi": "Gỡ hình ảnh"
+    },
+    "0xf0bec0": {
+      "src": "Тип галочки",
+      "vi": "Loại dấu tích"
+    },
+    "0xf0bf00": {
+      "src": "Синяя (обычная)",
+      "vi": "Tích xanh (thường)"
+    },
+    "0xf0bf40": {
+      "src": "Бизнес",
+      "vi": "Doanh nghiệp"
+    },
+    "0xf0bf80": {
+      "src": "Аккаунт",
+      "vi": "Tài khoản"
+    },
+    "0xf0bfc0": {
+      "src": "Счётчики",
+      "vi": "Bộ đếm"
+    },
+    "0xf0c000": {
+      "src": "Галочка",
+      "vi": "Dấu tích"
+    },
+    "0xf0c040": {
+      "src": "Медиа и просмотры",
+      "vi": "Ảnh & Lượt xem"
+    },
+    "0xf0c080": {
+      "src": "Подмена срабатывает только на этом профиле и только у тебя на экране.",
+      "vi": "Thay đổi chỉ áp dụng cho hồ sơ này và chỉ hiển thị trên máy bạn."
+    },
+    "0xf0c0c0": {
+      "src": "Тапни строку, чтобы задать число. Тумблер включает подмену.",
+      "vi": "Chạm vào từng dòng để nhập số. Công tắc để bật/tắt thay đổi."
+    },
+    "0xf0c100": {
+      "src": "Аватар — фото из галереи или прямая ссылка (https). Кольцо истории рисуется принудительно. Просмотры умножаются на заданное число у всех видео этого аккаунта.",
+      "vi": "Ảnh đại diện lấy từ thư viện hoặc link (https). Vòng Story được vẽ thêm. Lượt xem của mọi video thuộc tài khoản này sẽ nhân theo hệ số đặt."
+    },
+    "0xf0c140": {
+      "src": "Юзернейм подменять нельзя: он связывает запись с профилем.",
+      "vi": "Không thể đổi username vì cần dùng để nhận diện hồ sơ."
+    },
+    "0xf0c180": {
+      "src": "Лайки",
+      "vi": "Lượt tim"
+    },
+    "0xf0c1c0": {
+      "src": "Подписчики",
+      "vi": "Follower"
+    },
+    "0xf0c200": {
+      "src": "Показывать галочку",
+      "vi": "Hiện dấu tích"
+    },
+    "0xf0c240": {
+      "src": "Синяя или бизнес-галочка рядом с именем",
+      "vi": "Hiển thị tích xanh hoặc tích doanh nghiệp cạnh tên"
+    },
+    "0xf0c280": {
+      "src": "Имя",
+      "vi": "Tên hiển thị"
+    },
+    "0xf0c2a0": {
+      "src": "(пусто)",
+      "vi": "(trống)"
+    },
+    "0xf0c2e0": {
+      "src": "Описание",
+      "vi": "Tiểu sử"
+    },
+    "0xf0c320": {
+      "src": "Кольцо истории",
+      "vi": "Vòng tròn Story"
+    },
+    "0xf0c360": {
+      "src": "Показывать активную историю вокруг аватара",
+      "vi": "Hiển thị vòng Story đang hoạt động quanh ảnh đại diện"
+    },
+    "0xf0c3a0": {
+      "src": "Просмотры",
+      "vi": "Lượt xem"
+    },
+    "0xf0c3e0": {
+      "src": "Число, которое будет показываться вместо настоящего.",
+      "vi": "Con số sẽ hiển thị thay cho số thật."
+    },
+    "0xf0c420": {
+      "src": "Множитель просмотров",
+      "vi": "Hệ số nhân lượt xem"
+    },
+    "0xf0c460": {
+      "src": "Во столько раз умножить просмотры у всех видео этого аккаунта.",
+      "vi": "Nhân lượt xem của tất cả video thuộc tài khoản này lên bấy nhiêu lần."
+    },
+    "0xf0c4a0": {
+      "src": "Юзернейм профиля, для которого включить подмену.",
+      "vi": "ID hồ sơ muốn bật chỉnh sửa hiển thị."
+    },
+    "0xf0c4e0": {
+      "src": "Далее",
+      "vi": "Tiếp tục"
+    },
+    "0xf0c520": {
+      "src": "Меняет только то, что рисуется у тебя на экране: лайки, галочку, счётчики, имя и описание в шапке профиля. На сервер ничего не отправляется и другим людям не видно. Смахни аккаунт влево, чтобы удалить.",
+      "vi": "Chỉ thay đổi phần hiển thị trên màn hình máy bạn: tim, tích xanh, bộ đếm, tên và tiểu sử. Không gửi gì lên máy chủ và người khác không thấy. Vuốt sang trái để xoá tài khoản."
+    },
+    "0xf0c560": {
+      "src": "Мастер-переключатель локальной подмены профиля",
+      "vi": "Bật tuỳ biến hồ sơ cục bộ"
+    },
+    "0xf0c5a0": {
+      "src": "Фото в посте: %lu",
+      "vi": "Số ảnh trong bài đăng: %lu"
+    },
+    "0xf0c5e0": {
+      "src": "Какие сохранить?",
+      "vi": "Bạn muốn lưu ảnh nào?"
+    },
+    "0xf0c620": {
+      "src": "Все фото (%lu)",
+      "vi": "Tất cả ảnh (%lu)"
+    },
+    "0xf0c660": {
+      "src": "Только это фото (%ld из %lu)",
+      "vi": "Chỉ ảnh này (%ld/%lu)"
+    },
+    "0xf0c6a0": {
+      "src": "Выбрать…",
+      "vi": "Tự chọn…"
+    },
+    "0xf0c6e0": {
+      "src": "Выбери фото",
+      "vi": "Chọn ảnh"
+    },
+    "0xf0c720": {
+      "src": "Выбрать все",
+      "vi": "Chọn tất cả"
+    },
+    "0xf0c760": {
+      "src": "Снять все",
+      "vi": "Bỏ chọn hết"
+    },
+    "0xf0c7a0": {
+      "src": "Скачать выбранные: %lu",
+      "vi": "Tải ảnh đã chọn: %lu"
+    },
+    "0xf0c7e0": {
+      "src": "Отметь фото для скачивания",
+      "vi": "Đánh dấu ảnh cần tải"
+    },
+    "0xf0c820": {
+      "src": "Объединить фото с музыкой",
+      "vi": "Ghép ảnh thành video có nhạc"
+    },
+    "0xf0c860": {
+      "src": "Объединить фото в видео",
+      "vi": "Ghép ảnh thành video"
+    },
+    "0xf0c8a0": {
+      "src": "Сделать видео: %lu фото",
+      "vi": "Tạo video: %lu ảnh"
+    },
+    "0xf0c8e0": {
+      "src": "Отметь фото для видео",
+      "vi": "Đánh dấu ảnh để ghép video"
+    },
+    "0xf0c920": {
+      "src": "Какие сохранить? Live Photo в посте: %lu, они сохранятся живыми.",
+      "vi": "Lưu ảnh nào? Có %lu Live Photo trong bài, sẽ lưu giữ nguyên chuyển động."
+    },
+    "0xf0c960": {
+      "src": "Видео из всех фото с музыкой",
+      "vi": "Tạo video từ tất cả ảnh kèm nhạc"
+    },
+    "0xf0c9a0": {
+      "src": "Видео из всех фото",
+      "vi": "Tạo video từ tất cả ảnh"
+    },
+    "0xf0c9e0": {
+      "src": "Видео из фото…",
+      "vi": "Đang ghép video từ ảnh…"
+    },
+    "0xf0ca20": {
+      "src": "Не удалось сделать видео из фото",
+      "vi": "Không thể ghép video từ ảnh"
+    },
+    "0xf0ca60": {
+      "src": "Сохранено %lu из %lu фото в Фото, из них Live Photo: %lu.",
+      "vi": "Đã lưu %lu/%lu ảnh vào Ảnh (gồm %lu Live Photo)."
+    },
+    "0xf0caa0": {
+      "src": "Скрыто вкладок: %lu",
+      "vi": "Đã ẩn %lu tab"
+    },
+    "0xf0cae0": {
+      "src": "Выключенная вкладка пропадает, остальные встают по центру с равными промежутками.",
+      "vi": "Tab bị tắt sẽ ẩn đi, các tab còn lại tự căn đều ra giữa."
+    },
+    "0xf0cb20": {
+      "src": "Сброс возвращает родной порядок, названия и все скрытые вкладки TikTok.",
+      "vi": "Đặt lại sẽ khôi phục thứ tự, tên gốc và hiện lại tất cả tab TikTok."
+    },
+    "0xf0cb60": {
+      "src": "Вернуть родной порядок, названия и все скрытые вкладки TikTok?",
+      "vi": "Khôi phục thứ tự, tên gốc và hiện lại tất cả tab TikTok?"
+    },
+    "0xf0cba0": {
+      "src": "Скрыта",
+      "vi": "Đang ẩn"
+    },
+    "0xf0cbe0": {
+      "src": "Показывать вкладку",
+      "vi": "Hiển thị tab"
+    },
+    "0xf0cc20": {
+      "src": "Внешний вид",
+      "vi": "Kiểu hiển thị"
+    },
+    "0xf0cc40": {
+      "src": "Только значки",
+      "vi": "Chỉ hiện biểu tượng"
+    },
+    "0xf0cc80": {
+      "src": "Подписи под значками убираются, значки встают по центру",
+      "vi": "Ẩn chữ dưới biểu tượng và căn giữa đẹp hơn"
+    },
+    "0xf0ccc0": {
+      "src": "Высота таббара",
+      "vi": "Chiều cao thanh điều hướng"
+    },
+    "0xf0cd00": {
+      "src": "Высота меняет только часть таббара над полоской «Домой»; с подписями низкий таббар может их обрезать — вместе с ним лучше включить «Только значки».",
+      "vi": "Chỉ chỉnh chiều cao phần trên thanh Home; nếu để quá thấp chữ có thể bị cắt — nên bật kèm «Chỉ hiện biểu tượng»."
+    },
+    "0xf0cd40": {
+      "src": "только значки",
+      "vi": "chỉ biểu tượng"
+    },
+    "0xf0cd80": {
+      "src": "высота %ld %%",
+      "vi": "chiều cao %ld %%"
+    },
+    "0xf0cdc0": {
+      "src": "Хотя бы одна вкладка должна остаться.",
+      "vi": "Phải giữ lại ít nhất một tab."
+    },
+    "0xf0cf80": {
+      "src": "Беларуская",
+      "vi": "Tiếng Belarus"
+    },
+    "0xf0cfc0": {
+      "src": "Български",
+      "vi": "Tiếng Bulgaria"
+    },
+    "0xf0d280": {
+      "src": "Қазақша",
+      "vi": "Tiếng Kazakhstan"
+    },
+    "0xf0d380": {
+      "src": "Кыргызча",
+      "vi": "Tiếng Kyrgyzstan"
+    },
+    "0xf0d620": {
+      "src": "Српски",
+      "vi": "Tiếng Serbia"
+    },
+    "0xf0d7e0": {
+      "src": "Українська",
+      "vi": "Tiếng Ukraine"
+    },
+    "0xf10840": {
+      "src": "Огонёк уходит во все диалоги",
+      "vi": "Gửi giữ lửa cho mọi đoạn chat"
+    },
+    "0xf10860": {
+      "src": "Не отправляем в диалогов: %lu",
+      "vi": "Bỏ qua %lu đoạn chat"
+    },
+    "0xf108e0": {
+      "src": "нет данных об огоньке",
+      "vi": "không có dữ liệu chuỗi lửa"
+    },
+    "0xf10900": {
+      "src": "серый — ждёт поддержки",
+      "vi": "xám — cần giữ lửa"
+    },
+    "0xf10920": {
+      "src": "горит",
+      "vi": "đang cháy"
+    },
+    "0xf10940": {
+      "src": "%@ · дней: %lld",
+      "vi": "%@ · %lld ngày"
+    },
+    "0xf117a0": {
+      "src": "нет менеджера",
+      "vi": "không có trình quản lý"
+    },
+    "0xf117c0": {
+      "src": "исключение",
+      "vi": "lỗi ngoại lệ"
+    },
+    "0xf117e0": {
+      "src": "таймаут",
+      "vi": "hết thời gian chờ"
+    },
+    "0xf11880": {
+      "src": " (персонально)",
+      "vi": " (riêng)"
+    },
+    "0xf11c40": {
+      "src": "текст",
+      "vi": "văn bản"
+    },
+    "0xf11ce0": {
+      "src": "панель/%@",
+      "vi": "thanh/%@"
+    },
+    "0xf11d60": {
+      "src": "менеджер",
+      "vi": "trình quản lý"
+    },
+    "0xf11e40": {
+      "src": "конвертер",
+      "vi": "bộ chuyển đổi"
+    },
+    "0xf12000": {
+      "src": "вручную",
+      "vi": "thủ công"
+    },
+    "0xf12100": {
+      "src": "не выбран",
+      "vi": "chưa chọn"
+    },
+    "0xf12120": {
+      "src": "кэш",
+      "vi": "bộ đệm"
+    },
+    "0xf12140": {
+      "src": "избранное",
+      "vi": "yêu thích"
+    },
+    "0xf12160": {
+      "src": "избранное после догрузки",
+      "vi": "yêu thích sau khi tải thêm"
+    },
+    "0xf12180": {
+      "src": "избранное, поздний ответ",
+      "vi": "yêu thích, phản hồi trễ"
+    },
+    "0xf121a0": {
+      "src": "слепок",
+      "vi": "bản sao"
+    },
+    "0xf121c0": {
+      "src": "не найден",
+      "vi": "không tìm thấy"
+    },
+    "0xf15be0": {
+      "src": "подпись не сошлась",
+      "vi": "chữ ký không khớp"
+    },
+    "0xf15c00": {
+      "src": "сервер отдал более старый список",
+      "vi": "máy chủ trả danh sách cũ hơn"
+    },
+    "0xf15cc0": {
+      "src": "снимок",
+      "vi": "ảnh chụp"
+    },
+    "0xf15d20": {
+      "src": "не JSON",
+      "vi": "không phải JSON"
+    },
+    "0xf15d60": {
+      "src": "нет поля b",
+      "vi": "thiếu trường b"
+    },
+    "0xf18d40": {
+      "src": "содержит:",
+      "vi": "chứa:"
+    },
+    "0xf19700": {
+      "src": "Время просмотра: %ld мин. · %.1f ГБ",
+      "vi": "Thời lượng xem: %ld phút · %.1f GB"
+    },
+    "0xf19720": {
+      "src": "Время просмотра: %ld мин. · %.0f МБ",
+      "vi": "Thời lượng xem: %ld phút · %.0f MB"
+    },
+    "0xf19780": {
+      "src": "Сейчас: %ld видео",
+      "vi": "Hiện tại: %ld video"
+    },
+    "0xf1a220": {
+      "src": "Отправить комментарий?",
+      "vi": "Gửi bình luận này?"
+    },
+    "0xf1a2c0": {
+      "src": "Отправить выбранным получателям?",
+      "vi": "Gửi cho người nhận đã chọn?"
+    },
+    "0xf1a320": {
+      "src": "Добавить в избранное?",
+      "vi": "Thêm vào Yêu thích?"
+    },
+    "0xf1a340": {
+      "src": "Сделать репост?",
+      "vi": "Đăng lại video này?"
+    },
+    "0xf1b160": {
+      "src": "лимит",
+      "vi": "đạt giới hạn"
+    },
+    "0xf1b180": {
+      "src": "верх кончился (hasMore=NO)",
+      "vi": "hết danh sách (hasMore=NO)"
+    },
+    "0xf1b1c0": {
+      "src": "потолок проходов",
+      "vi": "đạt giới hạn lượt quét"
+    },
+    "0xf1b1e0": {
+      "src": "список перестал расти",
+      "vi": "danh sách ngừng tăng"
+    },
+    "0xf1b200": {
+      "src": "верх собран",
+      "vi": "đã tải xong phần đầu"
+    },
+    "0xf1ce20": {
+      "src": "Нет фото для видео",
+      "vi": "Không có ảnh để ghép video"
+    },
+    "0xf1ce40": {
+      "src": "Не удалось начать запись видео",
+      "vi": "Không thể bắt đầu ghi video"
+    },
+    "0xf1ce60": {
+      "src": "Кодировщик видео недоступен",
+      "vi": "Bộ mã hoá video không khả dụng"
+    },
+    "0xf1ce80": {
+      "src": "Ошибка записи видео",
+      "vi": "Lỗi ghi video"
+    },
+    "0xf1cea0": {
+      "src": "Нет памяти под кадр",
+      "vi": "Thiếu bộ nhớ cho khung hình"
+    },
+    "0xf1cec0": {
+      "src": "Кодировщик не принял кадр",
+      "vi": "Bộ mã hoá từ chối khung hình"
+    },
+    "0xf1cee0": {
+      "src": "Кодировщик не принял звук",
+      "vi": "Bộ mã hoá từ chối âm thanh"
+    },
+    "0xf1cf00": {
+      "src": "Отменено",
+      "vi": "Đã huỷ"
+    },
+    "0xf1cf20": {
+      "src": "Не удалось дописать видео",
+      "vi": "Không hoàn tất được tệp video"
+    },
+    "0xf1cf40": {
+      "src": "Фото Live Photo не читается",
+      "vi": "Không đọc được ảnh Live Photo"
+    },
+    "0xf1cf80": {
+      "src": "Не удалось записать фото Live Photo",
+      "vi": "Không ghi được ảnh Live Photo"
+    },
+    "0xf1cfa0": {
+      "src": "Видео Live Photo не читается",
+      "vi": "Không đọc được video Live Photo"
+    },
+    "0xf1cfc0": {
+      "src": "Не удалось открыть видео Live Photo",
+      "vi": "Không mở được video Live Photo"
+    },
+    "0xf1d000": {
+      "src": "Не удалось подготовить метаданные",
+      "vi": "Không tạo được siêu dữ liệu"
+    },
+    "0xf1d020": {
+      "src": "Не удалось перекодировать видео",
+      "vi": "Không thể chuyển mã video"
+    },
+    "0xf1d040": {
+      "src": "Не удалось дописать видео Live Photo",
+      "vi": "Không hoàn tất được video Live Photo"
+    },
+    "0xf202a0": {
+      "src": "0 % — острые углы, 100 % — обычный круг. Кольцо истории и открытая большая аватарка идут за той же формой. Видно только тебе.",
+      "vi": "0 % — góc vuông nhọn, 100 % — hình tròn bình thường. Vòng Story và ảnh đại diện phóng to cùng đi theo hình dáng này. Chỉ hiển thị trên máy bạn."
+    }
+  }
+}

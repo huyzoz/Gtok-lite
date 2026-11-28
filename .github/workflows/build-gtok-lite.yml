@@ -1,8 +1,8 @@
-# Build gtok-lite v1.0.3: patch the original gtok 2.6.1 dylib at build time
-# and inject it into the original base IPA. The repo holds NO binary and
-# NO pre-patched dylib. All logic lives in scripts/build.sh (kept out of
-# this YAML on purpose: the GitHub web editor mangles multi-line YAML
-# indentation, and a mangled workflow fails silently at dispatch time).
+# Build gtok-lite v1.0.4 (dylib-only, 100% native Vietnamese):
+# Extracts ONLY GTok.dylib from the SHA-256-gated base IPA, patches it at build
+# time with patch.py + vi_locale.json, signs with Procursus ldid -S, verifies
+# end-to-end, and publishes ONLY GTok-lite.dylib + GTok-lite.dylib.sha256.
+# No binaries are vendored in this repo.
 name: build-gtok-lite
 
 on:
@@ -18,15 +18,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build gtok-lite IPA
+      - name: Build GTok-lite.dylib (100% Vietnamese)
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/build.sh
 
-      - name: Upload artifact
+      - name: Upload dylib artifact
         uses: actions/upload-artifact@v4
         with:
-          name: GTok-lite-2.6.1.ipa
+          name: GTok-lite.dylib
           path: |
-            GTok-lite-2.6.1.ipa
-            GTok-lite-2.6.1.ipa.sha256
+            GTok-lite.dylib
+            GTok-lite.dylib.sha256
