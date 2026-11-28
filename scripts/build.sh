@@ -1,26 +1,28 @@
 #!/bin/bash
-# gtok-lite v1.0.1 build: patch the ORIGINAL gtok 2.6.1 dylib at build time
+# gtok-lite v1.0.2 build: patch the ORIGINAL gtok 2.6.1 dylib at build time
 # and inject it into the ORIGINAL base IPA. The repo holds NO binary and
 # NO pre-patched dylib -- the base is downloaded, hash-gated, patched,
-# re-signed and repacked here, every run.
+# re-signed with Procursus ldid, TrollStore-simulated, and repacked every run.
 #
 # Hard guarantees:
 #  - The base IPA is NEVER modified in place: its SHA-256 is asserted
 #    before anything else; a tweaked base fails the job instead of shipping.
 #  - The main TikTok binary is NEVER modified: its SHA-256 is asserted
 #    identical before patching and after repacking; any difference fails.
-#  - patch.py verifies its own work (69 NOP sites + 3 hidden tabs) and
-#    fails the job if the dylib differs from the analysed 2.6.1.
-#  - The patched dylib ships UNSIGNED (codesign --remove-signature).
-#    v1.0.0 used macOS ldid -S, which writes a 3-blob ad-hoc signature
-#    that TrollStore's ldid chokes on during install (Error 175,
-#    ldid.cpp _assert target.sputn == writ). An unsigned dylib lets
-#    TrollStore's ldid sign it fresh, which is its normal path.
+#  - patch.py v1.0.2 uses function-entry RET patching (zero tail-call B
+#    fallthrough crashes), kills Go runtime __init_offsets[0] + stubs all 11
+#    _ggxray_* bridges, cuts ABActivatorHooks, hides only Region+VPN via
+#    GROUP_TABLE[3] integers (zero TABMAP_TABLE swaps), and verifies every
+#    single page of LC_DYLD_CHAINED_FIXUPS (106,815 pointers, 0 errors).
+#  - GTok.dylib is stripped cleanly and re-signed with ProcursusTeam/ldid
+#    (the exact ldid fork bundled in TrollStore), then verified by running
+#    `ldid -s` on a copy of the whole .app bundle (simulating TrollStore's
+#    exact bundle-signing step).
 #  - The final IPA is re-checked end to end (patch.py --check on the
 #    dylib inside the finished IPA + main-binary hash) before release.
 set -euo pipefail
 
-LITE_VERSION="v1.0.1"
+LITE_VERSION="v1.0.2"
 
 BASE_URL="https://drive.usercontent.google.com/download?id=1Vu1lUuyCegA3uJc5Bx8IRhEdiFn1-Xuu&export=download&confirm=t"
 BASE_SHA="ffc093540364efed367e99875794013d8273308bf585e122fb6f63c3c426e3cb"
@@ -59,12 +61,23 @@ echo "Main binary before: $(cat ../main-before.txt)"
 echo "GTok.dylib before:  $(cat ../gtok-before.txt)"
 cd ..
 
-echo "== Patch GTok.dylib (patch.py) =="
-python3 -m pip install --break-system-packages capstone
-python3 -c "import capstone; print('capstone', capstone.__version__)"
+echo "== Patch GTok.dylib (patch.py v1.0.2) =="
 python3 patch.py "work/$APP/Frameworks/GTok.dylib" GTok-lite.dylib
 cp GTok-lite.dylib "work/$APP/Frameworks/GTok.dylib"
 echo "Patched dylib installed."
+
+echo "== Ensure standard executable permissions on Mach-O binaries =="
+chmod 755 "work/$APP/$EXE" "work/$APP/Frameworks/GTok.dylib"
+for appex in "work/$APP"/PlugIns/*.appex; do
+  [ -d "$appex" ] || continue
+  ex=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$appex/Info.plist" 2>/dev/null || true)
+  [ -n "$ex" ] && [ -f "$appex/$ex" ] && chmod 755 "$appex/$ex"
+done
+for fw in "work/$APP"/Frameworks/*.framework; do
+  [ -d "$fw" ] || continue
+  name=$(basename "$fw" .framework)
+  [ -f "$fw/$name" ] && chmod 755 "$fw/$name"
+done
 
 echo "== Assert main binary unchanged =="
 shasum -a 256 "work/$APP/$EXE" | awk '{print $1}' > main-after.txt
@@ -74,18 +87,36 @@ diff main-before.txt main-after.txt || {
 }
 echo "Main binary unchanged."
 
-echo "== Strip code signature from patched dylib (ship UNSIGNED) =="
-# TrollStore's ldid signs the whole bundle on install. A macOS ldid -S
-# signature (v1.0.0) breaks its bundle sign with Error 175, so the dylib
-# ships with NO signature and TrollStore signs it fresh.
+echo "== Install Procursus ldid and sign patched GTok.dylib =="
+if brew list ldid >/dev/null 2>&1; then
+  brew unlink ldid
+fi
+brew install ldid-procursus
+which ldid
+
+# Strip the invalidated original certificate signature first, then apply a
+# clean Procursus ad-hoc signature matching the patched dylib bytes.
 codesign --remove-signature "work/$APP/Frameworks/GTok.dylib"
-if otool -l "work/$APP/Frameworks/GTok.dylib" | grep -q "LC_CODE_SIGNATURE"; then
-  echo "::error::Dylib still has LC_CODE_SIGNATURE after strip -- refusing to ship."
+ldid -S "work/$APP/Frameworks/GTok.dylib"
+if ! otool -l "work/$APP/Frameworks/GTok.dylib" | grep -q "LC_CODE_SIGNATURE"; then
+  echo "::error::Dylib missing LC_CODE_SIGNATURE after Procursus ldid -S -- refusing to ship."
   exit 1
 fi
-echo "Dylib signature stripped (unsigned)."
+echo "GTok.dylib cleanly signed with Procursus ldid -S."
+
+echo "== Simulate TrollStore bundle signing (ldid -s) on temp copy =="
+# TrollStore's trollstorehelper runs `ldid -s Payload/TikTok.app` on iOS.
+# Run the exact same Procursus `ldid -s` on a copy here so CI proves the
+# bundle signs cleanly with zero ldid assertions before shipping.
+rm -rf /tmp/ts-ldid-check && mkdir -p /tmp/ts-ldid-check
+cp -R "work/$APP" /tmp/ts-ldid-check/
+APP_BASENAME=$(basename "$APP")
+ldid -s "/tmp/ts-ldid-check/$APP_BASENAME"
+rm -rf /tmp/ts-ldid-check
+echo "TrollStore ldid -s simulation PASSED."
 
 echo "== Repack IPA =="
+rm -f "$IPA_NAME" "$IPA_NAME.sha256"
 cd work
 zip -r -y "../$IPA_NAME" Payload >/dev/null
 cd ..
@@ -96,7 +127,7 @@ echo "== Final check on the finished IPA =="
 rm -rf /tmp/final-check && mkdir -p /tmp/final-check
 unzip -q "$IPA_NAME" -d /tmp/final-check
 python3 patch.py --check "/tmp/final-check/$APP/Frameworks/GTok.dylib" || {
-  echo "::error::Final IPA failed the lite check -- refusing to ship."
+  echo "::error::Final IPA failed the lite + chained-fixups check -- refusing to ship."
   exit 1
 }
 shasum -a 256 "/tmp/final-check/$APP/$EXE" | awk '{print $1}' > main-final.txt
@@ -104,7 +135,8 @@ diff main-before.txt main-final.txt || {
   echo "::error::Main TikTok binary in the final IPA differs -- refusing to ship."
   exit 1
 }
-echo "Final IPA verified: lite patch present, main binary untouched."
+rm -rf /tmp/final-check
+echo "Final IPA verified: v1.0.2 patches + chained fixups intact, main binary untouched."
 
 echo "== Publish release (this repo) =="
 if gh release view "$LITE_VERSION" >/dev/null 2>&1; then

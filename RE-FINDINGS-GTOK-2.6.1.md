@@ -459,3 +459,74 @@ on Drive). The CI workflow SHA-256-gates the download before patching:
 a tweaked base fails the build instead of shipping.
 Patched dylib (local, verified): GTok-lite.dylib, 19,067,328 B,
 SHA-256 cb9d160a0c19139ae331bfb712a4ab963ef94ca3d5a7e38cbec7854b9a0116dd.
+
+
+## §12. REA Deep Audit of v1.0.0 / v1.0.1 & Root Causes (2026-11-28)
+
+Audit performed directly on `GTok-lite-2.6.1.ipa` (v1.0.1, SHA-256
+`6feaa55a97c31199c78b67c1297fd9a4af2b1865ee89b92590bc928cdc1a9305`), `eror 175 trollstore.txt`,
+`patch.py`, and `scripts/build.sh`.
+
+### §12.1 Fatal Instant-Crash Bug #1 — `patch_tabs()` broke `LC_DYLD_CHAINED_FIXUPS` (592 orphaned pointers)
+
+- `TABMAP_TABLE` (`0xef62a0`, 11 × 40 B) sits in `__DATA_CONST` page 2 (`0xef4000..0xef8000`).
+- `GTok.dylib` uses `LC_DYLD_CHAINED_FIXUPS` (`ptr_format = 2`, `DYLD_CHAINED_PTR_64_OFFSET`),
+  where every pointer stores a 12-bit `next` stride (bits 51..62) linking all fixups on the page.
+- Originally, Tab 10's `fn1` at `0xef6448` encoded `next = 8` (+32 B), jumping over NULL `fn2`
+  and the trailing gap directly to `0xef6468`.
+- Swapping raw 40 B entries Tab 9 (`0xef6408`) ↔ Tab 10 (`0xef6430`) moved `next = +32` to
+  `0xef6420`. Walking page 2 then jumped to `0xef6440` — the plain integer `0x26` (screen 38) —
+  which `dyld` rebases as `ASLR_SLIDE + 0x26` and terminates the chain (`next == 0`).
+- Measured on `GTok-lite-2.6.1.ipa`: **487 visited, 592 pointers orphaned/un-rebased**
+  (`0xef6430..0xef7fff`, including `_NSConcreteGlobalBlock` bindings and CFStrings).
+- Additionally, disassembly of the tab builders confirmed **Tab 1 (`Feed+filters`)** hosts kept
+  `AdBlocker` + `AdSkipper`, and **Tab 7 (`Appearance`)** hosts kept `Font` + `OLED`. Only
+  **Tab 9 (`Region+VPN`)** is 100% CUT.
+- Reader at `0x7c7df0` computes `tab_idx = GROUP_TABLE[g].start + row`. Changing only
+  `GROUP_TABLE[3]` integers `(9, 2)` → `(10, 1)` hides Tab 9 with **0 pointers moved** and
+  **106,815 / 106,815** chained fixups intact (0 errors, 0 orphans).
+
+### §12.2 Fatal Instant-Crash Bug #2 — Tail-call `B` instructions replaced with `NOP`
+
+- `patch.py` v1.0.0/v1.0.1 matched both `BL` (`0x25`) and `B` (`0x05`) and overwrote both with
+  `NOP` (`0xD503201F`).
+- `LC_FUNCTION_STARTS` confirms **6 tail-call `B` instructions at function ends** were NOPed:
+  - `0x65fe48` (last 4 B of launch `dispatch_async` callback `0x65fe38..0x65fe4c`) → falls into `0x65fe4c`
+  - `0x6601ac` (last 4 B of 5-second recurring timer `0x66019c..0x6601b0`) → falls into `0x6601b0`
+    (`__Block_byref_object_copy_`: `ldr x8, [x1, #40]; str x8, [x0, #40]`) → guaranteed `EXC_BAD_ACCESS`
+  - `0x7cf504`, `0x7cf508` (4 B thunks) → fall into `0x7cf50c`
+  - `0x71cc98` (`0x71ca5c..0x71cc9c`) and `0x828ed4` (`0x828eb0..0x828ed8`) → fall off function end.
+- **Fix (v1.0.2):** All 38 CUT installers are verified `void(void)`. Patch each installer's entry
+  instruction to ARM64 `RET` (`0xD65F03C0`). Eliminates all fallthrough bugs and removes `capstone`.
+
+### §12.3 Bottleneck #3 & #4 — Embedded Go runtime still booting + `GTokInstallABActivatorHooks`
+
+- `__TEXT.__init_offsets` has exactly two constructors:
+  - `init[0] = 0x896b0` (`b 0x86970` = Go `_rt0_arm64_darwin_lib`)
+  - `init[1] = 0x65fad8` (GTok C++ initializer)
+- Full cross-reference scan proves ALL 10 calls from ObjC/C++ (`>= 0x65a300`) into Go
+  (`< 0x65a300`) are exclusively `_ggxray_*` inside `GTokVLESS*` (`0x7ac484..0x7ace9c`), and zero
+  ObjC/C++ data sections reference Go code.
+- Disabling `0x896b0` (`RET`) + stubbing all 11 `_ggxray_*` C bridges (`mov x0, #0; ret`) kills
+  all 6+ Go OS threads, `sysmon` wakeups, GC workers, `SIGSEGV`/`SIGURG` handlers, and 33 MB
+  `__noptrbss` dirtying without any risk of deadlock in `_cgo_wait_runtime_init_done`.
+- `GTokInstallABActivatorHooks` (`0x78446c..0x785014`) hooks TikTok's hottest A/B lookup methods
+  (`AWEABTestManager` `reversalValueWithKey:origABValue:` / `getStableValueWithKey:` and
+  `IESLiveSettingsImpl` `valueForKey:defaultValue:abType:`) solely to force `ttk_tabbar_liquid_glass_*`
+  and `GTokHideFilms` (both already CUT). Added to CUT in v1.0.2.
+
+### §12.4 TrollStore Error 175 (`ldid.cpp(2817): _assert(): target.sputn(data, writ) == writ`)
+
+- `eror 175 trollstore.txt` shows `OpenTikTokSafariExtension` and `TikTok` both signed with exit 0;
+  failure occurs 6.29 s into `ldid -s /var/tmp/.../Payload/TikTok.app` inside `ldid.cpp`'s
+  `copy()` helper (`_assert(target.sputn(data, writ) == writ)`).
+- Both v1.0.0 (`ldid -S` signed dylib) and v1.0.1 (`codesign --remove-signature` unsigned dylib)
+  produced the exact same line-2817 stream write assertion, disproving the v1.0.1 3-blob hypothesis.
+- `ldid`'s `DiskFolder::Save` opens `.ldid.<binary>` temporary files in `/var/tmp` for every Mach-O
+  in `Frameworks/` (885.1 MiB total; `MusicallyCore` alone is **896,023,056 B**) and keeps all of
+  them until `~DiskFolder()`. Peak free storage required on `/private/var`: **~2.45 GB** (505 MB IPA
+  + 978 MB unpacked app + 930 MB `.ldid.*` temp copies). Insufficient free blocks trigger `ENOSPC`
+  mid-copy of `MusicallyCore` after ~6 s.
+- `scripts/build.sh` v1.0.2 also hardens packaging by signing `GTok.dylib` with `ldid-procursus`,
+  setting `0755` executable bits on all 19 Mach-Os, and running a live `ldid -s` bundle-signing
+  verification gate in macOS CI before publishing.
