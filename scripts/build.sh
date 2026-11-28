@@ -96,7 +96,6 @@ diff main-before.txt main-final.txt || {
 echo "Final IPA verified: lite patch present, main binary untouched."
 
 echo "== Publish release (this repo) =="
-export GH_TOKEN=<redacted>
 if gh release view v1.0.0 >/dev/null 2>&1; then
   gh release upload v1.0.0 --clobber "$IPA_NAME" "$IPA_NAME.sha256"
 else
