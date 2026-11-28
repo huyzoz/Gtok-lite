@@ -1,3 +1,15 @@
+# gtok-lite v1.0.1 (TikTok 47.6.0)
+
+## v1.0.1 — install fix (TrollStore Error 175)
+
+v1.0.0 could not be installed: TrollStore failed with Error 175
+(`ldid.cpp _assert target.sputn == writ`) while signing the app
+bundle. Root cause: the CI re-signed the patched dylib with macOS
+`ldid -S`, which writes a 3-blob ad-hoc signature that TrollStore's
+ldid cannot replace. v1.0.1 ships the patched dylib UNSIGNED
+(`codesign --remove-signature`) so TrollStore's ldid signs it fresh
+— its normal path. Same lite patch as v1.0.0, nothing else changed.
+
 # gtok-lite v1.0.0 (TikTok 47.6.0)
 
 Light build for iPhone 7 Plus (A10 + 3 GB RAM, iOS 15.8.8).
