@@ -1,0 +1,30 @@
+# Build gtok-lite v1.0.0: patch the original gtok 2.6.1 dylib at build time
+# and inject it into the original base IPA. The repo holds NO binary and
+# NO pre-patched dylib. All logic lives in scripts/build.sh (kept out of
+# this YAML on purpose: the GitHub web editor mangles multi-line YAML
+# indentation, and a mangled workflow fails silently at dispatch time).
+name: build-gtok-lite
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build gtok-lite IPA
+        run: bash scripts/build.sh
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GTok-lite-2.6.1.ipa
+          path: |
+            GTok-lite-2.6.1.ipa
+            GTok-lite-2.6.1.ipa.sha256
