@@ -19,6 +19,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build gtok-lite IPA
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: bash scripts/build.sh
 
       - name: Upload artifact
