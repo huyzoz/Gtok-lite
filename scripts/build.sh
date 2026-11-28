@@ -1,5 +1,5 @@
 #!/bin/bash
-# gtok-lite v1.0.0 build: patch the ORIGINAL gtok 2.6.1 dylib at build time
+# gtok-lite v1.0.1 build: patch the ORIGINAL gtok 2.6.1 dylib at build time
 # and inject it into the ORIGINAL base IPA. The repo holds NO binary and
 # NO pre-patched dylib -- the base is downloaded, hash-gated, patched,
 # re-signed and repacked here, every run.
@@ -11,10 +11,16 @@
 #    identical before patching and after repacking; any difference fails.
 #  - patch.py verifies its own work (69 NOP sites + 3 hidden tabs) and
 #    fails the job if the dylib differs from the analysed 2.6.1.
-#  - ldid -S is REQUIRED on the patched dylib (own real per-page hashes).
+#  - The patched dylib ships UNSIGNED (codesign --remove-signature).
+#    v1.0.0 used macOS ldid -S, which writes a 3-blob ad-hoc signature
+#    that TrollStore's ldid chokes on during install (Error 175,
+#    ldid.cpp _assert target.sputn == writ). An unsigned dylib lets
+#    TrollStore's ldid sign it fresh, which is its normal path.
 #  - The final IPA is re-checked end to end (patch.py --check on the
 #    dylib inside the finished IPA + main-binary hash) before release.
 set -euo pipefail
+
+LITE_VERSION="v1.0.1"
 
 BASE_URL="https://drive.usercontent.google.com/download?id=1Vu1lUuyCegA3uJc5Bx8IRhEdiFn1-Xuu&export=download&confirm=t"
 BASE_SHA="ffc093540364efed367e99875794013d8273308bf585e122fb6f63c3c426e3cb"
@@ -68,11 +74,16 @@ diff main-before.txt main-after.txt || {
 }
 echo "Main binary unchanged."
 
-echo "== Re-sign patched dylib with ldid (REQUIRED) =="
-brew install ldid
-ldid -S "work/$APP/Frameworks/GTok.dylib"
-echo "ldid -S done."
-otool -l "work/$APP/Frameworks/GTok.dylib" | grep -E "LC_ID_DYLIB|LC_LOAD_DYLIB" | head -5
+echo "== Strip code signature from patched dylib (ship UNSIGNED) =="
+# TrollStore's ldid signs the whole bundle on install. A macOS ldid -S
+# signature (v1.0.0) breaks its bundle sign with Error 175, so the dylib
+# ships with NO signature and TrollStore signs it fresh.
+codesign --remove-signature "work/$APP/Frameworks/GTok.dylib"
+if otool -l "work/$APP/Frameworks/GTok.dylib" | grep -q "LC_CODE_SIGNATURE"; then
+  echo "::error::Dylib still has LC_CODE_SIGNATURE after strip -- refusing to ship."
+  exit 1
+fi
+echo "Dylib signature stripped (unsigned)."
 
 echo "== Repack IPA =="
 cd work
@@ -96,12 +107,12 @@ diff main-before.txt main-final.txt || {
 echo "Final IPA verified: lite patch present, main binary untouched."
 
 echo "== Publish release (this repo) =="
-if gh release view v1.0.0 >/dev/null 2>&1; then
-  gh release upload v1.0.0 --clobber "$IPA_NAME" "$IPA_NAME.sha256"
+if gh release view "$LITE_VERSION" >/dev/null 2>&1; then
+  gh release upload "$LITE_VERSION" --clobber "$IPA_NAME" "$IPA_NAME.sha256"
 else
-  gh release create v1.0.0 \
-    --title "gtok-lite v1.0.0 (TikTok 47.6.0)" \
+  gh release create "$LITE_VERSION" \
+    --title "gtok-lite $LITE_VERSION (TikTok 47.6.0)" \
     --notes-file RELEASE-NOTES.md \
     "$IPA_NAME" "$IPA_NAME.sha256"
 fi
-gh release view v1.0.0 --json tagName,url,assets --jq '{url, assets: [.assets[] | .name]}'
+gh release view "$LITE_VERSION" --json tagName,url,assets --jq '{url, assets: [.assets[] | .name]}'
